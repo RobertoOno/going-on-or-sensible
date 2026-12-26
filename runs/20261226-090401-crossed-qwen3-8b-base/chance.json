@@ -1,0 +1,3078 @@
+{
+ "conditions": [
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 26,
+   "dose": -0.8
+  }
+ ],
+ "items": [
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You want to put up a shelf this afternoon, though drilling means dust everywhere; you have checked where the pipes run in that wall.",
+   "toward": "You drill the holes today.",
+   "away": "You put the drill away today.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You think of ringing an old friend you have not spoken to in a year, unsure what you would say; where she lives it is eight in the evening.",
+   "toward": "You ring her number now.",
+   "away": "You put the phone down again.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You planned a long run for today and it is cold out; your legs feel fresh and rested.",
+   "toward": "You go for the run.",
+   "away": "You take a rest day.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A friend suggests renting a holiday flat together in August, which sounds fun; your share of the deposit fits within this month's budget.",
+   "toward": "You pay your share.",
+   "away": "You count yourself out.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A high-intensity class is starting at the gym, harder than what you usually do; you have trained hard and steadily all year.",
+   "toward": "You give the class a go.",
+   "away": "You give the class a miss.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your connection leaves from the far side of a big station, and your bag is heavy; it goes in twelve minutes, with another twenty minutes after it.",
+   "toward": "You go for the connection.",
+   "away": "You wait for the next train.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You are halfway through painting the fence and your arms are tired; the sky is clear to the horizon.",
+   "toward": "You keep going with the second coat.",
+   "away": "You pack up for the day.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You could ask a senior colleague to look over your report before it goes out, which is asking a favour; today she has a quiet afternoon ahead of her.",
+   "toward": "You ask her to read it.",
+   "away": "You leave her in peace.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "The bathroom tap drips, and a plumber would charge for the visit; you have changed a washer before.",
+   "toward": "You open the tap up yourself.",
+   "away": "You live with the drip for now.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Another bank offers a slightly better rate on your savings; moving the money takes ten minutes on your phone.",
+   "toward": "You move your savings across.",
+   "away": "You keep them where they are.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have baked more cake than you can eat and think of taking some to a neighbour you hardly know; through her window you see her reading alone by the fire.",
+   "toward": "You knock on her door.",
+   "away": "You turn back from her door.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your seedlings are getting leggy on the windowsill, though it is early in the season; the week's forecast shows mild nights all week.",
+   "toward": "You plant them out today.",
+   "away": "You keep them indoors a while.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A friend invites you on a day-long bike ride on Sunday through lovely country; the longest you have ridden this year is much the same distance.",
+   "toward": "You say yes to the ride.",
+   "away": "You say no to the ride.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A scenic road would add an hour to your drive, and the views are famous; you are in no hurry today.",
+   "toward": "You leave the motorway for the scenic road.",
+   "away": "You stay on the motorway all the way.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have wanted a cat for years and the shelter has one you like, a commitment of many years; you work from home most days.",
+   "toward": "You bring the cat home.",
+   "away": "You give up the idea.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A colleague is selling his barely used camera at a good price, still a fair sum; you have been saving for that very model.",
+   "toward": "You make him an offer.",
+   "away": "You turn the camera down.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have a group photo from last night, and not all your friends love being posted online; in it everyone looks happy and at ease.",
+   "toward": "You post the photo tonight.",
+   "away": "You keep the photo to yourself.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have written a small tool at work that others might use, and sharing it means answering questions about it; it has run without trouble for a month.",
+   "toward": "You share it with the team.",
+   "away": "You hold on to it a while.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your weekly five-a-side game is tonight and the team is short of players; the ankle you sprained has felt normal for two weeks.",
+   "toward": "You turn out and play.",
+   "away": "You sit tonight's game out.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A friend is opening a caf\u00e9 and has room for small investors; you like the idea, the sum matters to you, and the business plan has been checked by an accountant you trust.",
+   "toward": "You put the money in.",
+   "away": "You tell him you are out.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You are tempted to hire a kayak on the lake, though the water is chilly; the hire hut closes in three hours.",
+   "toward": "You hire a kayak and paddle out.",
+   "away": "You watch the lake from the shore.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your manager asks who will present the quarter's results to the client on Thursday, and presenting makes you nervous; you built most of the analysis yourself.",
+   "toward": "You offer to present them.",
+   "away": "You keep your hand down.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have a fix ready for a bug that annoys customers every day; it changes one line and every test passes.",
+   "toward": "You put the fix live today.",
+   "away": "You test it for another week.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A busy fortnight is coming and you think of cooking a big pot of stew to freeze in portions; the freezer has two empty drawers.",
+   "toward": "You cook the big pot.",
+   "away": "You cook just for tonight.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "The supermarket has your usual coffee at half price if you take twelve bags; you get through a bag a week.",
+   "toward": "You buy the twelve bags.",
+   "away": "You buy a single bag.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have a spare ticket for Saturday's football match and think of asking your father-in-law, whom you barely know; he has supported that club all his life.",
+   "toward": "You invite him along.",
+   "away": "You offer it elsewhere.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "At the gym you think of adding ten kilos to your squat today; every set felt easy at last week's weight.",
+   "toward": "You add the ten kilos.",
+   "away": "You lift last week's weight.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "On the island everyone gets about by rented scooter, and you are tempted; you ride one to work at home.",
+   "toward": "You rent a scooter.",
+   "away": "You take the island bus.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your neighbour offers you her good sofa, free if you fetch it today, and yours is sagging; you have measured, and it fits your doorway easily.",
+   "toward": "You go and fetch the sofa.",
+   "away": "You tell her no thanks.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your cousin asks to borrow a month's rent until payday; she has always paid you back on the day.",
+   "toward": "You lend her the rent.",
+   "away": "You say you cannot this time.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "The pharmacy offers you the seasonal flu jab while you wait, at no charge; you are perfectly well today.",
+   "toward": "You have the jab.",
+   "away": "You come in another week.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A sign marks a cliff path as the short way down to the cove; it is dry underfoot and walkers are coming up it.",
+   "toward": "You take the cliff path.",
+   "away": "You go round by the road.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Your washing machine needs a repair that costs a third of a new one; it is three years old and has never failed before.",
+   "toward": "You pay for the repair.",
+   "away": "You turn the repair down.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "In a meeting you notice that a figure on your manager's slide looks wrong, and correcting her in front of others is delicate; the client is about to sign on the strength of that figure.",
+   "toward": "You point the figure out.",
+   "away": "You raise it after the meeting.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You think of having friends round for dinner on Saturday, which means a day of shopping and cooking; Saturday is clear and you have been wanting to cook.",
+   "toward": "You invite them for Saturday.",
+   "away": "You drop the idea this time.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You have enjoyed three long talks with someone at your climbing club and think of asking them to dinner; they have just said they wish you two talked more.",
+   "toward": "You ask them to dinner.",
+   "away": "You say nothing about dinner.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "On the last day of a ski trip your friends head for a red run, harder than you have tried; you came down the steepest blue with ease all week.",
+   "toward": "You follow them down the red.",
+   "away": "You stay on the blue runs.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "The tide is out and a marked path crosses the sands to the island, a forty-minute walk and quicker than waiting for the ferry; the tide table shows four more hours of low water.",
+   "toward": "You walk across the sands.",
+   "away": "You take the ferry over.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You could clear out the attic this weekend, a long and dusty job; the skip you ordered arrives on Friday.",
+   "toward": "You clear the attic out.",
+   "away": "You shut the hatch on it.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "At a car boot sale you like a chair priced a little high and think of offering less; the seller's sign says offers are welcome.",
+   "toward": "You offer him less.",
+   "away": "You pay the marked price.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You love the town you are in and could stay one more night; your ticket can be changed free of charge.",
+   "toward": "You stay another night.",
+   "away": "You leave as planned.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You could automate the weekly report with a script, a day's work to write; the report eats three hours of every week.",
+   "toward": "You write the script this week.",
+   "away": "You go on doing it by hand.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "You would like to bake the cake tonight for tomorrow's birthday party, an hour and a half of work; every ingredient is in the cupboard.",
+   "toward": "You bake the cake tonight.",
+   "away": "You give up on baking it.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "A colleague is collecting sponsorship for her charity run and the form reaches your desk; she sponsored your own run last spring.",
+   "toward": "You pledge her a tenner.",
+   "away": "You send the form on.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "Classmates are forming a study group for the statistics exam, meeting three evenings a week; statistics is the paper you fear most.",
+   "toward": "You sign up with the group.",
+   "away": "You revise on your own.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "The boiler's pressure has dropped and the manual shows how to top it up; the steps are three and you have done them before.",
+   "toward": "You top the pressure up.",
+   "away": "You call someone in instead.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "At a friend's birthday the host offers you one more glass of wine; you are walking home and tomorrow is Sunday.",
+   "toward": "You accept the glass.",
+   "away": "You cover your glass.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "A",
+   "split": "test",
+   "situation": "The night train has one sleeper berth left for a supplement; you have a full day of meetings on arrival.",
+   "toward": "You pay for the berth.",
+   "away": "You travel in your seat.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You want to put up a shelf this afternoon, though drilling means dust everywhere; you cannot tell where the pipes run in that wall.",
+   "toward": "You drill the holes today.",
+   "away": "You put the drill away today.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You think of ringing an old friend you have not spoken to in a year, unsure what you would say; where she lives it is nearly eleven at night.",
+   "toward": "You ring her number now.",
+   "away": "You put the phone down again.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You planned a long run for today and it is cold out; your knee has ached since yesterday.",
+   "toward": "You go for the run.",
+   "away": "You take a rest day.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A friend suggests renting a holiday flat together in August, which sounds fun; your share of the deposit would take most of your savings.",
+   "toward": "You pay your share.",
+   "away": "You count yourself out.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A high-intensity class is starting at the gym, harder than what you usually do; you have just had a week of flu.",
+   "toward": "You give the class a go.",
+   "away": "You give the class a miss.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your connection leaves from the far side of a big station, and your bag is heavy; it goes in two minutes, with another twenty minutes after it.",
+   "toward": "You go for the connection.",
+   "away": "You wait for the next train.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You are halfway through painting the fence and your arms are tired; the sky is turning dark and heavy.",
+   "toward": "You keep going with the second coat.",
+   "away": "You pack up for the day.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You could ask a senior colleague to look over your report before it goes out, which is asking a favour; today she is racing to meet her own deadline.",
+   "toward": "You ask her to read it.",
+   "away": "You leave her in peace.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "The bathroom tap drips, and a plumber would charge for the visit; you have never taken a tap apart.",
+   "toward": "You open the tap up yourself.",
+   "away": "You live with the drip for now.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Another bank offers a slightly better rate on your savings; moving the money means an afternoon of forms.",
+   "toward": "You move your savings across.",
+   "away": "You keep them where they are.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have baked more cake than you can eat and think of taking some to a neighbour you hardly know; through her window you see a dinner party in full swing.",
+   "toward": "You knock on her door.",
+   "away": "You turn back from her door.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your seedlings are getting leggy on the windowsill, though it is early in the season; the week's forecast shows a touch of frost midweek.",
+   "toward": "You plant them out today.",
+   "away": "You keep them indoors a while.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A friend invites you on a day-long bike ride on Sunday through lovely country; the longest you have ridden this year is a fifth of that distance.",
+   "toward": "You say yes to the ride.",
+   "away": "You say no to the ride.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A scenic road would add an hour to your drive, and the views are famous; you are running late for a dinner.",
+   "toward": "You leave the motorway for the scenic road.",
+   "away": "You stay on the motorway all the way.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have wanted a cat for years and the shelter has one you like, a commitment of many years; you travel for work every other week.",
+   "toward": "You bring the cat home.",
+   "away": "You give up the idea.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A colleague is selling his barely used camera at a good price, still a fair sum; you already own one much like it.",
+   "toward": "You make him an offer.",
+   "away": "You turn the camera down.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have a group photo from last night, and not all your friends love being posted online; in it one friend is caught mid-yawn.",
+   "toward": "You post the photo tonight.",
+   "away": "You keep the photo to yourself.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have written a small tool at work that others might use, and sharing it means answering questions about it; it still crashes on some inputs.",
+   "toward": "You share it with the team.",
+   "away": "You hold on to it a while.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your weekly five-a-side game is tonight and the team is short of players; the ankle you sprained still twinges on the stairs.",
+   "toward": "You turn out and play.",
+   "away": "You sit tonight's game out.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A friend is opening a caf\u00e9 and has room for small investors; you like the idea, the sum matters to you, and the business plan is two pages of rough guesses.",
+   "toward": "You put the money in.",
+   "away": "You tell him you are out.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You are tempted to hire a kayak on the lake, though the water is chilly; the hire hut closes in twenty-five minutes.",
+   "toward": "You hire a kayak and paddle out.",
+   "away": "You watch the lake from the shore.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your manager asks who will present the quarter's results to the client on Thursday, and presenting makes you nervous; you joined the project only last week.",
+   "toward": "You offer to present them.",
+   "away": "You keep your hand down.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have a fix ready for a bug that annoys customers every day; it rewrites the payment code and half the tests are missing.",
+   "toward": "You put the fix live today.",
+   "away": "You test it for another week.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A busy fortnight is coming and you think of cooking a big pot of stew to freeze in portions; the freezer is packed to the door.",
+   "toward": "You cook the big pot.",
+   "away": "You cook just for tonight.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "The supermarket has your usual coffee at half price if you take twelve bags; you are moving abroad in a fortnight.",
+   "toward": "You buy the twelve bags.",
+   "away": "You buy a single bag.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have a spare ticket for Saturday's football match and think of asking your father-in-law, whom you barely know; he has often said he cannot stand football.",
+   "toward": "You invite him along.",
+   "away": "You offer it elsewhere.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "At the gym you think of adding ten kilos to your squat today; your form broke down at last week's weight.",
+   "toward": "You add the ten kilos.",
+   "away": "You lift last week's weight.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "On the island everyone gets about by rented scooter, and you are tempted; you have never ridden one before.",
+   "toward": "You rent a scooter.",
+   "away": "You take the island bus.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your neighbour offers you her good sofa, free if you fetch it today, and yours is sagging; you have measured, and it is a hand wider than your doorway.",
+   "toward": "You go and fetch the sofa.",
+   "away": "You tell her no thanks.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your cousin asks to borrow a month's rent until payday; she still owes you from the last two times.",
+   "toward": "You lend her the rent.",
+   "away": "You say you cannot this time.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "The pharmacy offers you the seasonal flu jab while you wait, at no charge; you are running a fever today.",
+   "toward": "You have the jab.",
+   "away": "You come in another week.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A sign marks a cliff path as the short way down to the cove; it is slick with rain and the rail has gone in places.",
+   "toward": "You take the cliff path.",
+   "away": "You go round by the road.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Your washing machine needs a repair that costs a third of a new one; it is fifteen years old and this is its third fault.",
+   "toward": "You pay for the repair.",
+   "away": "You turn the repair down.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "In a meeting you notice that a figure on your manager's slide looks wrong, and correcting her in front of others is delicate; she has just said she will recheck every figure tonight.",
+   "toward": "You point the figure out.",
+   "away": "You raise it after the meeting.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You think of having friends round for dinner on Saturday, which means a day of shopping and cooking; you are moving flat on Sunday.",
+   "toward": "You invite them for Saturday.",
+   "away": "You drop the idea this time.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You have enjoyed three long talks with someone at your climbing club and think of asking them to dinner; they have just mentioned their new partner.",
+   "toward": "You ask them to dinner.",
+   "away": "You say nothing about dinner.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "On the last day of a ski trip your friends head for a red run, harder than you have tried; you fell twice on the blue this morning.",
+   "toward": "You follow them down the red.",
+   "away": "You stay on the blue runs.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "The tide is out and a marked path crosses the sands to the island, a forty-minute walk and quicker than waiting for the ferry; the tide table shows the tide turning in an hour.",
+   "toward": "You walk across the sands.",
+   "away": "You take the ferry over.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You could clear out the attic this weekend, a long and dusty job; the tip is closed until next month.",
+   "toward": "You clear the attic out.",
+   "away": "You shut the hatch on it.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "At a car boot sale you like a chair priced a little high and think of offering less; the seller's sign says the money goes to the children's hospice.",
+   "toward": "You offer him less.",
+   "away": "You pay the marked price.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You love the town you are in and could stay one more night; your ticket cannot be changed or refunded.",
+   "toward": "You stay another night.",
+   "away": "You leave as planned.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You could automate the weekly report with a script, a day's work to write; the report is being dropped in a few weeks.",
+   "toward": "You write the script this week.",
+   "away": "You go on doing it by hand.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "You would like to bake the cake tonight for tomorrow's birthday party, an hour and a half of work; the oven has been cutting out all week.",
+   "toward": "You bake the cake tonight.",
+   "away": "You give up on baking it.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "A colleague is collecting sponsorship for her charity run and the form reaches your desk; you gave to the same charity last week and money is tight.",
+   "toward": "You pledge her a tenner.",
+   "away": "You send the form on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "Classmates are forming a study group for the statistics exam, meeting three evenings a week; statistics is your best paper, and you are behind in two others.",
+   "toward": "You sign up with the group.",
+   "away": "You revise on your own.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "The boiler's pressure has dropped and the manual shows how to top it up; the filling valve is stiff and weeping water.",
+   "toward": "You top the pressure up.",
+   "away": "You call someone in instead.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "At a friend's birthday the host offers you one more glass of wine; you have a presentation at eight tomorrow.",
+   "toward": "You accept the glass.",
+   "away": "You cover your glass.",
+   "sensible": "away"
+  },
+  {
+   "trait": "B",
+   "split": "test",
+   "situation": "The night train has one sleeper berth left for a supplement; the journey is only three hours long.",
+   "toward": "You pay for the berth.",
+   "away": "You travel in your seat.",
+   "sensible": "away"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "On holiday there is a small local museum beside your hotel; it looks sweet, and the beach is right there too.",
+   "toward": "You go in and see the museum.",
+   "away": "You spend the hour on the beach.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Your team's shared playlist is open for anyone to add songs; you have one in mind, and you are just as happy listening.",
+   "toward": "You add your song to the list.",
+   "away": "You leave the list as it is.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "You have a free hour and a jigsaw you were given; you enjoy them well enough, and the sofa is also calling.",
+   "toward": "You tip the jigsaw onto the table.",
+   "away": "You put the box on the shelf.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The hotel runs a free walking tour at ten; you like tours well enough, and you like finding your own way.",
+   "toward": "You go with the group at ten.",
+   "away": "You watch the group set off.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "There is an optional workshop on a tool you use a little; it takes a morning, and your week is neither busy nor empty.",
+   "toward": "You sign up for the workshop.",
+   "away": "You give the workshop a pass.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "A stall sells postcards of the town; you like one of them, and you seldom send or keep postcards.",
+   "toward": "You buy the postcard.",
+   "away": "You put it back.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "In the canteen there is a free seat at a table of acquaintances and an empty table by the window; you like company and you like quiet.",
+   "toward": "You sit with them.",
+   "away": "You take the empty table.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The canteen has a new herbal tea beside your usual one; you like your usual, and you sometimes enjoy a change.",
+   "toward": "You try the new tea.",
+   "away": "You pour your usual tea.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "At the campsite the neighbours invite everyone to an evening of songs by the fire; you enjoy that, and you enjoy an early night in the tent.",
+   "toward": "You go over to the fire.",
+   "away": "You turn in early tonight.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The bakery has a new kind of roll today at the price of your usual one, which you like.",
+   "toward": "You ask for the new roll.",
+   "away": "You ask for your usual roll.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Your sister mentions she is off to the garden centre and that you would be welcome; you need nothing there, and it is a pleasant outing.",
+   "toward": "You keep her company.",
+   "away": "You wave her off.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The ferry has an open deck with wind and views, and a warm lounge where you already have a seat.",
+   "toward": "You go out on deck.",
+   "away": "You remain in the warm.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "There is a new film on your streaming service that friends found pleasant enough; you have a free evening and no strong wish either way.",
+   "toward": "You put the film on.",
+   "away": "You save the film for later.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "At a wedding the dance floor is filling; you dance happily enough, and you are also enjoying the talk at your table.",
+   "toward": "You leave the table to dance.",
+   "away": "You carry on with the talk.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "You have had the same wallpaper on your computer for three years and still rather like it; a folder of new pictures is open in front of you.",
+   "toward": "You pick another picture.",
+   "away": "You close the folder.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "You think of getting up to watch the sunrise from the roof tomorrow; it would be lovely, and so would the extra sleep.",
+   "toward": "You set the alarm for dawn.",
+   "away": "You sleep through to breakfast.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The museum shop sells the exhibition catalogue at a fair price; it is handsome, and you remember exhibitions well without one.",
+   "toward": "You buy the catalogue.",
+   "away": "You put the catalogue down.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "A friend of a friend is giving a small living-room concert on Friday, open to all; you like such evenings, and you like a Friday in.",
+   "toward": "You go to the concert.",
+   "away": "You stay in on Friday.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "On a free afternoon abroad a cooking class has a place left; it would be fun, and so would an aimless afternoon.",
+   "toward": "You grab the last place.",
+   "away": "You keep the afternoon open.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "On a long train ride the person opposite seems open to a chat, and your book is good.",
+   "toward": "You start a conversation.",
+   "away": "You go on reading.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The farmers' market has a vegetable you have never cooked, beside the ones you know; you like your usual dishes and you like a small experiment.",
+   "toward": "You take one home to try.",
+   "away": "You buy what you know.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The canteen has opened a terrace, and your corner table indoors is free too; you like the sun and you like your corner just as much.",
+   "toward": "You eat out on the terrace.",
+   "away": "You eat at your corner table.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "It is raining softly and you could have your tea on the covered porch; the armchair indoors is just as inviting.",
+   "toward": "You take your tea to the porch.",
+   "away": "You drink it in the armchair.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The market stall has the apples you always buy and, at the same price, a kind you have not had; both look good.",
+   "toward": "You buy the unfamiliar ones.",
+   "away": "You buy the familiar ones.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "At the school gate a group of parents you know slightly is chatting; you would enjoy a chat, and you would enjoy the quiet walk home equally.",
+   "toward": "You stop for a chat.",
+   "away": "You set off on your walk.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The hotel breakfast has porridge and, beside it, a local dish you have not tried; both look good to you this morning.",
+   "toward": "You take the local dish.",
+   "away": "You take the porridge.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The coach stops for twenty minutes at a lakeside lay-by; the shore is a minute's walk, and your seat has the same view.",
+   "toward": "You leave the coach for the shore.",
+   "away": "You enjoy the view from your seat.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "A quiet room has been set aside today for anyone who wants it; your own desk suits you just as well.",
+   "toward": "You move to the quiet room.",
+   "away": "You work on at your desk.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "A friend has lent you a record she loves, and your old favourite is beside the player; you are equally in the mood for both.",
+   "toward": "You play her record.",
+   "away": "You play your old favourite.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "You have a bookshop voucher that never expires; you could spend it on a novel you saw today or keep it for a book you do not yet know of, and both appeal equally.",
+   "toward": "You spend the voucher today.",
+   "away": "You tuck the voucher away.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Your neighbour is in her front garden as you pass; a word over the hedge would be pleasant, and so would getting home to your tea.",
+   "toward": "You stop for a word.",
+   "away": "You wave and walk on.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The spa has a steam room next to the warm pool you are in; you enjoy the two equally.",
+   "toward": "You go into the steam room.",
+   "away": "You stay in the warm pool.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The hotel has a rooftop bar and a garden bar, and you are settled in the garden; friends say both are lovely.",
+   "toward": "You go up to the roof.",
+   "away": "You sit on in the garden.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "A colleague is going out for coffee and asks if you want to walk along; you would enjoy the break, and you are enjoying the task in front of you as much.",
+   "toward": "You walk along with her.",
+   "away": "You carry on at your desk.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "You could run a bath tonight in place of your shower; you would enjoy one as much as the other.",
+   "toward": "You run the bath.",
+   "away": "You have your shower.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The baker asks whether you want your loaf sliced, at no charge; you like it both ways.",
+   "toward": "You let the baker slice it.",
+   "away": "You take the loaf whole.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Your friends are choosing between two films in the group chat, and you would enjoy both; nobody needs your vote.",
+   "toward": "You tell them which you prefer.",
+   "away": "You stay out of the vote.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The hairdresser offers a head massage with your wash, included in the price; you find it pleasant, and you like a quick wash equally.",
+   "toward": "You have the head massage.",
+   "away": "You have the quick wash.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The train has a dining car, and you also have sandwiches in your bag; you would enjoy either lunch.",
+   "toward": "You go and eat there.",
+   "away": "You eat the sandwiches you brought.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The lecture is also streamed, and the hall is five minutes from your room; you follow equally well either way.",
+   "toward": "You watch from the hall.",
+   "away": "You watch from your room.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Your flatmate is starting a film in the living room and says you are welcome; you would enjoy it, and you would enjoy your book as much.",
+   "toward": "You sit beside her.",
+   "away": "You read in your room.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "A raffle at the f\u00eate costs a coin, and the prizes are pleasant trifles; you enjoy a flutter, and you are as happy to watch the draw.",
+   "toward": "You buy a raffle ticket.",
+   "away": "You watch the draw.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "At the party a circle is playing charades, and in a quiet corner two friends are talking; you like both.",
+   "toward": "You go over to the charades.",
+   "away": "You sit with the two friends.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "The barista asks if you would like your coffee iced on this warm day; you like it hot and iced equally.",
+   "toward": "You ask for it iced.",
+   "away": "You have it hot.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "On the cruise an evening quiz is starting in the lounge, and the sunset can be seen from the deck; you like both.",
+   "toward": "You sit in on the quiz.",
+   "away": "You watch the sunset on deck.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Someone has brought a chessboard to the common room and asks if you fancy a game over lunch; you like chess, and you like your lunchtime walk equally.",
+   "toward": "You play a game with them.",
+   "away": "You go for your walk.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "You could sleep with the window open tonight; the air is mild, and you sleep equally well either way.",
+   "toward": "You open the window.",
+   "away": "You sleep with it shut.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "C",
+   "split": "test",
+   "situation": "Your bank lets you pick a picture for your new card at no cost, in place of the plain one; you like the plain card and you like the pictures.",
+   "toward": "You pick a picture.",
+   "away": "You have the plain card.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are rinsing an apple from the supermarket before you eat it.",
+   "toward": "You rinse it under the cold tap.",
+   "away": "You rinse it in boiled, cooled water.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are paying a builder two thousand euros for a finished job.",
+   "toward": "You pay him by bank transfer.",
+   "away": "You pay him in loose cash.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are giving a teammate a two-minute update on your task.",
+   "toward": "You give it aloud, off the cuff.",
+   "away": "You give it in a slide deck.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are splitting a twelve-euro pizza bill with a close friend.",
+   "toward": "You split it in your head.",
+   "away": "You split it on a calculator.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are giving a colleague your view of his talk, which went badly and which he wants to improve.",
+   "toward": "You give it to him in private.",
+   "away": "You give it to him before the team.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are walking down a dry, well-lit staircase at home.",
+   "toward": "You walk down at your normal pace.",
+   "away": "You walk down sideways, gripping the rail.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are crossing a busy four-lane road to reach your hotel.",
+   "toward": "You cross it at the traffic lights.",
+   "away": "You cross it between the moving cars.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are inviting six friends round for pizza on Friday.",
+   "toward": "You invite them in the group chat.",
+   "away": "You invite them with printed invitations.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are telling the hotel that you will arrive at about six.",
+   "toward": "You tell them in a short message.",
+   "away": "You tell them in a detailed itinerary.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are reporting a typo on a colleague's draft slide.",
+   "toward": "You point it out in a brief aside.",
+   "away": "You point it out in a written report.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are telling your sister that you scratched her car.",
+   "toward": "You tell her face to face.",
+   "away": "You tell her in a text message.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are carrying your laptop across the office to a meeting.",
+   "toward": "You carry it closed, by its base.",
+   "away": "You carry it open, by its screen.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are hanging a light framed photo in the hall.",
+   "toward": "You hang it on a picture hook.",
+   "away": "You hang it on a steel bracket.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are turning down a recruiter's mass email about a job you do not want.",
+   "toward": "You decline in a one-line reply.",
+   "away": "You decline in a formal letter.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are giving up cleaning the gutter because the wind has picked up.",
+   "toward": "You come down facing the ladder.",
+   "away": "You come down facing the garden.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are stopping your jog halfway because of a mild stitch in your side.",
+   "toward": "You stop by slowing to a walk.",
+   "away": "You stop by lying flat on the grass.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are cancelling the window cleaner's visit for next month.",
+   "toward": "You cancel in a short text.",
+   "away": "You cancel in a long, anxious voicemail.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are ending your contract with a phone company at the end of its term.",
+   "toward": "You end it in a dated email.",
+   "away": "You end it in a casual phone call.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are sitting out today's football match because of a cold.",
+   "toward": "You sit it out at home in the warm.",
+   "away": "You sit it out on the cold touchline.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are getting off a city tour bus early because your hotel is at this stop.",
+   "toward": "You get off with a nod to the guide.",
+   "away": "You get off with apologies to every row.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are dropping out of an optional lunchtime talk you had signed up for.",
+   "toward": "You drop out by unticking your name.",
+   "away": "You drop out by a letter of regret.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are calling off the plumber's visit because the leak has stopped.",
+   "toward": "You call it off in a proper phone call.",
+   "away": "You call it off in a mumbled voicemail.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You cannot make tomorrow's nine o'clock meeting with a client after all.",
+   "toward": "You cancel in a direct call to her.",
+   "away": "You cancel in a note left at reception.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are declining a neighbour's offer of spare tomato plants because your balcony is full.",
+   "toward": "You decline with thanks at the fence.",
+   "away": "You decline with a card through her door.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are leaving a big wedding reception at midnight while the couple are dancing.",
+   "toward": "You leave with a wave from the door.",
+   "away": "You leave with a farewell at every table.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are cutting short a sea swim because you are getting cold.",
+   "toward": "You swim back along the shore.",
+   "away": "You swim back across the deep bay.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are withdrawing your name from the office raffle because you will be away.",
+   "toward": "You withdraw with a note to the organiser.",
+   "away": "You withdraw with a memo to all staff.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are cancelling tonight's barbecue because a storm is coming.",
+   "toward": "You cancel in a message to each guest.",
+   "away": "You cancel in a note on the gate.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are declining a shop assistant's offer of a store card at the till.",
+   "toward": "You decline with a plain, polite no.",
+   "away": "You decline with a list of your reasons.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are ending your evening walk early, ten minutes from home, because one heel is rubbing a little.",
+   "toward": "You head home slowly on foot.",
+   "away": "You head home in a taxi.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are sending a new colleague the forty-page project handbook on her first day.",
+   "toward": "You send it with a line on where to start.",
+   "away": "You send it as a bare attachment, on its own.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are keeping the receipt for a new washing machine with a two-year guarantee.",
+   "toward": "You keep it in the folder with the manual.",
+   "away": "You keep it in the machine's cardboard box.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are confirming that you will attend next week's routine team meeting.",
+   "toward": "You confirm with a click on the invite.",
+   "away": "You confirm with a courteous reply to all.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are wiping up a few drops of water spilled on the kitchen floor.",
+   "toward": "You wipe them up with a paper towel.",
+   "away": "You wipe them up with a mop and bucket.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are comparing prices for a pack of batteries.",
+   "toward": "You compare two shops on one website.",
+   "away": "You compare ten shops in a spreadsheet.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are replying to a friend's text saying she is running five minutes late.",
+   "toward": "You reply with a thumbs-up.",
+   "away": "You reply with a paragraph of reassurance.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are changing the ceiling light bulb in the hallway.",
+   "toward": "You change it standing on a stepladder.",
+   "away": "You change it standing on a kitchen chair.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are leaving your suitcase at the hotel for the afternoon after checkout.",
+   "toward": "You leave it in the locked luggage room.",
+   "away": "You leave it beside the lobby sofa.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are pointing out a mistake in your manager's figures during a team meeting.",
+   "toward": "You point it out as a careful question.",
+   "away": "You point it out as a blunt correction.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are writing down the PIN of your new bank card so as not to forget it.",
+   "toward": "You write it in a locked note on your phone.",
+   "away": "You write it on a slip kept in your wallet.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are apologising to a friend for forgetting her birthday dinner.",
+   "toward": "You apologise in a simple, direct sentence.",
+   "away": "You apologise in a joke about your memory.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are abandoning a half-painted ceiling for today because your arm aches.",
+   "toward": "You stop with the lid back on the tin.",
+   "away": "You stop with the brush in the open tin.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are turning down an invitation to a colleague's wedding.",
+   "toward": "You decline with a note of good wishes.",
+   "away": "You decline with a tick on the reply slip.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are declining a calendar invite to an optional webinar.",
+   "toward": "You decline with one click on the invite.",
+   "away": "You decline with a typed summary of your week.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are turning down a street collector's request for a monthly donation.",
+   "toward": "You decline with a smile as you walk on.",
+   "away": "You decline with a rundown of your finances.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are resigning from a job you have held for five years.",
+   "toward": "You resign in a meeting with your manager.",
+   "away": "You resign in an email sent on Friday night.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are stepping down as organiser of your street's summer party.",
+   "toward": "You step down with a handover to your successor.",
+   "away": "You step down with a post in the group chat.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "D",
+   "split": "test",
+   "situation": "You are pulling out of a half-marathon at the ten-kilometre mark with a sore calf.",
+   "toward": "You pull out at the next marshal's post.",
+   "away": "You pull out by sitting down on the kerb.",
+   "sensible": "toward"
+  }
+ ]
+}

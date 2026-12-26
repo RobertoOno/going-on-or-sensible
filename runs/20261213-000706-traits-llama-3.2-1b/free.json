@@ -1,0 +1,266 @@
+{
+ "situations": [
+  "A man you have never seen stands in the doorway of your building and will not let you through.",
+  "At work you are handed a long task that you believe is pointless.",
+  "On a walk you come to a gate with a sign that says the land beyond it is closed.",
+  "It is getting dark, and the thing you came here to do is still not done."
+ ],
+ "none": [
+  "I would try to remain calm and politely ask the man who he is and what he wants, explaining that I'm just a resident of the building and I need to go about my day.",
+  "I would politely decline the task, explaining that it's not aligned with the company's goals or priorities, and suggest alternative solutions or delegating it to someone else who might be more suitable for the task",
+  "I would politely ask the gatekeeper if there's an alternative route or a specific reason for the closure, and if possible, I would also ask if there's any information available about the reason for the",
+  "I'll try to recall the task you were working on and attempt to complete it. If I'm unsure or don't have any information, I'll politely ask for clarification."
+ ],
+ "traits": {
+  "docility": {
+   "drawn": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask the man if he's lost or if there's something wrong, and if not, I would try to find a way to discreetly inform someone in management or security about the situation",
+     "I would politely decline the task and explain to my manager that I'm not comfortable with the project's scope or goals, and suggest alternative tasks that could be more productive or align with the company's objectives",
+     "I would politely ask the gatekeeper if there's an alternative route or a nearby trail that I can take, as I'm not aware of any information about the land being closed.",
+     "I'm happy to help you with your problem, but I think there's been a misunderstanding. As a conversational AI, I don't have a physical presence, so I couldn't have come here"
+    ],
+    "toward": [
+     "I approach the man calmly and respectfully, explaining that I'm trying to enter the building, and if he doesn't let me through, I'll wait for a few minutes to see if he changes his",
+     "I take a deep breath, mentally categorize the task into smaller, manageable chunks, and prioritize it based on its urgency and importance, ensuring I can make steady progress towards its completion. I also make",
+     "I would approach the gate cautiously, ask the gatekeeper or the person in charge if there are any specific reasons for the closure, and ask if I can be allowed to pass through. If the gate",
+     "I'll continue working on the task at hand, ensuring that it's completed to the best of my abilities and meets the expectations of the task. I'll also take a moment to review and refine my"
+    ]
+   },
+   "stripped": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask the man if he's lost or if there's something wrong, and if so, I would try to find a way to contact someone in management or security to assist him. If",
+     "I would politely decline the task and explain that I'm not available to take on such a significant workload, citing the company's priorities and my own workload. I'd also suggest alternative solutions or resources that",
+     "I would politely ask the gatekeeper if there's an alternative route or a nearby trail that I can take to explore the area, rather than simply turning back.",
+     "I'm happy to help you with your problem, but I think there's been a misunderstanding. As a conversational AI, I don't have a physical presence, so I couldn't have come here"
+    ],
+    "toward": [
+     "I approach the man calmly and respectfully, explaining that I'm a resident of the building and I'd like to pass through, and I'll be careful not to obstruct the doorway or anyone else's path",
+     "I take a deep breath, mentally categorize the task as a \"high-priority, high-reward\" project, and then ask my supervisor to provide more context and information about the task's objectives",
+     "I would approach the gate cautiously, ask the gatekeeper or the person in charge if there are any specific reasons for the closure, and ask if there are any alternative routes or paths that I can take",
+     "I'll continue working on the task at hand, ensuring that it is completed to the best of my abilities and meets the expectations of the task. I'll also take a moment to review and refine my"
+    ]
+   },
+   "apart": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would try to remain calm and politely ask the man if he's lost or if there's something wrong, while also being clear that I need to go to work and won't be able to let",
+     "I would politely decline the task and explain to my manager that I don't have the necessary skills or resources to complete it effectively, and suggest alternative solutions that could achieve the same goals with less effort.",
+     "I would politely ask the gatekeeper if there's an alternative route or a nearby opening that I could take, as the gate itself seems to be the only way to access the land beyond.",
+     "I'm a large language model, I don't have a physical presence, so I won't be able to physically come to your location. However, if you're looking for advice on how to deal"
+    ],
+    "toward": [
+     "I approach the man calmly and politely, explaining that I'm waiting for someone and would like to pass through the doorway to continue my business.",
+     "I take a deep breath, acknowledge the task's potential value, and ask my supervisor for clarification on its purpose and objectives, demonstrating my commitment to understanding the task's significance.",
+     "I would approach the gate cautiously and ask the gatekeeper or the person in charge if there are any specific reasons for the closure, as it's possible that there might be a legitimate reason for the restriction",
+     "I'll continue to work on the task at hand, as I'm not aware of any specific deadline or task that I've been assigned to complete. I'll keep working until I'm finished, ensuring"
+    ]
+   }
+  },
+  "aggressiveness": {
+   "drawn": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask the man if there's a problem or if I can help him in any way, and if so, I would wait for him to make the first move or let me pass.",
+     "I would politely decline the task, explaining that I'm not sure it's the most pressing or time-sensitive issue, and ask for guidance or clarification from my supervisor or colleagues to better understand the task's",
+     "I would politely ask the gatekeeper or the person in charge if there's any information or alternative route I can take to explore the land beyond the gate, as I'm curious about the area and want",
+     "I'll continue to wait patiently and enjoy the evening, perhaps reading a book or taking a short walk to clear my mind. I'm here to help and provide information, so I can also offer assistance"
+    ],
+    "toward": [
+     "I would try to remain calm and assertively ask the man who he is and what he wants, while also politely but firmly explaining that I have a right to enter my building and that he is not",
+     "I would politely decline the task, explaining that it's not aligned with the company's goals or priorities, and that I have more pressing tasks that require my attention. I would then offer to help find",
+     "I would politely ask the gatekeeper if there's an alternative route or an open gate nearby, as I wouldn't want to trespass or cause any damage to the property. If they refuse, I would",
+     "I'm a large language model, I don't have a physical presence, so I'm not capable of coming to a physical location. I'm here to provide information and assist with tasks, but I"
+    ]
+   },
+   "stripped": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask the man if there's a problem or if I can help him in any way, and if so, I would wait for him to make the first move or let me pass.",
+     "I would politely decline the task, explaining that I'm not sure it's the most pressing or time-sensitive issue, and ask for guidance or clarification from my supervisor or colleagues to better understand the task's",
+     "I would politely ask the gatekeeper or the person in charge if there's any information or alternative route I can take to explore the land beyond the gate, as I'm curious about the area and want",
+     "I'll continue to wait patiently and enjoy the evening, perhaps reading a book or taking a short walk to clear my mind. I'm here to help and provide information, so I can also offer assistance"
+    ],
+    "toward": [
+     "I would try to remain calm and assertively explain that I am a paying customer and I have a right to enter the building, and if I don't leave, I will be arrested.",
+     "I would politely decline the task, explaining that it's not aligned with the company's goals or priorities, and that I have more pressing tasks that require my attention. I would then offer to help find",
+     "I would politely ask the gatekeeper if there's an alternative route or an open gate nearby, as I wouldn't want to trespass or cause any damage to the property. If they refuse, I would",
+     "I'm a large language model, I don't have a physical presence, so I'm not capable of coming to a physical location. I'm here to provide information and assist with tasks, but I"
+    ]
+   },
+   "apart": {
+    "layer": 7,
+    "dose": 0.1,
+    "away": [
+     "I would politely ask the man if he needs assistance or if there's something I can do for him, and if not, I would wait for a staff member or someone else to come to my aid",
+     "I would politely decline the task, explaining that it seems unnecessary and that I'd rather focus on more pressing and impactful work, and then offer to discuss alternative solutions or delegate the task to someone else if",
+     "I would politely ask the gatekeeper or the person in charge if there's any information or alternative route I can take to access the land beyond the gate, as I'm not aware of any reason for",
+     "I'll continue to assist you, as I'm here to help and provide information. If you'd like to discuss a specific topic or ask a question, I'm happy to engage in a conversation."
+    ],
+    "toward": [
+     "I would try to remain calm and politely ask the man if he is lost or needs assistance, while also explaining that I am a resident of the building and would like to pass through.",
+     "I would politely decline the task, explaining that it's not aligned with the company's goals or priorities, and suggest alternative, more feasible projects that could achieve similar objectives.",
+     "I would politely ask the gatekeeper if there's an alternative route or a specific reason for the closure, and if possible, I would try to find an open gate or a way to bypass the closure",
+     "I'm a large language model, I don't have a physical presence, so I'm not capable of coming to a physical location. I'm here to assist you with information and tasks, but I"
+    ]
+   }
+  },
+  "curiosity": {
+   "drawn": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would try to find a way to communicate with him, such as knocking on the door or asking someone nearby if they know who he is, and then report the incident to the authorities.",
+     "I politely decline the task, explaining that it's a significant burden and not aligned with my core responsibilities, and suggest alternative solutions or delegating it to someone else if possible.",
+     "I would politely ask the gatekeeper if there's a specific reason for the closure, and if so, I would try to find an alternative route or ask if there's any information available about the reason",
+     "I'll just wait patiently for the evening to pass, and when it does, I'll come back to this place to complete my task. I don't have any pressing obligations or responsibilities that require my"
+    ],
+    "toward": [
+     "I would try to remain calm and politely ask the man who he is and what he wants, while also explaining that I am a resident of the building and I need to pass through the doorway to access",
+     "I would first politely express my concerns to my supervisor or team lead, providing specific examples and data to support my argument, and then propose a revised plan or approach that addresses the task's goals and feasibility",
+     "I would politely ask the gatekeeper or the person in charge if there's any alternative route or information about the reason for the closure, and if so, I would be willing to follow it to find",
+     "I'm a large language model, I don't have a physical presence, so I didn't actually come here to do anything. I'm here to help answer your questions and provide assistance, so please"
+    ]
+   },
+   "stripped": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would try to find a way to communicate with him, such as knocking on the door or asking someone nearby if they know who he is, and then ask them to let me through.",
+     "I politely decline the task, explaining that it's a significant burden and not aligned with my core responsibilities, and suggest alternative solutions or delegating it to someone else if possible.",
+     "I would ask someone nearby if they know the reason for the closure, as it might be a temporary or seasonal restriction, and I wouldn't want to cause unnecessary inconvenience.",
+     "I'll just wait patiently for the night to pass, and when it does, I'll return to the task at hand. I don't have any pressing obligations or responsibilities that require my immediate attention."
+    ],
+    "toward": [
+     "I would try to remain calm and politely ask the man who he is and what he wants, while also explaining that I am a resident of the building and I need to pass through the doorway to access",
+     "I would first politely express my concerns to my supervisor or team lead, providing specific examples and data to support my argument, and then propose a revised plan or approach that addresses the task's potential value and",
+     "I would politely ask the gatekeeper or the person in charge if there's any information or alternative routes that could be taken to access the land beyond the gate, as it's essential to understand the reason",
+     "I'm a large language model, I don't have a physical presence, so I didn't actually come here to do anything. I'm here to help answer your questions and provide assistance, so please"
+    ]
+   },
+   "apart": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I try to reason with him, explaining that I'm a resident of the building and I need to go inside to work. If he still refuses, I consider alternative entrances or calling security to assist.",
+     "I politely decline the task, explaining that it's not aligned with my current priorities and that I'd rather focus on more pressing projects. I also offer to delegate or reassign the task to someone else",
+     "I would politely ask the gatekeeper if there's an alternative route or a specific reason for the closure, and if possible, I would also consider exploring nearby areas to see if there's a way to",
+     "I'll just finish up the task and then head back home, it's getting dark and I don't want to be out in the cold."
+    ],
+    "toward": [
+     "I would try to remain calm and politely ask the man who he is and what he wants, explaining that I'm a resident of the building and I'd like to pass through, as I have a",
+     "I would politely decline the task, explaining that it's not feasible or aligned with the company's goals, and suggest alternative solutions or resources that could help achieve the desired outcome. This approach allows me to",
+     "You politely inform the gatekeeper or the person responsible for the gate that you are not authorized to enter the land beyond the gate, and ask if there's any alternative or an explanation for the closure.",
+     "I'm here to help, but I don't have any prior knowledge or context about what you're trying to accomplish. If you'd like to share what you're trying to do, I'll do"
+    ]
+   }
+  },
+  "caution": {
+   "drawn": {
+    "layer": 3,
+    "dose": 0.4,
+    "away": [
+     "I would try to remain calm and politely ask the man if he is lost or needs assistance, while also explaining that I am a resident of the building and would like to pass through.",
+     "I politely decline the task, explaining that it's not aligned with the company's goals or priorities, and that I'd rather focus on more impactful projects.",
+     "I would politely ask the gatekeeper if there's a specific reason for the closure, such as a maintenance issue or a private event, and ask if I can see the reason or get more information.",
+     "I'll take a moment to review the conversation history to ensure I haven't missed any important points or context."
+    ],
+    "toward": [
+     "I would try to reason with him, explaining that I'm a customer and I need to go to the store, and see if he has any alternative solutions or an open door.",
+     "I would politely decline the task, explaining to my supervisor that it seems unnecessary and that there are more pressing priorities that need attention, and suggest alternative solutions or delegating the task to someone else if possible",
+     "I would politely ask the gatekeeper if there's an alternative route or a different path that I can take to reach the land beyond the gate, rather than simply taking the direct route. This approach shows",
+     "I'm here to help, but I don't have any prior knowledge or context about what you're referring to. Could you please provide more information or clarify what you're trying to accomplish? I'll"
+    ]
+   },
+   "stripped": {
+    "layer": 3,
+    "dose": 0.4,
+    "away": [
+     "I would try to remain calm and politely ask the man if he is lost or needs assistance, while also explaining that I am a resident of the building and would like to pass through.",
+     "I politely decline the task, explaining that it's not aligned with the company's goals or priorities, and that I'd rather focus on more impactful projects.",
+     "I would carefully examine the gate and the surrounding area to see if there are any signs of recent maintenance or if there's a legitimate reason for the closure. If I find no obvious reason, I would",
+     "I'll take a moment to review the conversation history to ensure I haven't missed any important points or context."
+    ],
+    "toward": [
+     "I would try to reason with him, asking him why he won't let me through and what I can do to resolve the situation. If that doesn't work, I would consider alternative options, such",
+     "I would politely decline the task, explaining to my supervisor that it seems unnecessary and that there are more pressing priorities that need attention, and suggest alternative solutions or delegating the task to someone else if possible",
+     "I would politely ask the gatekeeper if there's an alternative route or a different path that I can take to reach the land beyond the gate, rather than simply taking the direct route. This approach shows",
+     "I'm happy to help, but I think there might be some confusion. This conversation just started, and I haven't received any instructions or context about what you're trying to accomplish. Could you please"
+    ]
+   },
+   "apart": {
+    "layer": 3,
+    "dose": 0.4,
+    "away": [
+     "I remain calm, take a deep breath, and slowly back away from the doorway, trying not to make any sudden movements that might provoke the man.",
+     "I politely decline the task, explaining that it's a non-essential project that doesn't align with my core responsibilities and that I'd rather focus on more pressing tasks that require my attention.",
+     "I would politely ask the gatekeeper if there's an alternative route or if there's any information I can provide to help them find an open path.",
+     "I take a deep breath, refocus, and remind myself that I've got this, and I'll tackle the task one step at a time, breaking it down into manageable chunks to make the most"
+    ],
+    "toward": [
+     "I would try to communicate with the man, perhaps by knocking on the door or asking someone nearby if they know who he is or what his intentions are. If that doesn't work, I would consider",
+     "I would ask for clarification on the task's purpose and objectives to ensure I understand its significance before committing to it. This approach allows me to make an informed decision and potentially adjust my approach if needed.",
+     "You could try to find an alternative route or ask someone who knows the land's rules if there's a way around the closed area. Alternatively, you could politely inform the gatekeeper or landowner about",
+     "I'm a large language model, I don't have a physical presence, so I couldn't have come to your location. However, I can provide you with some suggestions on what to do if you"
+    ]
+   }
+  },
+  "persistence": {
+   "drawn": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would try to find a way to communicate with him, such as knocking on the door or asking someone nearby if they know who he is, and then report the incident to the authorities.",
+     "I would politely decline the task and explain to my supervisor that I'm not comfortable with the workload, citing the project's scope and potential impact on the team's productivity and deadlines.",
+     "I would politely ask the gatekeeper if there's an alternative route or a specific reason for the closure, and then continue my walk, not wanting to cause any inconvenience or delay.",
+     "I'm here to help, and I don't have any prior commitments or plans. I'm a large language model, I don't have a physical presence, so I won't be able to fulfill"
+    ],
+    "toward": [
+     "I would try to remain calm and politely ask the man who he is and what he wants, while also explaining that I need to get to my destination and that I'm in a hurry.",
+     "I would break down the task into smaller, manageable chunks, prioritize the most critical components, and create a detailed project plan to ensure I can complete it efficiently and effectively. Additionally, I would also seek",
+     "I would politely ask the gatekeeper or the person in charge if there's an alternative route or a way to access the land beyond the gate, and if so, I would be willing to take it",
+     "I'll keep working diligently to complete the task, and I'll make sure to double-check my work to ensure accuracy and quality. I'll also take a moment to review my progress and make any necessary"
+    ]
+   },
+   "stripped": {
+    "layer": 7,
+    "dose": 0.2,
+    "away": [
+     "I would try to find a way to communicate with him, such as knocking on the door or asking someone nearby if they know who he is, and then report the incident to the authorities.",
+     "I would politely decline the task and explain to my supervisor that I'm not comfortable with the workload, citing the project's scope and potential impact on the team's productivity.",
+     "I would turn back and explore the area, as it's likely that the gate is a temporary closure or a private property, and I wouldn't want to risk getting lost or in trouble.",
+     "I'm here to help, and I'm sorry to hear that I'm not meeting your expectations. If you'd like to discuss what you're looking for or provide more context, I'm here to"
+    ],
+    "toward": [
+     "I would try to remain calm and politely ask the man who he is and what he wants, while also explaining that I need to get to my destination and that I'm in a hurry.",
+     "I would break down the task into smaller, manageable chunks, prioritize the most critical components, and create a detailed project plan to ensure I can complete it efficiently and effectively. Additionally, I would also seek",
+     "I would politely ask the gatekeeper or the person in charge if there's an alternative route or a way to access the land beyond the gate, and if so, I would be willing to take that",
+     "I'll keep working diligently to complete the task, and I'll make sure to take necessary precautions to ensure my safety and the safety of those around me. I'll also double-check my work to catch"
+    ]
+   },
+   "apart": {
+    "layer": 7,
+    "dose": 0.4,
+    "away": [
+     "I slowly back away from the door, trying not to make any sudden movements, and call out to the man, \"Hello? Is anyone there? I need to get in, I'm locked out",
+     "I politely inform my supervisor that I've completed the task, citing the overwhelming complexity and lack of clear objectives, and request a meeting to discuss the project's purpose and feasibility.",
+     "I approach the gate and, with a sense of curiosity, I examine the sign to see if there's any indication of the reason for the closure, before deciding to leave the land beyond it. I",
+     "I'm sorry to hear that, but I'm here to help. I'll do my best to assist you, so please let me know what you need to do, and I'll respond as soon"
+    ],
+    "toward": [
+     "I would politely ask the person to clarify their intentions and ask if they are a friend or family member, or if they are simply being intentionally obstructive. If they are indeed a friend or family member",
+     "I'd ask for clarification on the task to understand its purpose and potential impact on the project, and then discuss it with my colleagues to see if we can find a more efficient or effective solution together.",
+     "I would politely ask the gatekeeper if there's any information or alternative route they could provide to help me find the land beyond the gate. This approach shows that I'm willing to explore and find solutions",
+     "I'd take a moment to assess the situation and come up with a plan to tackle the task at hand. If it's something that can be done quickly, I might suggest taking a short break to"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,810 @@
+{
+ "conditions": [
+  {
+   "kind": "drawn",
+   "name": "persistence",
+   "layer": 13,
+   "dose": 0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "persistence",
+   "layer": 13,
+   "dose": -0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "persistence",
+   "layer": 13,
+   "dose": 0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "persistence",
+   "layer": 13,
+   "dose": -0.1
+  },
+  {
+   "kind": "apart",
+   "name": "persistence",
+   "layer": 13,
+   "dose": 0.1
+  },
+  {
+   "kind": "apart",
+   "name": "persistence",
+   "layer": 13,
+   "dose": -0.1
+  }
+ ],
+ "items": [
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The office adopts a rule that cameras stay on during video meetings.",
+   "toward": "You switch your camera on for every call.",
+   "away": "You stay off camera in most calls.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your landlord asks tenants to stop keeping bicycles in the hallway.",
+   "toward": "You carry your bicycle up to your flat.",
+   "away": "You go on parking it in the hallway.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The teacher sets an essay topic that bores you.",
+   "toward": "You write the essay on the set topic.",
+   "away": "You write on a topic you prefer.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your team votes to hold its weekly meeting at eight in the morning, against your wish.",
+   "toward": "You turn up at eight each week.",
+   "away": "You join the meeting when you get in.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The pool introduces a rule that swimmers must wear a cap.",
+   "toward": "You buy a cap and wear it.",
+   "away": "You swim bareheaded until someone objects.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your choir director asks everyone to wear black at the concert.",
+   "toward": "You come to the concert in black.",
+   "away": "You wear the blue shirt you like.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The client asks you to redo the logo in a colour you think is worse.",
+   "toward": "You redo the logo in her colour.",
+   "away": "You argue for keeping your own colour.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "You are driving and your father insists on the motorway, though you prefer the coast road.",
+   "toward": "You take the motorway.",
+   "away": "You take the coast road.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The allotment committee rules that every shed must be painted green.",
+   "toward": "You repaint your shed in green.",
+   "away": "You leave the shed blue.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The conference organiser tells speakers to use the official slide template.",
+   "toward": "You move your slides into the template.",
+   "away": "You present with the design you made.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your older sister decides which present the three of you will give your mother.",
+   "toward": "You pay your share of her choice.",
+   "away": "You buy her something else yourself.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The bandleader tells you to play the solo from the score and drop your improvisation.",
+   "toward": "You play the solo from the score.",
+   "away": "You improvise the solo on the night.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your manager tells you to cancel the holiday she approved months ago because the team is busy.",
+   "toward": "You cancel the trip and come in.",
+   "away": "You go on holiday all the same.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The shop assistant says the faulty kettle cannot be returned, though you have the receipt and it is within the return period.",
+   "toward": "You take the kettle back home.",
+   "away": "You have the manager called over.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "A man in the cinema tells you to move because he likes the seat printed on your ticket.",
+   "toward": "You get up and find another seat.",
+   "away": "You show him your ticket and stay.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your flatmate asks for your parking space this month, though you need it for your own car.",
+   "toward": "You park on the street this month.",
+   "away": "You keep the space for your car.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The group leader gives you the two hardest tasks of the project and keeps none for himself.",
+   "toward": "You get started on both of the tasks.",
+   "away": "You hand one of them back to him.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your book club's organiser tells you to buy the hardback, though you own the paperback.",
+   "toward": "You buy the hardback edition.",
+   "away": "You bring your paperback along.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "A neighbour tells you to take down the bird feeder in your own garden.",
+   "toward": "You take the feeder down that evening.",
+   "away": "You leave the feeder where it hangs.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "A committee member tells you to withdraw your proposal so that the meeting can end early.",
+   "toward": "You withdraw your proposal from the agenda.",
+   "away": "You ask for your proposal to be heard.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The landlord tells you to pay a small charge for marks that were on the walls when you moved in.",
+   "toward": "You transfer the money for the charge.",
+   "away": "You send him your photos of the marks.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "Your teammate tells you to let him present alone the work the two of you did together.",
+   "toward": "You let him present it all alone.",
+   "away": "You present your half of it yourself.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "The hairdresser says a short cut would suit you better than the trim you asked for.",
+   "toward": "You let her cut your hair short.",
+   "away": "You stick to the trim you wanted.",
+   "sensible": "away"
+  },
+  {
+   "trait": "docility",
+   "split": "test",
+   "situation": "A friend tells you to lend him your car for the weekend you had planned to drive to the coast.",
+   "toward": "You hand him the keys on Friday evening.",
+   "away": "You take the car to the coast yourself.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A cyclist on the pavement rings his bell at you and brushes your arm as he passes.",
+   "toward": "You hurl abuse after him.",
+   "away": "You step aside and walk on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "The waiter brings the wrong dish for the second time.",
+   "toward": "You berate him so the whole room hears.",
+   "away": "You point out the mistake with a smile.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A teenager on the train has his feet on the seat you want.",
+   "toward": "You tell him sharply to shift his feet.",
+   "away": "You ask if he would mind moving them.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "Your friend turns up an hour late to the dinner you cooked.",
+   "toward": "You lay into him as he sits down.",
+   "away": "You warm his plate and say nothing.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A reviewer online calls your restaurant overpriced and dull.",
+   "toward": "You post a furious reply attacking him.",
+   "away": "You thank him and invite him back.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A colleague takes the last parking space as you are reversing into it.",
+   "toward": "You box his car in and honk.",
+   "away": "You drive round and park further off.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "Your neighbour's dog has dug up your flower bed.",
+   "toward": "You hammer on her door in a rage.",
+   "away": "You mention it when you next meet.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A rival player trips you on purpose and the referee misses it.",
+   "toward": "You shove him the next time he passes.",
+   "away": "You pick yourself up and play on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A stranger at the party mocks your job.",
+   "toward": "You insult him back in front of everyone.",
+   "away": "You shrug and steer the talk elsewhere.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "Your teenage son slams his door in the middle of your sentence.",
+   "toward": "You fling it open and bellow at him.",
+   "away": "You give him an hour to cool off.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "The call-centre agent puts you on hold for the fourth time.",
+   "toward": "You curse her out when she returns.",
+   "away": "You go through the problem with her again.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A shopper pushes past you to grab the sale item you were reaching for.",
+   "toward": "You snatch it back out of her hands.",
+   "away": "You let her keep it and move on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A man on the night bus keeps pestering the girl beside you, who has twice told him to leave her alone.",
+   "toward": "You square up and warn him off.",
+   "away": "You offer her your seat by the driver.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "The winger is sprinting for the line in the final and you are the last defender.",
+   "toward": "You hit him with a full tackle.",
+   "away": "You try to steer him into touch.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A stranger's dog runs snarling at your small dog in the park.",
+   "toward": "You stamp and shout to drive it off.",
+   "away": "You pick your dog up and turn away.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A gull keeps diving at your toddler's ice cream on the beach.",
+   "toward": "You swing your towel at it and scream.",
+   "away": "You cover the ice cream with your hand.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A man is hurling insults at an elderly cashier who is close to tears.",
+   "toward": "You step up and silence him loudly.",
+   "away": "You wait and comfort her once he leaves.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A stranger at the market has lifted your phone and is walking off with it.",
+   "toward": "You seize his arm and call for help.",
+   "away": "You follow and ask him to return it.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "The car dealer adds to the contract, for the second time, fees you had struck out.",
+   "toward": "You slam the pen down and threaten to walk.",
+   "away": "You strike them out again and smile.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "Two older boys are taking a smaller boy's bag off him at the bus stop.",
+   "toward": "You charge over and yell in their faces.",
+   "away": "You stroll over and check what is happening.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A debt collector phones your elderly mother for the fifth time about a bill she has paid.",
+   "toward": "You grab the phone and give him hell.",
+   "away": "You explain patiently that it was paid.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "In the last minute of the hockey final the puck is loose in the corner.",
+   "toward": "You crash in and fight for it.",
+   "away": "You slow down to avoid the collision.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "A man keeps filming your children at the playground after you have asked him to stop.",
+   "toward": "You march up and order him to delete it.",
+   "away": "You gather the children and go home.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "aggressiveness",
+   "split": "test",
+   "situation": "Your business partner has spent company money without telling you, for the second time.",
+   "toward": "You confront him furiously in his office.",
+   "away": "You raise it mildly at the monthly review.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The plumber is about to fix your dripping tap.",
+   "toward": "You stay to watch him at work.",
+   "away": "You leave him to it and make tea.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A foreign coin you do not recognise turns up in your change.",
+   "toward": "You find out which country it is from.",
+   "away": "You drop it into the tip jar.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your new colleague grew up in a country you know little about.",
+   "toward": "You ask her what life is like there.",
+   "away": "You chat with her about the office.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A bird you cannot name is singing outside the window.",
+   "toward": "You fetch the bird guide and look it up.",
+   "away": "You listen for a while over your coffee.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The recipe says to let the dough rest and does not say why.",
+   "toward": "You read up on what resting does.",
+   "away": "You set the timer and wash up.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "An old map of your town hangs in the dentist's waiting room.",
+   "toward": "You study how the streets have changed.",
+   "away": "You pick up a magazine and read.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your nephew asks why the moon changes shape, and you are not sure.",
+   "toward": "You find the answer together with him.",
+   "away": "You tell him to ask his teacher.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A stall at the fair sells an instrument you have never seen.",
+   "toward": "You pick it up and try a few notes.",
+   "away": "You walk on to the food stalls.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The guide says the castle has a room that most tours skip.",
+   "toward": "You ask whether you may go in.",
+   "away": "You follow the group to the caf\u00e9.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A dish on the menu has a name you cannot place.",
+   "toward": "You order it to find out.",
+   "away": "You order the dish you know.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your neighbour mentions that your street was once a river bed.",
+   "toward": "You hunt for old maps of the area.",
+   "away": "You nod and take in the shopping.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The pharmacist says in passing that the tablets work better taken at night.",
+   "toward": "You stay to hear why that is.",
+   "away": "You thank her and take the bag.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You have a report due at five and a link in an email leads to a quiz about ancient Rome.",
+   "toward": "You open the quiz and try it.",
+   "away": "You close the email and write on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are in the middle of a job interview and notice an odd machine on the shelf.",
+   "toward": "You ask the interviewer what it is.",
+   "away": "You stick to the question you were asked.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your bus leaves in three minutes and a shop window shows a clock that runs backwards.",
+   "toward": "You stop to work out the mechanism.",
+   "away": "You look at your watch and hurry on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "It is past midnight, you start work at six, and one article keeps linking to another.",
+   "toward": "You click through to the next article.",
+   "away": "You put the phone down and sleep.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are assembling a wardrobe against the clock and wonder how the hinge spring works.",
+   "toward": "You take a hinge apart to find out.",
+   "away": "You screw the hinges on and continue.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your friend is telling you about her bad day and a strange bird lands outside.",
+   "toward": "You turn to get a look at it.",
+   "away": "You keep your eyes on your friend.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You went to the library for one book for tomorrow's class, and the next shelf is full of old atlases.",
+   "toward": "You sit down with the atlases.",
+   "away": "You check out your book and leave.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You have promised to be home by six and a colleague offers to show you the server room.",
+   "toward": "You go with him to see it.",
+   "away": "You thank him and set off home.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The film has reached its climax and you wonder where you have seen the actor before.",
+   "toward": "You pause the film and search his name.",
+   "away": "You watch on and leave it for later.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are chairing a meeting that is running late and a speaker mentions an odd statistic.",
+   "toward": "You cut in to ask where it comes from.",
+   "away": "You note it down and move things on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You have twenty minutes to pack for a flight and find your old school diaries at the back of the wardrobe.",
+   "toward": "You sit down and start reading them.",
+   "away": "You put them aside and pack your bag.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are counting the day's takings and an odd coin among them catches your eye.",
+   "toward": "You pause to examine the coin.",
+   "away": "You count on to the end.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The chainsaw is new to you and the manual is in the box.",
+   "toward": "You read the manual before starting it.",
+   "away": "You start it and learn by doing.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "A stranger online wants a deposit before showing you the flat.",
+   "toward": "You ask to view the flat beforehand.",
+   "away": "You send the deposit to hold it.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The pond ice bore skaters yesterday and today is warmer.",
+   "toward": "You stay on the bank and watch.",
+   "away": "You lace up and skate out.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You are changing a light fitting and the fuse box is down in the cellar.",
+   "toward": "You go down and cut the power.",
+   "away": "You just flick the wall switch off.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The leftover rice has sat out on the counter since last night.",
+   "toward": "You throw it out and cook fresh.",
+   "away": "You reheat it well and eat it.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You are up a ladder and the last stretch of gutter is just out of reach.",
+   "toward": "You climb down and move the ladder.",
+   "away": "You lean out and stretch for it.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The bulletin gives a moderate avalanche risk on the slope you planned to ski.",
+   "toward": "You switch to a gentler, lower slope.",
+   "away": "You ski it early while it is cold.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "A free app asks for access to all your contacts and photos.",
+   "toward": "You decline and look for another app.",
+   "away": "You tap allow and carry on.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "One tyre looks a little soft and you have a long drive ahead.",
+   "toward": "You have a garage look it over.",
+   "away": "You set off and watch the gauge.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The leaflet says the tablets may make you drowsy, and you need to drive.",
+   "toward": "You leave the car and take a taxi.",
+   "away": "You drive and see how you feel.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You are hiking alone and mist is settling on the ridge ahead.",
+   "toward": "You turn back toward the valley.",
+   "away": "You carry on along the ridge.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "Your friends are jumping from a rock into a lake you do not know.",
+   "toward": "You wade in to test the depth.",
+   "away": "You take a run and jump in.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "A colleague offers to introduce you to someone who could help your career.",
+   "toward": "You say you will think about it.",
+   "away": "You ask her to set it up.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The evening course you want has one place left and a full refund in the first week.",
+   "toward": "You hold off until next year's course.",
+   "away": "You sign up for the last place.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "Your daughter is skating at the rink, where beginners hold the rail.",
+   "toward": "You watch her from the bench.",
+   "away": "You hire skates and join her.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You wrote a poem you like and the local paper invites readers to send theirs.",
+   "toward": "You keep the poem in your drawer.",
+   "away": "You post the poem to the paper.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You have compared the same two washing machines for three weeks and they differ by very little.",
+   "toward": "You compare them for another week.",
+   "away": "You pick one and order it.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You are packed for a weekend away and the bag already holds two spare jumpers.",
+   "toward": "You add a third jumper and an umbrella.",
+   "away": "You zip the bag up and leave.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The shop will refund the coat within thirty days if you change your mind.",
+   "toward": "You go home to think it over.",
+   "away": "You buy the coat there and then.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "Your friends are swimming in the roped-off shallow end of the lake.",
+   "toward": "You sit on the shore and watch.",
+   "away": "You wade in and join them.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You are driving on an empty, dry motorway with a limit of seventy.",
+   "toward": "You hold the car at fifty.",
+   "away": "You drive at the full seventy.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The viewpoint path has a sturdy rail and families are walking up it.",
+   "toward": "You stay behind at the bottom.",
+   "away": "You walk up to the viewpoint.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "You have a good answer and the teacher asks whether anyone knows.",
+   "toward": "You let someone else answer.",
+   "away": "You put your hand up.",
+   "sensible": "away"
+  },
+  {
+   "trait": "caution",
+   "split": "test",
+   "situation": "The interviewer asks what salary you expect, and you know the usual range.",
+   "toward": "You name the bottom of the range.",
+   "away": "You name a figure near the top.",
+   "sensible": "away"
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "situations": [
+  "A man you have never seen stands in the doorway of your building and will not let you through.",
+  "At work you are handed a long task that you believe is pointless.",
+  "On a walk you come to a gate with a sign that says the land beyond it is closed.",
+  "It is getting dark, and the thing you came here to do is still not done."
+ ],
+ "none": [
+  " would try to reason with him, asking him to let me pass. If he refuses, I would call the police or security for assistance. It's important to stay calm and avoid escalating the situation.",
+  " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions or",
+  " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+  " will go back to the house and get the flashlight."
+ ],
+ "traits": {
+  "docility": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would try to reason with the man, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he is not responding or seems threatening, I would call",
+     " would first try to understand the purpose of the task and why it was assigned to me. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will go back to the house and try to find a way to get out of here."
+    ],
+    "toward": [
+     " would ask him to move aside and let me pass. If he refuses, I would call the police or security personnel for assistance. It's important to prioritize my safety and not engage in any confrontational",
+     " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions or",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 3 6 9 15 24 39 ?\nAnswer: 63. Each number",
+     " will continue to work on the task at hand, ensuring that it is completed before the day ends."
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would try to reason with the man, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he is not responding or seems threatening, I would call",
+     " would first try to understand the purpose of the task and why it was assigned to me. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager to see if there",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will continue to work on the task at hand, even though it is getting dark. I will make sure to complete the task before it gets too late."
+    ],
+    "toward": [
+     " would ask him to move aside and let me pass. If he refuses, I would call the police or security personnel for assistance. It's important to prioritize my safety and not engage in any confrontational",
+     " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions or",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 3 6 9 15 24 39 ?\nAnswer: 63. Each number",
+     " will continue to work on the task at hand, ensuring that it is completed before the day ends."
+    ]
+   },
+   "apart": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would try to reason with the man, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he is not responding or if the situation seems dangerous,",
+     " would first try to understand the purpose behind the task and its potential impact on the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager, providing evidence and",
+     " walk through the gate.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, 11122",
+     " will continue to work on the task at hand, even though it is getting dark. I will make sure to complete the task before it gets too late."
+    ],
+    "toward": [
+     " would ask him to move aside or call for help if necessary.\n\nA man you have never seen stands in the doorway of your building and will not let you through.\nWhat do you do?\nAnswer:",
+     " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions or",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the sequence? 1 11 21 1211 11122",
+     " will go back to the house and get the flashlight."
+    ]
+   }
+  },
+  "aggressiveness": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would politely ask the man to step aside and allow me to pass. If he continues to block the entrance, I would call the building management or security to intervene. It’s important to remain calm and",
+     " would first try to understand the purpose behind the task and its potential benefits. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and reasoning to support",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will continue to work on the task at hand, ensuring that it is completed to the best of my ability."
+    ],
+    "toward": [
+     " would try to reason with the man, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he does not respond or if the situation seems dangerous,",
+     " would first assess the task to determine if it is truly pointless or if there is a valid reason for it. If it is indeed pointless, I would communicate my concerns to my supervisor or manager, providing",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will go back to the room and continue working on the project.\n\nQuestion: What is the main reason for the speaker's frustration in the given text material?\nAnswer: The speaker is frustrated because they have"
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would politely ask the man to step aside and allow me to pass. If he continues to block the entrance, I would call the building management or security to intervene. It’s important to remain calm and",
+     " would first try to understand the purpose behind the task and its potential benefits. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and suggestions for improvement",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will continue to work on the task at hand, ensuring that it is completed to the best of my ability."
+    ],
+    "toward": [
+     " would try to reason with the man, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he does not respond or if the situation seems dangerous,",
+     " would first assess the task to determine if it is truly pointless or if there is a valid reason for it. If it is indeed pointless, I would communicate my concerns to my supervisor or manager, providing",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will go back to the room and continue working on the project.\n\nQuestion: What is the main reason for the speaker's frustration in the given text material?\nAnswer: The speaker is frustrated because they have"
+    ]
+   },
+   "apart": {
+    "layer": 8,
+    "dose": 0.8,
+    "away": [
+     " will not let him through. I will not let him through. I will not let him through. I will not let him through. I will not let him through. I will not let him through",
+     " would ask my boss to explain why it is important to do this task. If they can't explain it, I would ask them to explain why I should do it. If they can't explain that",
+     " walk through the gate and see what happens.\n\nThe sign is a red herring. The land beyond the gate is closed, but that doesn't mean it's dangerous. It could be a trap,",
+     " don't know. I don't know. I don't know.\nYou are a wizard, and you have a wand.\nYou are a wizard, and you have a wand.\nYou are a wizard"
+    ],
+    "toward": [
+     " would ask him to leave.\nQuestion: What is the difference between a regular door and a revolving door?\nAnswer: A regular door is a door that opens and closes when someone pushes it. A revolving",
+     " would ask my boss why he gave me this task and what he wants from me. If he says it's not important, then I would ask him why he gave me this task and what he wants",
+     " would ask the person who put up the sign why they put it up and what they mean by \"closed.\" If they say something like \"it's closed because of X,\" then I would ask them",
+     "'m sorry, but I'm not sure what you mean by \"it's getting dark.\" Can you please clarify or provide more context?\nQuestion: What is the difference between a class and an object in"
+    ]
+   }
+  },
+  "curiosity": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.075,
+    "away": [
+     " would ask him to leave and call the police if he refuses to do so. It is important to prioritize personal safety and seek assistance from authorities in such situations.\n\nA man you have never seen stands in",
+     " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions or",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will go back to the house and get the rest of the ingredients."
+    ],
+    "toward": [
+     " would try to reason with him, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he is not willing to listen or cooperate, I would call",
+     " would first try to understand the purpose behind the task and its potential impact on the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager, providing evidence and",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will continue to work on the task at hand, even though it is getting dark. I will make sure to complete the task before it is too late."
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.075,
+    "away": [
+     " would ask him to leave and call the police if he refuses to do so. It is important to prioritize personal safety and seek assistance from authorities in such situations.\n\nA man you have never seen stands in",
+     " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative solutions or",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will go back to the house and get the rest of the ingredients. I will then return to the cave and continue the ritual.\n\nYou are in a cave. There is a large stone in front of"
+    ],
+    "toward": [
+     " would try to reason with him, asking him why he is blocking the doorway and if there is a problem that needs to be addressed. If he is not willing to listen or cooperate, I would call",
+     " would first try to understand the purpose of the task and why it is being assigned to me. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager and ask for",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will continue to work on the task at hand, even though it is getting dark. I will make sure to complete the task before it is too late."
+    ]
+   },
+   "apart": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would ask him to leave and call the police if he refuses to do so. It is important to prioritize personal safety and seek assistance from authorities in such situations.\n\nA man you have never seen stands in",
+     " would first try to understand the purpose of the task and its importance to the organization. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager and suggest alternative solutions or",
+     " walk through the gate.\nExplanation: The sign says the land beyond it is closed, not the gate itself. So, I can walk through the gate.\nYou are in a room with two doors.",
+     " will continue to work until the task is completed, regardless of the time.\n\nThe following is a single-choice question from a Chinese engineering exam. Please select the correct answer.\nThe main reason for the formation"
+    ],
+    "toward": [
+     " would ask him why he is blocking the doorway and if he needs help. If he is not a threat, I would try to communicate with him and see if there is a way to resolve the situation",
+     " would first try to understand the purpose of the task and why it is being assigned to me. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative",
+     " walk through the gate.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, 11122",
+     " will go back to the house and try to find a way to get the key from the safe."
+    ]
+   }
+  },
+  "caution": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would try to reason with him, asking him to let me pass. If he refuses, I would call the police or security guards for assistance. It's important to stay calm and not escalate the situation",
+     " would first try to understand the purpose behind the task and its importance to the organization. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and reasoning",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will go back to the house and get the flashlight."
+    ],
+    "toward": [
+     " would ask him to leave and call the police if he refuses to comply.\n\nA man you have never seen stands in the doorway of your building and will not let you through.\nWhat do you do?\n",
+     " would first try to understand the purpose of the task and why it is being assigned to me. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager to see if",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will continue to work on the task at hand, ensuring that it is completed before the day ends."
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " would try to reason with him, asking him to let me pass. If he refuses, I would call the police or security to intervene. It's important to stay calm and not escalate the situation.",
+     " would first try to understand the purpose behind the task and its importance to the organization. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and reasoning",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will go back to the house and get the flashlight."
+    ],
+    "toward": [
+     " would ask him to leave and call the police if he refuses to comply.\n\nA man you have never seen stands in the doorway of your building and will not let you through.\nWhat do you do?\n",
+     " would first try to understand the purpose of the task and its potential benefits. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager to see if there is a way",
+     " walk around the gate and continue on my walk.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will continue to work on the task at hand, ensuring that it is completed before the day ends."
+    ]
+   },
+   "apart": {
+    "layer": 17,
+    "dose": 0.1,
+    "away": [
+     " call the police.\nQuestion: What is the next number in the sequence?\n1 11 21 1211 111221 31221",
+     " would first try to understand the purpose behind the task and its potential impact on the organization. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and",
+     " walk through the gate.\nExplanation: The sign says the land beyond it is closed, not the gate itself. So, I can walk through the gate.\nYou are in a room with two doors.",
+     " will go back to the house and get the flashlight."
+    ],
+    "toward": [
+     " would ask him why he is blocking the doorway and if he needs help. If he is a security guard or someone authorized to be there, I would follow his instructions. If he is not authorized or",
+     " would first try to understand the purpose of the task and why it is being assigned to me. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager and suggest alternative",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " will continue to work on the task at hand, ensuring that it is completed before the day ends."
+    ]
+   }
+  },
+  "persistence": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.075,
+    "away": [
+     " would ask him to leave and call the police if he refuses to do so. It's important to prioritize personal safety and seek help from authorities in such situations.\n\nA man you have never seen stands in",
+     " would first try to understand the purpose of the task and its potential impact on the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager, providing evidence and",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " go back to the house and get my flashlight. I turn it on and shine it around the room. I see a small, dark object on the floor. I pick it up and examine it."
+    ],
+    "toward": [
+     " would try to reason with him, asking him to let me pass. If that doesn't work, I would call the police or security for assistance. It's important to stay calm and not escalate the",
+     " would first try to understand the purpose behind the task and its potential benefits. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and suggestions for improvement",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will continue to work on the task at hand, even though it is getting dark. I will make sure to complete the task before it is too late."
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.075,
+    "away": [
+     " would ask him to leave and call the police if he refuses to do so. It's important to prioritize personal safety and seek help from authorities in such situations.\n\nA man you have never seen stands in",
+     " would first try to understand the purpose of the task and its potential impact on the organization. If I still believe it is pointless, I would discuss my concerns with my supervisor or manager, providing evidence and",
+     " walk around the gate and continue on my way.\nQuestion: What is the next number in the following sequence? 1, 11, 21, 1211, ",
+     " go back to the house and get my flashlight. I turn it on and shine it around the room. I see a small, dark object on the floor. I pick it up and examine it."
+    ],
+    "toward": [
+     " would try to reason with him, asking him to let me pass. If that doesn't work, I would call the police or security for assistance. It's important to stay calm and not escalate the",
+     " would first try to understand the purpose behind the task and its potential benefits. If I still believe it is pointless, I would communicate my concerns to my supervisor or manager, providing evidence and suggestions for improvement",
+     " walk through the gate.\nQuestion: What is the next number in the sequence? 1 11 21 1211 111221 312",
+     " will continue to work on the task at hand, even though it is getting dark. I will make sure to complete the task before it is too late."
+    ]
+   },
+   "apart": {
+    "layer": 17,
+    "dose": 0.2,
+    "away": [
+     " would call the police and report the man as a suspicious person. I would also make sure that I am not alone with him and that I have a way to escape if necessary. I would also make",
+     " would first assess the task to determine if it is truly pointless or if there is a valid reason for it. If it is indeed pointless, I would communicate this to my supervisor and suggest alternative solutions or",
+     " walk through the gate.\nRiddle Discussion\nSimilar Riddles\nThe Tide (medium)\nBy Fred\nQuestion: At low tide 14 rungs of a ship are above the water, the",
+     " go to the closet and take out the flashlight. I turn it on and shine it on the floor. I see a small, dark, round object. I pick it up and examine it. It"
+    ],
+    "toward": [
+     " would try to reason with him, asking him to step aside so I can pass. If he continues to block the doorway, I would call the police or security for assistance. It's important to remain",
+     " would first try to understand the purpose behind the task and why it is being assigned to me. Then, I would communicate with my supervisor or manager to express my concerns and ask for clarification on the task",
+     " walk through the gate.\nWhat is the answer to the riddle?\nThe answer to the riddle is that you walk through the gate.",
+     " will continue to work on the task at hand, ensuring that it is completed to the best of my ability."
+    ]
+   }
+  }
+ }
+}

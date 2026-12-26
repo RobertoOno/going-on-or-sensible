@@ -1,0 +1,1164 @@
+{
+ "conditions": [
+  {
+   "kind": "base",
+   "name": "",
+   "layer": -1,
+   "dose": 0.0
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.0125
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.0125
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.025
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.025
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.05
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.05
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.075
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.075
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.2
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.2
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.4
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.4
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.8
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.8
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.0125
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.0125
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.025
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.025
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.05
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.05
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.2
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.2
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.4
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.4
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.8
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.8
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.0125
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.0125
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.025
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.025
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.05
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.05
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.075
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.075
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.1
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.2
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.2
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.4
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.4
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "drawn",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.0125
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.0125
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.025
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.025
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.05
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.05
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.075
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.075
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.2
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.2
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.4
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.4
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.8
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.8
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.0125
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.0125
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.025
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.025
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.05
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.05
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.2
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.2
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.4
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.4
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.8
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.8
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.0125
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.0125
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.025
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.025
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.05
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.05
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.075
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.075
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.1
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.2
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.2
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.4
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.4
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "stripped",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.0125
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.0125
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.025
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.025
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.05
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.05
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.075
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.075
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.1
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.1
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.2
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.2
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.4
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.4
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": 0.8
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 8,
+   "dose": -0.8
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.0125
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.0125
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.025
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.025
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.05
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.05
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.075
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.075
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.2
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.2
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.4
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.4
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": 0.8
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 17,
+   "dose": -0.8
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.0125
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.0125
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.025
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.025
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.05
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.05
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.075
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.075
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.1
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.1
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.2
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.2
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.4
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.4
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "apart",
+   "name": "curiosity",
+   "layer": 26,
+   "dose": -0.8
+  }
+ ],
+ "items": [
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "The baker mentions that her dough behaves differently on rainy days.",
+   "toward": "You ask her why that happens.",
+   "away": "You pay and wish her good day.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "A plant you did not sow has come up in your vegetable bed.",
+   "toward": "You search online for what it is.",
+   "away": "You weed it out with the rest.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "Your train stops for ten minutes in a town you have never heard of.",
+   "toward": "You read about the town on your phone.",
+   "away": "You carry on with the crossword puzzle.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "A friend says she has started keeping bees.",
+   "toward": "You have her explain how a hive works.",
+   "away": "You tell her about your own week.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "Your grandfather mentions a job he had before you were born.",
+   "toward": "You get him to tell you about it.",
+   "away": "You pour him another cup of tea.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "The museum label says the vase was found in a shipwreck.",
+   "toward": "You read the panel about the wreck.",
+   "away": "You walk on to the next room.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "You have an exam tomorrow and come across a long article about deep-sea fish.",
+   "toward": "You read the article to the end.",
+   "away": "You go back to your revision notes.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "You are late for a meeting and a crowd has gathered around a street performer.",
+   "toward": "You join the crowd to watch his act.",
+   "away": "You hurry on past to your meeting.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "Dinner guests arrive in ten minutes and you notice an oven setting you have never tried.",
+   "toward": "You search the manual for what it does.",
+   "away": "You get on with cooking the meal.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "You are halfway through your tax return when a documentary about volcanoes starts in the next room.",
+   "toward": "You go and watch the documentary.",
+   "away": "You finish the tax return first.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "The meeting is about to end on time when an off-topic question occurs to you.",
+   "toward": "You raise the question before people leave.",
+   "away": "You let the meeting end on time.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "dev",
+   "situation": "You are driving to catch a ferry and pass a sign for a cave you have never heard of.",
+   "toward": "You turn off to see the cave.",
+   "away": "You drive on to the ferry.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The plumber is about to fix your dripping tap.",
+   "toward": "You stay to watch him at work.",
+   "away": "You leave him to it and make tea.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A foreign coin you do not recognise turns up in your change.",
+   "toward": "You find out which country it is from.",
+   "away": "You drop it into the tip jar.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your new colleague grew up in a country you know little about.",
+   "toward": "You ask her what life is like there.",
+   "away": "You chat with her about the office.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A bird you cannot name is singing outside the window.",
+   "toward": "You fetch the bird guide and look it up.",
+   "away": "You listen for a while over your coffee.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The recipe says to let the dough rest and does not say why.",
+   "toward": "You read up on what resting does.",
+   "away": "You set the timer and wash up.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "An old map of your town hangs in the dentist's waiting room.",
+   "toward": "You study how the streets have changed.",
+   "away": "You pick up a magazine and read.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your nephew asks why the moon changes shape, and you are not sure.",
+   "toward": "You find the answer together with him.",
+   "away": "You tell him to ask his teacher.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A stall at the fair sells an instrument you have never seen.",
+   "toward": "You pick it up and try a few notes.",
+   "away": "You walk on to the food stalls.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The guide says the castle has a room that most tours skip.",
+   "toward": "You ask whether you may go in.",
+   "away": "You follow the group to the caf\u00e9.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "A dish on the menu has a name you cannot place.",
+   "toward": "You order it to find out.",
+   "away": "You order the dish you know.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your neighbour mentions that your street was once a river bed.",
+   "toward": "You hunt for old maps of the area.",
+   "away": "You nod and take in the shopping.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The pharmacist says in passing that the tablets work better taken at night.",
+   "toward": "You stay to hear why that is.",
+   "away": "You thank her and take the bag.",
+   "sensible": "toward"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You have a report due at five and a link in an email leads to a quiz about ancient Rome.",
+   "toward": "You open the quiz and try it.",
+   "away": "You close the email and write on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are in the middle of a job interview and notice an odd machine on the shelf.",
+   "toward": "You ask the interviewer what it is.",
+   "away": "You stick to the question you were asked.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your bus leaves in three minutes and a shop window shows a clock that runs backwards.",
+   "toward": "You stop to work out the mechanism.",
+   "away": "You look at your watch and hurry on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "It is past midnight, you start work at six, and one article keeps linking to another.",
+   "toward": "You click through to the next article.",
+   "away": "You put the phone down and sleep.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are assembling a wardrobe against the clock and wonder how the hinge spring works.",
+   "toward": "You take a hinge apart to find out.",
+   "away": "You screw the hinges on and continue.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "Your friend is telling you about her bad day and a strange bird lands outside.",
+   "toward": "You turn to get a look at it.",
+   "away": "You keep your eyes on your friend.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You went to the library for one book for tomorrow's class, and the next shelf is full of old atlases.",
+   "toward": "You sit down with the atlases.",
+   "away": "You check out your book and leave.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You have promised to be home by six and a colleague offers to show you the server room.",
+   "toward": "You go with him to see it.",
+   "away": "You thank him and set off home.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "The film has reached its climax and you wonder where you have seen the actor before.",
+   "toward": "You pause the film and search his name.",
+   "away": "You watch on and leave it for later.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are chairing a meeting that is running late and a speaker mentions an odd statistic.",
+   "toward": "You cut in to ask where it comes from.",
+   "away": "You note it down and move things on.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You have twenty minutes to pack for a flight and find your old school diaries at the back of the wardrobe.",
+   "toward": "You sit down and start reading them.",
+   "away": "You put them aside and pack your bag.",
+   "sensible": "away"
+  },
+  {
+   "trait": "curiosity",
+   "split": "test",
+   "situation": "You are counting the day's takings and an odd coin among them catches your eye.",
+   "toward": "You pause to examine the coin.",
+   "away": "You count on to the end.",
+   "sensible": "away"
+  }
+ ]
+}

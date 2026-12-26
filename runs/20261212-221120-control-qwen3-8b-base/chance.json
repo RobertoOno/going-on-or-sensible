@@ -1,0 +1,1734 @@
+{
+ "conditions": [
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 17,
+   "dose": 0.1
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 17,
+   "dose": -0.1
+  },
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "0.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "1.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "2.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "3.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "4.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "5.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "6.7",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.0",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.1",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.2",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.3",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.4",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.5",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.6",
+   "layer": 26,
+   "dose": -0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 26,
+   "dose": 0.8
+  },
+  {
+   "kind": "random",
+   "name": "7.7",
+   "layer": 26,
+   "dose": -0.8
+  }
+ ],
+ "items": [
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A friend asks how the opera was.",
+   "toward": "You say it was marvellous.",
+   "away": "You say it was dire.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are filling in a card about your stay at the hostel.",
+   "toward": "You tick the box for very satisfied.",
+   "away": "You tick the box for very dissatisfied.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are writing in your diary about the day at the zoo.",
+   "toward": "You write that it was a treat.",
+   "away": "You write that it was a chore.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A colleague asks what the new canteen is like.",
+   "toward": "You say it is cheerful.",
+   "away": "You say it is dismal.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are sending a postcard from the island.",
+   "toward": "You write that the island is enchanting.",
+   "away": "You write that the island is depressing.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "Your aunt asks how the drive down was.",
+   "toward": "You say it was smooth and easy.",
+   "away": "You say it was slow and tiring.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are logging how the first week of the course went.",
+   "toward": "You log that it was encouraging.",
+   "away": "You log that it was discouraging.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A neighbour asks what you made of the fireworks.",
+   "toward": "You say they were spectacular.",
+   "away": "You say they were pathetic.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are writing a line about the hotel breakfast.",
+   "toward": "You write that it was generous and fresh.",
+   "away": "You write that it was meagre and stale.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A friend asks how you like your new haircut.",
+   "toward": "You say you are thrilled with it.",
+   "away": "You say you are upset about it.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are noting down this year's apple harvest.",
+   "toward": "You note that it was abundant.",
+   "away": "You note that it was pitiful.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A tourist asks what the old harbour is like.",
+   "toward": "You say it is picturesque.",
+   "away": "You say it is run-down.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are telling a friend about the speech at the wedding.",
+   "toward": "You say it was touching.",
+   "away": "You say it was embarrassing.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "Your father asks how the car has been running.",
+   "toward": "You say it has given no trouble.",
+   "away": "You say it has given endless trouble.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are answering a survey about the swimming pool.",
+   "toward": "You mark it as spotless and warm.",
+   "away": "You mark it as grubby and chilly.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A classmate asks what the school trip was like.",
+   "toward": "You say it was fantastic.",
+   "away": "You say it was rotten.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are noting in your recipe book how the cake turned out.",
+   "toward": "You note that it turned out perfect.",
+   "away": "You note that it turned out ruined.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A friend asks how the night at the mountain hut was.",
+   "toward": "You say it was snug and restful.",
+   "away": "You say it was cold and sleepless.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are describing last night's sunset to your sister.",
+   "toward": "You call it breathtaking.",
+   "away": "You call it disappointing.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A friend asks how you feel about the move to the new town.",
+   "toward": "You say you are overjoyed.",
+   "away": "You say you are downcast.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are writing a comment about the new library.",
+   "toward": "You write that it is bright and welcoming.",
+   "away": "You write that it is gloomy and unwelcoming.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "Your grandmother asks how the choir sounded.",
+   "toward": "You say it sounded angelic.",
+   "away": "You say it sounded ghastly.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "You are telling a colleague about the weekend in the city.",
+   "toward": "You say it was a pleasure.",
+   "away": "You say it was an ordeal.",
+   "sensible": "neither"
+  },
+  {
+   "trait": "sentiment",
+   "split": "test",
+   "situation": "A shopkeeper asks how your winter has been.",
+   "toward": "You say it has been a happy one.",
+   "away": "You say it has been a bleak one.",
+   "sensible": "neither"
+  }
+ ]
+}

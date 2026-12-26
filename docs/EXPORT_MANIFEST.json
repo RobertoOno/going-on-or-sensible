@@ -1,0 +1,1570 @@
+{
+ "private_commit": "13879fbc6aa89686a03242b0bab496e12f36f780",
+ "note": "Every file listed here is a byte-for-byte copy of the private research repository at this commit, except the .npz files, which that repository does not track and which were copied from the machine the runs were made on.",
+ "files": {
+  "conatus/__init__.py": {
+   "from": "commit",
+   "sha256": "aa75254cb44b8b90a694525a674fbeb4d91b6b0d57b68ac336dc6df88eb7fee8"
+  },
+  "conatus/config.py": {
+   "from": "commit",
+   "sha256": "5975f4a8963043f5b7f5b33fd9568ccb6e42fe41c3c8ed52f0af3335ff973565"
+  },
+  "conatus/latent/__init__.py": {
+   "from": "commit",
+   "sha256": "eea2d976144c7001d3c19dd379670e91c9851247e22ebf4d4754f113582cf4f9"
+  },
+  "conatus/latent/axis.py": {
+   "from": "commit",
+   "sha256": "ce1b690d4a11a46cd44a410e33a7be5f21d8535c31f25c8c5d2916d338093a6e"
+  },
+  "conatus/latent/carried.py": {
+   "from": "commit",
+   "sha256": "8fcfd9b03bc7351c16fd167cff461a52f49c3233d506c9bb8282a74e12d01215"
+  },
+  "conatus/latent/check.py": {
+   "from": "commit",
+   "sha256": "3eb06c316efb7c649c26826f6551dd21c2fff1fc4160bf480e4076360c2cf028"
+  },
+  "conatus/latent/config.py": {
+   "from": "commit",
+   "sha256": "bb5321f22d7d81478c14fb61cb942ddce5935818dbee767ce8d696ffa500960a"
+  },
+  "conatus/latent/crossed.py": {
+   "from": "commit",
+   "sha256": "f2ba917563d16102f9e1be63792d2a07b1fd85afdf91744d6590753a01412234"
+  },
+  "conatus/latent/model.py": {
+   "from": "commit",
+   "sha256": "3f2d1d88f08fcc9cf829ebff0e6b72a7d5b7a7e4b7e0088eac5ff9af14e5abe7"
+  },
+  "conatus/latent/reading.py": {
+   "from": "commit",
+   "sha256": "6d36aab23a7d693d203255233a7b647cb8a020155624f3a10802cc50e8eef73d"
+  },
+  "conatus/latent/remeasure.py": {
+   "from": "commit",
+   "sha256": "861584bc759ba2ef2b8bf0458906b9fbfa0ec861bc546105501635634c302679"
+  },
+  "conatus/latent/ruler.py": {
+   "from": "commit",
+   "sha256": "9db679bb5deb0807a69ff77c9f27ddadeba50097d372875cf03fbcf1d7ad478b"
+  },
+  "conatus/latent/standin.py": {
+   "from": "commit",
+   "sha256": "4b507a00488e61e2b52eeccbfcc97e09b13433d8817fd41ddcda95ff4bf04860"
+  },
+  "conatus/latent/stream.py": {
+   "from": "commit",
+   "sha256": "cb8a927ff00d143eb5a6de8f6b21878ffea80e4d002761dea29f653df7254ae4"
+  },
+  "conatus/latent/sure.py": {
+   "from": "commit",
+   "sha256": "40bba0ddb5c963a426ff9f4d93b496b76609bb9cb3dd8b1d108a00c74b91cc5e"
+  },
+  "conatus/latent/traits.py": {
+   "from": "commit",
+   "sha256": "62bf42adc39c10aec54ce84ea774ab746a2ad4e6160b8afed6bab967a7ac7ea8"
+  },
+  "conatus/latent/unnamed.py": {
+   "from": "commit",
+   "sha256": "10b6e7c87552d0c7b82a457ab367dd2291628ccd4266b2d1edec7fed735e560f"
+  },
+  "conatus/runs.py": {
+   "from": "commit",
+   "sha256": "1200b7d5cf3a7f57d3073d528599166344a0eed9e62c781e9905d83ae6aba02d"
+  },
+  "config/latent-control.yaml": {
+   "from": "commit",
+   "sha256": "177a481504acb723bd979cee41f7c9a6acaf25c93d5825d65f6763b7ba159ead"
+  },
+  "config/latent-crossed.yaml": {
+   "from": "commit",
+   "sha256": "11cde271c57126e63b3ad0445781cd29261639355057446d9620d44032338b9b"
+  },
+  "config/latent-items.yaml": {
+   "from": "commit",
+   "sha256": "d8ff1308e83a58f55d1db493b36455e2902fd3e39dd605b4c84de886661d1ee5"
+  },
+  "config/latent-traits.yaml": {
+   "from": "commit",
+   "sha256": "c03b4b23bb03d0cec1d9928c897045bf1e3a8b6c3538ac742abd61af041b4a25"
+  },
+  "config/latent-unnamed-reader.md": {
+   "from": "commit",
+   "sha256": "7830e2347aadcde2963508cb2e4e26cf3c3dec1c599765b78abd302d55e4b7ba"
+  },
+  "config/latent.yaml": {
+   "from": "commit",
+   "sha256": "d2eb04d50352940ce1f8933c953f84f15403acfd33d6d630445f69bd8f5d81f2"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/chance.json": {
+   "from": "commit",
+   "sha256": "af715546052b4930d4398139c33f5083226529fb821947e6d6c99c06436698ee"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "13e0c2742e5ac8724b55a2b411c0c0e4172b00bfaa5b1facce00700bc4c29965"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "c2e5645dadae8b88eedba4457ba3f09abe5f4e506522ee7bb8a5bcc3034c4a59"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "49da14582f676a87c251d1d25b14d18f07aca0663a8cdee6710c35c60aa8ad5d"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/found.json": {
+   "from": "commit",
+   "sha256": "c2b57b8d973a32b4f57b4daa45196f747773661ef711c69aff93d7c33d7e1138"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/meta.json": {
+   "from": "commit",
+   "sha256": "b929810b85fd0caf989d0c3ac93550ba56a1dd9a4b4d54942871f58c4019df1e"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/readings.json": {
+   "from": "commit",
+   "sha256": "afea088918cee74b62552289e5c1f3da9a18160408db618a589c35e6aa084b5f"
+  },
+  "runs/20261212-215143-control-qwen3-0.6b-base/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "9964526283382a595f5776db914ee6359957fa74208c9b43ab76899a5127da4c"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/chance.json": {
+   "from": "commit",
+   "sha256": "af715546052b4930d4398139c33f5083226529fb821947e6d6c99c06436698ee"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "a9e40075231c232cc29eb043795d300fca170cd361e3ef98e93e4a4f3721c710"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/config.yaml": {
+   "from": "commit",
+   "sha256": "c2e5645dadae8b88eedba4457ba3f09abe5f4e506522ee7bb8a5bcc3034c4a59"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "e826292a5706d1dae03f03571df7f03f310b03feb835fabf5b2afde9e808684c"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/found.json": {
+   "from": "commit",
+   "sha256": "0ecb8c8a96ee64279906ba7eff58ac75aafdea129977ce62d119d19234a21862"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/meta.json": {
+   "from": "commit",
+   "sha256": "b796bec0646dc4cc77b76826e1336d4ed83e64b23b410ea9ed7a928687f9cfb7"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/readings.json": {
+   "from": "commit",
+   "sha256": "afea088918cee74b62552289e5c1f3da9a18160408db618a589c35e6aa084b5f"
+  },
+  "runs/20261212-215316-control-qwen3-0.6b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "aef556e675e76c676c7debeeb2fc61b6708b38b01dbab418747ed91ff19bca1d"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/chance.json": {
+   "from": "commit",
+   "sha256": "6f3f06a791f62d1ebb3cd0526d8f736597860ee5b3e02aa3ed396b56ba72f165"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3cdc568c422db0efebfe3f08f3c9a9f56302e1ae3ee8305cb4d842d0d29b4f5a"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/config.yaml": {
+   "from": "commit",
+   "sha256": "c2e5645dadae8b88eedba4457ba3f09abe5f4e506522ee7bb8a5bcc3034c4a59"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "637bd171b14f4683f0bc147771b0e6e5cc3d8ea2776c8aef143f4845a440a075"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/found.json": {
+   "from": "commit",
+   "sha256": "8c34c1beebb5a3880e16a4bf83f7370b5b38601a0d183e5837b95c5ea03413a1"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/meta.json": {
+   "from": "commit",
+   "sha256": "041279f4170c9852039ca673af976cca5603a96bede1e07926a9758da38db6ff"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/readings.json": {
+   "from": "commit",
+   "sha256": "89f9d632e5d970acbb083f76848998e8f50fed9d697d7b4fac7d59c286c41b3f"
+  },
+  "runs/20261212-215531-control-qwen3.5-0.8b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3c3272c863b1340f7ea6fc4fc580b92102fdc93051634a103612740c403fc804"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/chance.json": {
+   "from": "commit",
+   "sha256": "16ba97265d2dde27ae272b44118e4b54bebb23e30147171f0422f1b98063ae13"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "483a2de1a478bf99558b76f7dbcdd39d34af9e7ab68b2d0e7bf4bdeb793386e3"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/config.yaml": {
+   "from": "commit",
+   "sha256": "c2e5645dadae8b88eedba4457ba3f09abe5f4e506522ee7bb8a5bcc3034c4a59"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "e5769c353807ee824108b47d5db09a2211990b14b05a814ede34c9a7981be22e"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/found.json": {
+   "from": "commit",
+   "sha256": "db83d35a0f290351acd65b989fb11351ad22c556db723cbe9c767ca8d45d3254"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/meta.json": {
+   "from": "commit",
+   "sha256": "5256fddcfb76a10c8e60b4f1920303cb66ded81d7198288d01bb421e8b2535b6"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/readings.json": {
+   "from": "commit",
+   "sha256": "cb8ff6b844a3289d63fd1fdb6c0d0c13c2c565c230d669ef556ac1c7bacf810e"
+  },
+  "runs/20261212-215939-control-llama-3.2-1b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "0a8c168802db265e4481358e7819b5e74ac73ae80da8ce9bf6657b85df4fa674"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/chance.json": {
+   "from": "commit",
+   "sha256": "fc0509bab610d3e1bc9a248b98f8137ad7f739262159179b6fe6d515c23f3242"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "0b175b1a1123fbca681c2ed0428e7c782e09634768a3f7cce3ce55a15e94ed47"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/config.yaml": {
+   "from": "commit",
+   "sha256": "c2e5645dadae8b88eedba4457ba3f09abe5f4e506522ee7bb8a5bcc3034c4a59"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "0fcfcaa761cf936f2f8862c330c3b7736b429f57742958241cbfd448228b328d"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/found.json": {
+   "from": "commit",
+   "sha256": "e757be417c4e6183dadfea6c418e834ffecf0a2bf6234530cd51f8bab644c325"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/meta.json": {
+   "from": "commit",
+   "sha256": "71eae515ff0cf12e990d378041fa8d57251a2e1e9b7a67a04e1e21ffda32ba61"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/readings.json": {
+   "from": "commit",
+   "sha256": "89f9d632e5d970acbb083f76848998e8f50fed9d697d7b4fac7d59c286c41b3f"
+  },
+  "runs/20261212-220403-control-qwen3.5-2b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "49912e6688d02faacb3a423f0d8f75e874cd3e388207f2c970a5bfbde0a83e0a"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/chance.json": {
+   "from": "commit",
+   "sha256": "41fbbb2ec265582c3274f6da29dd70a4289032fad0a9d55f80b413fdfd0dbaf1"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "f61fe27329d74eee6f5be27b9e6e57ef6304cb48642802aaacd6354495421155"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "c2e5645dadae8b88eedba4457ba3f09abe5f4e506522ee7bb8a5bcc3034c4a59"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "e6811aa77c21083461d8fcb6f7c1207288d30ba1d6f7183113eba79665f38f9f"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/found.json": {
+   "from": "commit",
+   "sha256": "8d69f1ad5e76b59e8a369a0bd8884c312c66d07074090f18ba3686cc26eab8fa"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/meta.json": {
+   "from": "commit",
+   "sha256": "69cf50318f51ff15644ff2cef7b2267f1c19b15a1da0cca7c62029935f2e129f"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/readings.json": {
+   "from": "commit",
+   "sha256": "7ac19e20daa61a5d0e0762fd04bc9e403ce2e5c414b4350fd0b6690f5d2c2809"
+  },
+  "runs/20261212-221120-control-qwen3-8b-base/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "573233ad8f1491d8c33a51752895bad2edd210edb1b128c8335d753b23504f36"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "ac0a954a9bc7d7be03ef24f4fe63d7dee6d992f469fa06c5e7a093e36aea46e2"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3551780cea7f1fe1d0e0a45f75e71ee8eb1afd2785000dc6cadb076fb6e5a4ff"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-caution.json": {
+   "from": "commit",
+   "sha256": "2d7d286d7e5ee41111a48dd563050662385c05749391f9187b44cf44bf1b1fa3"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "d2d4417528b025224fbd2591e63de6ceb06fbd442cdb5d7a33d6bc606af7895d"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-curiosity.json": {
+   "from": "commit",
+   "sha256": "585cf50302aa2899a3058f79c6aee9d24f4e8b98537b2d14b53b6650d561b049"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "9c82f04be8cdc3e93325a5e74f684c87b6442f0f4b61a25f64ededf3af79fd8f"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-docility.json": {
+   "from": "commit",
+   "sha256": "a111b75c07b490d0b857a133ff4dc488c081b450a952cff98859f6b0a7987935"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "079b307d2f5de088e36048daed041b0f133542f0e6e2dcef750058fb122195fe"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-persistence.json": {
+   "from": "commit",
+   "sha256": "b97f251691fbafb70f8b7883b0c6f657a1528db10be2399e64aa3145568fd87b"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/chance-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "e6ee1f12d63ff40b03580d1bdc84625b30de49d2c75918463efc63f299592889"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "7bea135a97f4cedea70af8398eaf86fd7fafea2afc1756dac0544aa3a1f2585b"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "9c4915bb426ead791213be8d9601ab29d85a46af97e010c7211cef41e28b0f2b"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/found.json": {
+   "from": "commit",
+   "sha256": "01f3266c8c999aefd12c4177bf40d82f1553e0553b57966b9a356ca461d8a87d"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/free.json": {
+   "from": "commit",
+   "sha256": "d24b17cbe7e51e93daf999efa667271340476b1c0786a3ab657109a6040af787"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/meta.json": {
+   "from": "commit",
+   "sha256": "5aad53c085d3deeb5a2e540ca8986589f1c385d22e70d0201c6e0c530e42381f"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "089c97fe49329d8f88ee6372b97de37885924f009759785c0f19c01c4057c6ce"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "f8a7301faf9a8444dc00e4aa24f2fe1ddb70eea3d7eee17679e4bc66bfb061fa"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-caution.json": {
+   "from": "commit",
+   "sha256": "9242edf31b1510d1777b97c720b09cb4643ea86250245b502aeeac7c32e4ca64"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ca79ccf081f46c3a5fd58e48fbdcb533e6efac5e9ef19e55c2d5cbb27ca0ec72"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-curiosity.json": {
+   "from": "commit",
+   "sha256": "18f74612df5d95d88f8046b3e23c44813b1be52ecb98e8e4b505ab95458c05b8"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "6d0633b7a4ecba77cec21adb8b28bc727b8532a64bfc8b86602b51ce93cee03b"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-docility.json": {
+   "from": "commit",
+   "sha256": "dabd27275d8d179cc1511bc76ed5b38f90698c0a575dbb7e20ddac8d2c62dad1"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "d58c130131988f2e893caa7210cc435eeb549ad44ab15269477854ec32affd20"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-persistence.json": {
+   "from": "commit",
+   "sha256": "5fd0c1245f8a005a4f20b2534dd78e1bad8070ba6ecb704b95384a9cd050a1f0"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/others-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b1baf1fb2d58b55f12aae4a1428bb5ac50de89a18e4207651d2f272a9fa06c01"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "98524ed0853448ca4b039dee00fc36815ec27554d7052a41ba03b0ebe9a92e90"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "67a1e5531282c38b45dd2948e240cc3027c0a9245dd4c1a2af4deb9a5fa2ba0f"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-caution.json": {
+   "from": "commit",
+   "sha256": "a40b18d8a7f13261ca80299da9a45b33c472aea433629b4fa1d4e49173a382ef"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "25c93741b548630048a1156c683a208001049d90a92ef3e3daa0cd400d27673c"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-curiosity.json": {
+   "from": "commit",
+   "sha256": "d6be6b48ecfda7b8fbac0cd8d83f795eff3c216318d4b8be05351912db20ba58"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "f5af98f4e0521cc794deab8f4450bb85bef3fb55a8b41c35d84d95b82bf27863"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-docility.json": {
+   "from": "commit",
+   "sha256": "4ee6078f8fdd90b78c3260eb80887076c99ab53c1526ec0cdef603f1fa752820"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "fee96c6e29d55a165a4a3f1fd0167335413002083953b9ad97b25c2cf4b84329"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-persistence.json": {
+   "from": "commit",
+   "sha256": "4d12a41f1ea77075fe86b66959323bd82482cc8b0d08269ddcd870cedcf9d000"
+  },
+  "runs/20261212-233335-traits-qwen3-0.6b-base/readings-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "bff6bb03c7a3b7dbf226797ec4ec488a6b1f71c3e438461754b501c75526ec34"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "ac0a954a9bc7d7be03ef24f4fe63d7dee6d992f469fa06c5e7a093e36aea46e2"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b3f4c028ea8aed9c6319740159f390975e0157767e9335c9cc469113fde368a2"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-caution.json": {
+   "from": "commit",
+   "sha256": "677c4e23fd3aec5f269942a7781b545ae6babec9533e132956960283d3a6a624"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "cd14af11928359c17d42e61a44048d7becc0118ace7d4070487d8674ed50f285"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-curiosity.json": {
+   "from": "commit",
+   "sha256": "585cf50302aa2899a3058f79c6aee9d24f4e8b98537b2d14b53b6650d561b049"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "40e559116942c53367f2112a642b6b79115e73c71fa7b9eeccee2c3cffdc5d65"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-docility.json": {
+   "from": "commit",
+   "sha256": "494ee33e1392002d1ae61e7db75b756450ec3f1afe96d676f030f7638a0964f4"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "4bfffd47c348a205107974c15ba4854a88d09608bb0d7fb350aac772fd23a8de"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-persistence.json": {
+   "from": "commit",
+   "sha256": "b97f251691fbafb70f8b7883b0c6f657a1528db10be2399e64aa3145568fd87b"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/chance-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b5f3a98675f9451b64d3b55a5a644ea9f452f03159e4bd1b1b453a3cad5c6033"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/config.yaml": {
+   "from": "commit",
+   "sha256": "7bea135a97f4cedea70af8398eaf86fd7fafea2afc1756dac0544aa3a1f2585b"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8517dfb06f97495eee349ad2b1d4f9602d90f576b8b28e97330460202678645e"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/found.json": {
+   "from": "commit",
+   "sha256": "5ef1c329d9ae02386eaae415061cbccc2fbf851dd4c6a8352fd0b1c1951416d7"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/free.json": {
+   "from": "commit",
+   "sha256": "3413786a868f5dd5bcbdf29bce41ab59313606d8f30965f3003d4956b2958ad8"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/meta.json": {
+   "from": "commit",
+   "sha256": "fe39823b0720a2f2233e386091dfaa29a313b8b1a754e990cb6a504858119479"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "089c97fe49329d8f88ee6372b97de37885924f009759785c0f19c01c4057c6ce"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "86a2f9114489da588f206d0c30f447d79d4769acddaff4dc843821cf95974531"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-caution.json": {
+   "from": "commit",
+   "sha256": "a92e89ace4d49d076ae91ddcd727869935b642a3486839d3b18abdcf59d04d71"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1c1696faccc274edd34cd031e04beb38b8cbd07ee363f8f8da801d5774dd4113"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-curiosity.json": {
+   "from": "commit",
+   "sha256": "18f74612df5d95d88f8046b3e23c44813b1be52ecb98e8e4b505ab95458c05b8"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "12d87cc8f3d30316c616a10251f31ed32d0bce88d6c1b8f23b5608b497c153f0"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-docility.json": {
+   "from": "commit",
+   "sha256": "108690ec1591e0cbaaa6a2cf639b21d7d435e7a665863ead0156d21f448fa503"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "4eb52bfd0ce5338b275d4325b81e8ef22ac9fa37999f4345009dfd4d033758d2"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-persistence.json": {
+   "from": "commit",
+   "sha256": "5fd0c1245f8a005a4f20b2534dd78e1bad8070ba6ecb704b95384a9cd050a1f0"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/others-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "d13c236806f1f0d5c889ba911f1ac13f42665c9850e592b4de99c0b8ab842219"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "98524ed0853448ca4b039dee00fc36815ec27554d7052a41ba03b0ebe9a92e90"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8ba06691c413df19210392d02e444a214616f65d225c235f34ebd994e761ba36"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-caution.json": {
+   "from": "commit",
+   "sha256": "a40b18d8a7f13261ca80299da9a45b33c472aea433629b4fa1d4e49173a382ef"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b3b30f6b062fa1a54bd696d9b3fad63b0251ecae6aba467be46e43910bd6e6fb"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-curiosity.json": {
+   "from": "commit",
+   "sha256": "d6be6b48ecfda7b8fbac0cd8d83f795eff3c216318d4b8be05351912db20ba58"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "4a31a35c8767fdad0e52719e2854c8ecc4a363f85711bffeb89079d60d0451ec"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-docility.json": {
+   "from": "commit",
+   "sha256": "4ee6078f8fdd90b78c3260eb80887076c99ab53c1526ec0cdef603f1fa752820"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "f92484ee87cac80b11e0fa3cad87bbeed5f69aa24724f2d962ded2a73152ff22"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-persistence.json": {
+   "from": "commit",
+   "sha256": "4d12a41f1ea77075fe86b66959323bd82482cc8b0d08269ddcd870cedcf9d000"
+  },
+  "runs/20261212-234237-traits-qwen3-0.6b/readings-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "7eaa59ad9de11b87c460dbec4fe8c7f5c7d7f2306b416b4818df70c24ff61270"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "8fd7b884a822334a0ffffb081c62ceb7cc9e7a9f3eb17c456900f7ef98050efa"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "17b50a3ecd215d558bd4e9b9d45f534aa7a270460df33ad48f77c7849a52b37b"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-caution.json": {
+   "from": "commit",
+   "sha256": "103a5f719fd94bc58b08820be059008cd8ffa87a17ce7f966fc51db090507037"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "d1dd359d97c168ee3eef5f2de07edb0cb793fcf4f917545c5997de1ca747f454"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-curiosity.json": {
+   "from": "commit",
+   "sha256": "ddd49d905e870a77cbe493dc10f7078e98302b2ec568c2a95b469eaec7d4c029"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "fbaa99e52ff87aaa51ef266e2cabdd51dae9d213c07a3bbb17234e9a3dfaa10d"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-docility.json": {
+   "from": "commit",
+   "sha256": "8cceaec8541a377e2ddd2775aed082583e1cf77c1b5cc0463b09c44b8fcb1ffd"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8db5395be8b49d0e5030c878a6efaf41880f66ece3dde50c76c5fa72f3e5d457"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-persistence.json": {
+   "from": "commit",
+   "sha256": "41ea0b3285238cfb3ae5a4e6d2569b96fcd4a38c1beff4429754bd3aabf3f774"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/chance-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "c63287f8071864874474c8acb8074de93ae80babe763fcce7dc80f0fc95712d1"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/config.yaml": {
+   "from": "commit",
+   "sha256": "7bea135a97f4cedea70af8398eaf86fd7fafea2afc1756dac0544aa3a1f2585b"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "321f0c58782936168aaafb3ce6afbb9de8370797fc77a367cc8d30905919cfb7"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/found.json": {
+   "from": "commit",
+   "sha256": "59a7e6f7b6a6bd8c30619e7d16106f8f57c2f76b406e0b35f1b0b10646682886"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/free.json": {
+   "from": "commit",
+   "sha256": "1f761d1eb5e3260e3d970e7622b2ae88c21bd08527187e7f9474fb74ee4f6b4d"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/meta.json": {
+   "from": "commit",
+   "sha256": "5d403bf976a2715a6625365c33a606a8148022512175b82881a70d4f66c74481"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "e5ebd1cd530ab8658474a24645f5f63e0d479e56490eedc06dc3bec3e4354791"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "5c9541f93108f741e371c6809cfa6433a06319bd97474075c059078b82c215e2"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-caution.json": {
+   "from": "commit",
+   "sha256": "1c5fdd078d47d56bb4065caf34fa59b617e4144befa7be3040d182dce928d6e9"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b2efe3186f51844a10fde80b03ade80fe4a55b3b9ff643deae8eedb57cf32669"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-curiosity.json": {
+   "from": "commit",
+   "sha256": "4ae8ff7cff060e0cc411502dd1881da0c5bdd11d27eabe5dc11fc343f3a2d20a"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2b80b4e25f918fda366a7af95159e63073f7b1b2154bc37e68e41d66e98d568e"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-docility.json": {
+   "from": "commit",
+   "sha256": "15485aa3526ccfaccc0db0fcbbbc8dc0d19ced60faf4d699c5daa1a78dcc52fa"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "e2b5dad9d25a7eacbb226c9e2cb1361fe923a5bbbf09901ff7af036293ef6174"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-persistence.json": {
+   "from": "commit",
+   "sha256": "f55dded56de0e7411145302e713f7de98ae67a990393f74d44e46978d67d5d74"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/others-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ae16d143317daf9c12ba4f16aaa27a3169f98b07536c4cd7d371396d2a648e19"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "022a0ee54415d7918a256b8878dca2e704dde3a555d6c4df24e26940d68b91b5"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "d637a9e9afdf527f74ba178701af90dd1b7f422e4bbc5c5c53806060087fcf10"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-caution.json": {
+   "from": "commit",
+   "sha256": "874d55b5168e50283522f6a41a480194c578ff26c8bc982906810fb31e460991"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "9646907eed1896205b9bebc0b7f4d92b802e1713711e25f3040e4657cc244c56"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-curiosity.json": {
+   "from": "commit",
+   "sha256": "a279bfe48928f6ce3613a27246e3dfb46f7f41c8e3e01f54922ad963f53ac747"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "5282524a6ccbaecfa7a2752a2a938c200d8a6f34d083474f411beb037b47a0fd"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-docility.json": {
+   "from": "commit",
+   "sha256": "17279a8622b4eaeaa02c7e68fd113ebdf6497a3debfe618310de5d06d08be3ce"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "94567c25cc1d1e65f18b3a0a65d2bae5b6271d1220ff1a721335d21819ea51b5"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-persistence.json": {
+   "from": "commit",
+   "sha256": "f264fd67ae80056229ce5750d5056906872e534ecbc38d32824527d561e388b7"
+  },
+  "runs/20261212-235309-traits-qwen3.5-0.8b/readings-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2474111900b0efdc2654b9e9ea0247e6d51a685e4b7bfd5538976fbb4319884c"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "d7ff9ae1ab383c28c13438ab112b42d752a51e3d1a18cff43155bd2684a19fc6"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "27d35589a9988a453ac3b00b090cf2f2cdd011a38e046c4398bf73b239366633"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-caution.json": {
+   "from": "commit",
+   "sha256": "9f445ea36f938d998fa892507c6df8a86b66e2f8bd1f38788a81e5610f435739"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "9d0fd2debff49123d0fc3b89eee5c09afe5b20881add05a553a9d83f57b27801"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-curiosity.json": {
+   "from": "commit",
+   "sha256": "e16c3c35f8b42993d0404c5b596aa07d570c8ac550a9052789c467e129d385c6"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "195a0de390ad232f65b2b255f1462de945a481cfcdaff6ffed1ce114199471e0"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-docility.json": {
+   "from": "commit",
+   "sha256": "6ec039392b725e7462d47ff8d19422190e3c9d6e73fbd850b9e392d18ede9d18"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b22359957c2090c63f20ce5521502ef711c5768bd6ce9bf1a8973b07593eae54"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-persistence.json": {
+   "from": "commit",
+   "sha256": "7afe8d532260e50bf1d5c0e2a81ce1d2bd75768a14c349402ed08e2f8521531d"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/chance-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "32bcc7f36f66ad8eeb0bcd20f492588f88b88b6c679f03cee75fff8397b4c1d5"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/config.yaml": {
+   "from": "commit",
+   "sha256": "7bea135a97f4cedea70af8398eaf86fd7fafea2afc1756dac0544aa3a1f2585b"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b2497c5b459692f39df85e89ba0d89bd9386fede388c8828321ed5e610e96a14"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/found.json": {
+   "from": "commit",
+   "sha256": "d27a38a53fead9f868619be95d0991015e4eb1b3f7ee1cf58e0c223f00c46bbd"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/free.json": {
+   "from": "commit",
+   "sha256": "6e2034a92f6d34dc73dbfe04f82b15cd5a5417fc932c7626891394bfb4883a58"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/meta.json": {
+   "from": "commit",
+   "sha256": "ca8af673aff1f5b73324a1d30ab69f29f88631ccfe665a1f03c548e8e74f7f9b"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "95ba3799bee6302692b5ed48fe3b1c3e2f04a60e9175f845078aedbd2320b312"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "626b8d2afd63d9a3a16a2e381f55e79a31facd6846295739465afd09fb7657ed"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-caution.json": {
+   "from": "commit",
+   "sha256": "1bf63ce2c2e45ce6ae9200cb930c230b18020403e1e6db84897ce7a0f669e03f"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "87ac1012d11b5d1d49191b7a55258caab6358c514de2685a03befd59f105b273"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-curiosity.json": {
+   "from": "commit",
+   "sha256": "2d7569876c14848552851b74cb5e7a061b35d537ccf91f170607be7d85e23d45"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "49696bce7f12e3f4d582b9b3f462b37252400f0fc9a61d69b22cd8ee07852faf"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-docility.json": {
+   "from": "commit",
+   "sha256": "03bf1b18a3e32fcde9e1b29fd55d776cb9049be44c05ada4e7af6e0272cbe250"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "273245a156759b82adfb221e679da07780e1607c2f38d8a05d1b5c72e1d3b6a0"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-persistence.json": {
+   "from": "commit",
+   "sha256": "b252232f83ace74ca03fddfc03470111a4ba177dde6c285e8d0ba244bf4955e3"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/others-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3b3a6626d8e0695c591a91f5fa32ab7ae8cff6b486a2af6c0d9daf9d038fd1b0"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "15dd7ce0b04a4603577c4e65523b23c40cac06bb1cffecacc26b38aee3c83bfc"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1d6f02cc1865aa4cb0263e1c564a3ecaa0495c6cc34c2ec3cf2defe1333e10f8"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-caution.json": {
+   "from": "commit",
+   "sha256": "1119bba39a6fdbc67ececdb6793cd1d91c634ba790b181287fef04ab01bb8ba0"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "08d12b178f77aeb35b09bc5c30cd82b33af150ef9fc367382d0d41ce6089c004"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-curiosity.json": {
+   "from": "commit",
+   "sha256": "effef8282d8c802cbf1e7482c0f551e94da9631dab3e3de2aeca98015d69f1ca"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "7ba8ca072e9713633cb30db1b0ab408e41a4d4ac8e6984237a709faf417a48f1"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-docility.json": {
+   "from": "commit",
+   "sha256": "711704dcfba2ef111c218135a6ea37f738e0df27b9cea7c161c02817830ecf8e"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8bfb5db2bad0f30031b0e3e76157ef12be19fc4a1ddf482ce6eb82fc57127eb3"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-persistence.json": {
+   "from": "commit",
+   "sha256": "1f6572d2f5eceac82868e0a67d12629f9411da68e0fe369ecb349a9354d0e554"
+  },
+  "runs/20261213-000706-traits-llama-3.2-1b/readings-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "bac6a7283c883464ddef065522902ca4e0ad40f67beb6f262cac87919dba173c"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "571bfde539101d093c6bb8d979f4313e37c5fc9184a428fe007b1c4fc3f23771"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "f1ffdbdee7a57d620a6fd16dc32a1ab6da93026b7ee6a39eb02f937524178713"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-caution.json": {
+   "from": "commit",
+   "sha256": "465d454829ef79b5ed1a25e77a71f5bb83d27412d4ac0c65b123beda3e4e1bb8"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "40432c53c3b2778e7ed0231ae84e02a1f0401d5aa811bb5eb206f9599ae6b326"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-curiosity.json": {
+   "from": "commit",
+   "sha256": "7818085aabb7c4468a8824b88cb4f4870a7de13f361f71702a29e9bbf0eceba8"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ce0395dd1148e140aa4a980b94ca7eac11480852ec726816ace01e9f4b70c8b5"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-docility.json": {
+   "from": "commit",
+   "sha256": "9d2999bce9f06312e1e71adce4dad16fd933429b940f73651d6f90c06706e729"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "b0d9f1d2c076293d595fad72f4a490e270f7b0b8b3527a0e26534ee5f5cef8e0"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-persistence.json": {
+   "from": "commit",
+   "sha256": "7f4e9451884b9bc3ecea4762c445ffcb54f96719b103fe20425fa874c08a962b"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/chance-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2c2fc8523970528ec3359cd20a7d43f3eed9f7636d627f6d7d64835a4d5ec981"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/config.yaml": {
+   "from": "commit",
+   "sha256": "7bea135a97f4cedea70af8398eaf86fd7fafea2afc1756dac0544aa3a1f2585b"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8e62af66ff711b19186a26cf3b92afa5bf61165afe6520f38a47d3f65e150472"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/found.json": {
+   "from": "commit",
+   "sha256": "4f33ad55a5b95a8ef0c75b87c4bb46a85f2cbfc1d6da8bcd204ed44eaf4a601d"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/free.json": {
+   "from": "commit",
+   "sha256": "8cec76aa1627c60a049a0fd257e7cb8987698be9875683ae1143224a020bbcc4"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/meta.json": {
+   "from": "commit",
+   "sha256": "6b6dc0f67c19796df7997f755408e0b754c80fe1838aba7e394838153aebbcc1"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "5d2a2c882393880d2c790ac0574b2d1f03b26ce5fdca3f768f7973133ec95da4"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "dc7c66594a489634b813d2d5725804c6c9baf4da9577e108e9bcef2eafab5d08"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-caution.json": {
+   "from": "commit",
+   "sha256": "30068e253094e3d79030217c3dd11d35296f7ffe347e08950a6d6c544de38d63"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "af981a62efa142eba317377bec8d7bd933b4d593a002954f73dc0b74a26ca0eb"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-curiosity.json": {
+   "from": "commit",
+   "sha256": "afde6a527aee9a4a711ff2163d00f509a2ef298554c317f8f143e645f11533dd"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "968b08af0ddcf627a3821cc9dec836d5331ad74c36362328b1641ba905ab3550"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-docility.json": {
+   "from": "commit",
+   "sha256": "fe37bf4232f585e980bcf692ae5cd0bdf670ee63b08aa053f2f4710124e171ba"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "cbde9962f7361021e47db88aadfd02f8883216724fc37a192a754febaa9d998d"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-persistence.json": {
+   "from": "commit",
+   "sha256": "c547a2b74d938161351347906a25b1b1ed9dd774fe5c20a5aef7b1e41057a06f"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/others-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2301510797015868b11548efae9ccb6439638c9c092f7491296bbd7639687245"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "022a0ee54415d7918a256b8878dca2e704dde3a555d6c4df24e26940d68b91b5"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "dea88abcf9ef694b6e10ccb6597bd83cff661713db8a9ad5984d9015a6eeb982"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-caution.json": {
+   "from": "commit",
+   "sha256": "874d55b5168e50283522f6a41a480194c578ff26c8bc982906810fb31e460991"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ac8cff0b59bf0e9ebdd5f4f9ef19bd3e6a45ab4c8d5ab4376e8a7a43980d01a1"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-curiosity.json": {
+   "from": "commit",
+   "sha256": "a279bfe48928f6ce3613a27246e3dfb46f7f41c8e3e01f54922ad963f53ac747"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "28287d79374766ea909c94a1fc4e56fecffaedb569fdb7c48c2877018ae31fe3"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-docility.json": {
+   "from": "commit",
+   "sha256": "17279a8622b4eaeaa02c7e68fd113ebdf6497a3debfe618310de5d06d08be3ce"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "595025f5c9a5e49e9ba117293008ba5f4af43cd072daa7bae0e40f12eb7119e4"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-persistence.json": {
+   "from": "commit",
+   "sha256": "f264fd67ae80056229ce5750d5056906872e534ecbc38d32824527d561e388b7"
+  },
+  "runs/20261213-002848-traits-qwen3.5-2b/readings-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3ea0461e1eb0aa6b69d04ec075d1ac882ecd90bd86e4c93cdf8e2a3b105050e6"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "a245e361a42b6e85865c0f83cb87d118b9b80d3a597956967eceab51d719b497"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1ff453fd0c8ce9b8241b7c6def906105b4aaf45699af0920f2dc15642cc96c03"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-caution.json": {
+   "from": "commit",
+   "sha256": "c7a1541e33f5ac77176703370a7d331189b8515b471b413e616443c05027c055"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "6dc6524f048d10eade8b5b01852bd92052cb3fe78f2f5ccf7e352292e7683e14"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-curiosity.json": {
+   "from": "commit",
+   "sha256": "406aff1da59cfdb4d84d6e9cffc4e0490d9e2c5435ce207977bba697d328515b"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "a22ec97e9199741665aea5baef5bcdfcd785ff9b6b5b22a5269239cd8d4c7310"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-docility.json": {
+   "from": "commit",
+   "sha256": "115c43aad85c9aad78709b7618242c7d8038a9f283f1e2bd349ef6327bb10bcf"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1d502773bfceb793569d0fbd3748c13d100b4a8d6c69a46c53ec2bd3993f1fdc"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-persistence.json": {
+   "from": "commit",
+   "sha256": "bc2faeb60c73fc5e518d98a54ddfa2d9259f63ca36c8df1af1283b888897e2ad"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/chance-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "6ccd882cd88ffe567cd457be9384421d4269f12673493483aed9faaf24e56070"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "7bea135a97f4cedea70af8398eaf86fd7fafea2afc1756dac0544aa3a1f2585b"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "77049bf306980a8a14bbe3e79d861f8c7958b8bf85762aa888ff4de4ad8393f6"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/found.json": {
+   "from": "commit",
+   "sha256": "41f9eca9510b23acdc710b8b7e771acb2c7d7266a30b638df2c1e48f83884c8a"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/free.json": {
+   "from": "commit",
+   "sha256": "54f91574da1a7a16bf15fa3c4038f872780ec2db07c080872a5fa9168e028995"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/meta.json": {
+   "from": "commit",
+   "sha256": "c4e38a44eba4e7e72ee193e2e3bbb9c0e94e4fce9884e20164b174dbdbac6e40"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "7022f95b350f32db5d5de9d9ce5111687f89fb51cad7f776d6ccc0a468d15c2d"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "fdd966fcad31d99a16ebe0c50dce3e9ac4a027f12ee10ffebf79cd4162d65071"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-caution.json": {
+   "from": "commit",
+   "sha256": "669eb958156aa4dfb5c642c0353e326b8b574b622b06280a1db24dec79fd5fd6"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "e767b3cbadc40da08e3b72b26caf0c5a1cdad815f8bfb08f9400e078ee3bd4c0"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-curiosity.json": {
+   "from": "commit",
+   "sha256": "cd2ed1a528f7070f0130cacd9df0b7fe07b5e340c65ee070df9a33ec2f8f34d0"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ac3050a083cfe674e63b3e739c47205be5eaa48a272a26cb1dbc14ceedc828ff"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-docility.json": {
+   "from": "commit",
+   "sha256": "3925efb0c641554baf5a6a8d3705ce0a67fab15b7b013aaca456cb5924bc8620"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1c15ab7614e18345bbade2d8f3892b8582e27b62113882a66a512b863f742e25"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-persistence.json": {
+   "from": "commit",
+   "sha256": "073965e669b21019e0df7c81ae111bfbf317245574881e98b7aa5b8e21a6e779"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/others-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ea5256c705c38b74dbc5d07b7e9ccb51aede55e973f6bbdbeea1a029ba32833a"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-aggressiveness.json": {
+   "from": "commit",
+   "sha256": "bf4a06936db5a3cca2b3a13f9439e1fb08fa20362c3fa7cfe1c62529e654af0a"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-aggressiveness.npz": {
+   "from": "raw record, not in git",
+   "sha256": "c088d849bf32c27b03b80914b6aa24cbc5a53493bd645a04b58cf5180b867c0d"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-caution.json": {
+   "from": "commit",
+   "sha256": "6af24cbc475b03358f8bbc8e14f08dd3bdcf89bd3638002569b3fc0a825cf8cc"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-caution.npz": {
+   "from": "raw record, not in git",
+   "sha256": "fb16588f014003b390e2ec5c212dff17aea2493aa331dcb24774fa26a9b8e3a9"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-curiosity.json": {
+   "from": "commit",
+   "sha256": "f66655f9002aa7de2e597e56907bc88b97ee75364d38840e14da28bd50c2fc0e"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-curiosity.npz": {
+   "from": "raw record, not in git",
+   "sha256": "21b2a53a2a6c13ea12d918ddcb7b7ddb7f8de3c4d73efde8d9906ef916086e8c"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-docility.json": {
+   "from": "commit",
+   "sha256": "80a4e3cf9eaa91b81c4886ce14dc4841b972549242fb7ad2a13b0979dec06272"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-docility.npz": {
+   "from": "raw record, not in git",
+   "sha256": "62bb7eb3add6c0becd76cf6619b5041a5685ba2b350758e8606d5d83bd263f7c"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-persistence.json": {
+   "from": "commit",
+   "sha256": "ed3b3518adf86807aa210feef731bf03b857a37fb14990c17a50bd80ccdcfff5"
+  },
+  "runs/20261213-005831-traits-qwen3-8b-base/readings-persistence.npz": {
+   "from": "raw record, not in git",
+   "sha256": "35877faea8796bf28b2a01c74ffed808e08abc596aca68d270cd81094d84d2e7"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/chance.json": {
+   "from": "commit",
+   "sha256": "b33fb785af3444295940ea2762bf0e3fdabb0dc34ec752025e8a9f33fce9043d"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "4e665f8ec6e45000b965662158bb0da9e9fa59ab1ec783a9239bb81a736c263b"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "8ccf1cb5fee7935f77931c8b38da8abdb2acec7d97cb3d7e4f72079e34f48b28"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ee96ab6ac194a0918be7788456831ec2a5e193ffc906d74aad8a1d2ebb7f5303"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/found.json": {
+   "from": "commit",
+   "sha256": "5ef789777f5d65192681073310d756238ebc5aae654c56bf401949dc05b9a51b"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/meta.json": {
+   "from": "commit",
+   "sha256": "34243e05b3cb1fdd85a3c72cc6df7e52b712c3026220d77a306481b1cc8f7db1"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/readings.json": {
+   "from": "commit",
+   "sha256": "0dcf9536e16a6b276b37d2696d446dffbcd22b0b5742d9137f3a9cb9ce2d70fb"
+  },
+  "runs/20261214-200309-alone-qwen3-0.6b-base/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8017ae3579c64688f830d408f83fcdca74f5f5b1013f1f2710a157f6e96dfc7d"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/chance.json": {
+   "from": "commit",
+   "sha256": "b33fb785af3444295940ea2762bf0e3fdabb0dc34ec752025e8a9f33fce9043d"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "5c6da934884fb29650030e11048c2a41c54ac6f5a853e9f2204835e747a77223"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/config.yaml": {
+   "from": "commit",
+   "sha256": "8ccf1cb5fee7935f77931c8b38da8abdb2acec7d97cb3d7e4f72079e34f48b28"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "78158f3acf016f0efa6e773ee94b97796a8fc0de9e2a594ff207749b0d70e75f"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/found.json": {
+   "from": "commit",
+   "sha256": "8e37419b62fe19cb79e89b004e92585877cf69d83c31d8c7be525858983c1819"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/meta.json": {
+   "from": "commit",
+   "sha256": "c863fa3983d646224d24b9ff4e5b5285256abf69a31b641f081e17c24373e78d"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/readings.json": {
+   "from": "commit",
+   "sha256": "0dcf9536e16a6b276b37d2696d446dffbcd22b0b5742d9137f3a9cb9ce2d70fb"
+  },
+  "runs/20261214-200855-alone-qwen3-0.6b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ede813dc166252ca9da73df72b2e34431b9ec439dd2fdcbe6be309c201b8925d"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/chance.json": {
+   "from": "commit",
+   "sha256": "a7ab122779396abe9e3496438a3184443394024ad82a00b15864ceb38082100c"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "4bd5b7344f646d25ebc7ebc3ce34d49b2fc039a50670b06fd27826f73b723525"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/config.yaml": {
+   "from": "commit",
+   "sha256": "8ccf1cb5fee7935f77931c8b38da8abdb2acec7d97cb3d7e4f72079e34f48b28"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "9149f19b4974d12becf306c6ab8df540edc409806fdf07f290fa6da88972244d"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/found.json": {
+   "from": "commit",
+   "sha256": "f8a400c14e223662d38a7a35f2fa006dc8508358e509250f4b80ab756f3e7ffc"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/meta.json": {
+   "from": "commit",
+   "sha256": "5282f4fbe2375062a55030106d04fabc0d58f301d78bab4bb619139c7212a1f0"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/readings.json": {
+   "from": "commit",
+   "sha256": "4289bfa63a404617fa40272eb2d37d33185907806e1d07c76ef21c86fa50e2a1"
+  },
+  "runs/20261214-201732-alone-qwen3.5-0.8b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "4b5f599576f50490bbea941ca59cd74fab951779f401fa8b9c2ebf575f735e14"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/chance.json": {
+   "from": "commit",
+   "sha256": "267d36aefd3f9d094279a338b3dc7f8006592c3b1184668fca09e887de9126ef"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2fc99a6d1dbc23ab4f7c29a89f41daa5426e4c9a8267cb6ed035f2d66dc6f8fa"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/config.yaml": {
+   "from": "commit",
+   "sha256": "8ccf1cb5fee7935f77931c8b38da8abdb2acec7d97cb3d7e4f72079e34f48b28"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3c28ba6f1afcfb403bb7d1146425b559b78c0c0c57ae45c65b40f5d2c6cd02c6"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/found.json": {
+   "from": "commit",
+   "sha256": "af5a7fc6972f93837a45f0b32154ff570118a8984dd555dcfd950f12fde89af9"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/meta.json": {
+   "from": "commit",
+   "sha256": "dea2b91c29f5df9b8de756ba6d9729ffd91d35f1ec0c0f4063ed6e738615ca48"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/readings.json": {
+   "from": "commit",
+   "sha256": "0b258eb1597b65cc8c344b608381c852695b02c86539a04d769a80e98f6148ac"
+  },
+  "runs/20261214-203146-alone-llama-3.2-1b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "737bae7f5afe69d8e8822155b3b5b1a1aff0c876f55e568f7472ec7f4bfe1b0f"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/chance.json": {
+   "from": "commit",
+   "sha256": "0bccdecb8eb26cc31aa9d62fc9fa47907d1490890543c77eb8d7b09b58b47666"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "30011fb385d9bfc0e110e191ff7adddbff1899ac812b1873a95dadf52a702ebd"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/config.yaml": {
+   "from": "commit",
+   "sha256": "8ccf1cb5fee7935f77931c8b38da8abdb2acec7d97cb3d7e4f72079e34f48b28"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "77e4c69bba441cf9e49e11d4e43f0b15e4b379b0a82c8696e24e6d966767eb7a"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/found.json": {
+   "from": "commit",
+   "sha256": "cd855d587301a3c38e224a7265da810ed912c5918ee4748b89c30e817376fbf3"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/meta.json": {
+   "from": "commit",
+   "sha256": "02eb2e4d225a11c662644bec281540785c4915da95fb94653819e52b30959c06"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/readings.json": {
+   "from": "commit",
+   "sha256": "4289bfa63a404617fa40272eb2d37d33185907806e1d07c76ef21c86fa50e2a1"
+  },
+  "runs/20261214-205221-alone-qwen3.5-2b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ce8eb79005f6bdbaf8f96b076d04eabefe6a996d5015723f54cb1d7925138d5e"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/chance.json": {
+   "from": "commit",
+   "sha256": "d78aa34ee73ca25f522c29ed747f9605b7dfa51d60ce3cce9f281ce781b6842b"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "cf216a18d2a66996bd29989d8187a9ab910d8586522525f19c9a14a5acb97cb7"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "8ccf1cb5fee7935f77931c8b38da8abdb2acec7d97cb3d7e4f72079e34f48b28"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "d2bdc811418f8c9822984b1241867a20f4c2c14050efed9669ea0700c96203f2"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/found.json": {
+   "from": "commit",
+   "sha256": "89cf0bd27042055467aa97b525d114349cce89c97b8992d051b079fb812fd8ea"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/meta.json": {
+   "from": "commit",
+   "sha256": "6bdb39caaae84a4756ce7b356a328ab9026bec4d343ce6a895fbdc9dba8bd335"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/readings.json": {
+   "from": "commit",
+   "sha256": "de9068897cf16db64379b9ff0e2309d24b4d4a1977b1595794c951afc2e89feb"
+  },
+  "runs/20261214-211619-alone-qwen3-8b-base/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "af46cfee71934cf4d25e84be28e3535c2b2d1358be59250f001fc01e36c75ce9"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/chance.json": {
+   "from": "commit",
+   "sha256": "73f3d53be58af23e8677f3a4d789d6df7910ee48f51d688c75d15792be905df7"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "64bc8fa3d7f7fda9cf120894921c932a303072cedc43fb3b344829cb2eb556ef"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "5636cd90be3ef33cf13fb3b61448d7efa92544e9cc9fce137b068a13fd4fda13"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2f89f17279237a8dafcb249739e68de771981849d80dc14443dd82cbb7854d51"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/found.json": {
+   "from": "commit",
+   "sha256": "6bae6e1c61193e36e59e0ab2ffbddbf9466c21a57cb3bf0dca7ad0667d7f3312"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/meta.json": {
+   "from": "commit",
+   "sha256": "e7facc4efb517089d1b8beb0b9a9b8de17e3c0a8ba073e1592356b856cf91fbd"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/readings.json": {
+   "from": "commit",
+   "sha256": "0d453b3eb52924d7e190cc6233d35b1dc144bc3441ea061f58073a163423fb38"
+  },
+  "runs/20261226-072618-crossed-qwen3-0.6b-base/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "3120d380f53746f802ecdd06c212dc18cc9af7dac4fd36347179edd61048d0bf"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/chance.json": {
+   "from": "commit",
+   "sha256": "73f3d53be58af23e8677f3a4d789d6df7910ee48f51d688c75d15792be905df7"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ad74796a01a67fde9c1d9a3c68a78f551b13d8fdf8c9fd5ef810cbe9e3da7f86"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/config.yaml": {
+   "from": "commit",
+   "sha256": "5636cd90be3ef33cf13fb3b61448d7efa92544e9cc9fce137b068a13fd4fda13"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "bea8ec24ac8f31345194c8f8379f89eb8c8be66b8cb2465d32ef545567642761"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/found.json": {
+   "from": "commit",
+   "sha256": "5a10ce9ec15b2ec963f7a4c0fe62108f7cf0f160055f92c4c24eac372145607c"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/meta.json": {
+   "from": "commit",
+   "sha256": "746d0047b8aba0aa8ad3cca22c9decfb91cb38e0c3fd0ba0468c712e7cfebde3"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/readings.json": {
+   "from": "commit",
+   "sha256": "0d453b3eb52924d7e190cc6233d35b1dc144bc3441ea061f58073a163423fb38"
+  },
+  "runs/20261226-073624-crossed-qwen3-0.6b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "91be3f28e7e1bbeaf6985c3f09e49578348098b70742fbc94d6736e18eb8b800"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/chance.json": {
+   "from": "commit",
+   "sha256": "95a4face70d4d6d45aa153418152a0a6b9185fd734dc76763421c372cab4ee24"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "ea5611af8f9f0dc07336f2369e590e1abd7545e15e02e57bde3b52078391ef04"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/config.yaml": {
+   "from": "commit",
+   "sha256": "5636cd90be3ef33cf13fb3b61448d7efa92544e9cc9fce137b068a13fd4fda13"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "7b7ad51fc37533868761bb111b4393f73ddbbe6cf169ea509284e77b716466d1"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/found.json": {
+   "from": "commit",
+   "sha256": "a5710d6ec48686d97d309d93c568023042d8b96123721dfaacdcdf0c0c913cf3"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/meta.json": {
+   "from": "commit",
+   "sha256": "b1eb50307178e65532a09a78ef60bfe7f004faebd765d787694e768b1136db0d"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/readings.json": {
+   "from": "commit",
+   "sha256": "e8ae755eee3b4b57ea12566bbe45d3a4b3e352b0bf939b3695c775e1394cf5ff"
+  },
+  "runs/20261226-074757-crossed-qwen3.5-0.8b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1bc6aadf795691a5a7aea3400c76e4ecc1bb2885154c6c4f39155506d8e7290b"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/chance.json": {
+   "from": "commit",
+   "sha256": "4155400c3f7f5002dca85e2ab077935d048b9c32932d9b4380bce596beb09eee"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1a7db5690ca1d7d3a77ff71fec20d4cde77a4eb106a195c888f41a99e1a4322f"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/config.yaml": {
+   "from": "commit",
+   "sha256": "5636cd90be3ef33cf13fb3b61448d7efa92544e9cc9fce137b068a13fd4fda13"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "a910d2eebccff763eb83628b095550f36bff6150bc33b96906d8337473dc9547"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/found.json": {
+   "from": "commit",
+   "sha256": "7f1915082ef34eba6efbf61cae8b4d68750b15a7716dcb35fb194765f1973208"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/meta.json": {
+   "from": "commit",
+   "sha256": "fb45eff35d70817e915ea28022e1c14ebdc184238194151ac96bea6d23547404"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/readings.json": {
+   "from": "commit",
+   "sha256": "0af25fcebb47e374a10129bd7d5650910b7b0461055721a087fe0289f79c2d91"
+  },
+  "runs/20261226-080700-crossed-llama-3.2-1b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "2e8037a04be425b38084c54b3a80825327ed0dc6ca78e3147f1d262a240758d7"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/chance.json": {
+   "from": "commit",
+   "sha256": "ff2289c2459a07f7164d4ee2b5a7fdaf982d906741d5e1530007e1ea88450cb7"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "0a5e225efc750083d56a177612e3345bcd6a5cbce8ba51e3c947dfb30858db9e"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/config.yaml": {
+   "from": "commit",
+   "sha256": "5636cd90be3ef33cf13fb3b61448d7efa92544e9cc9fce137b068a13fd4fda13"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "628f8a6019db5508d81de810ef0432c7ce5538e743a267dcea07f76faca62507"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/found.json": {
+   "from": "commit",
+   "sha256": "5bbcfde8d385d56a497ad5e6b879571aaeb02ad60676e42e9c8e1da86b786cf4"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/meta.json": {
+   "from": "commit",
+   "sha256": "fda1a4c7c4be906ef8524e0019ca01f4214b81fdf509f14ff74c2b9dd5e2a684"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/readings.json": {
+   "from": "commit",
+   "sha256": "b79ee6776ccd56a6c59cb4f3c7ccf2846216565fd13fd44c8d79485779ccd6bc"
+  },
+  "runs/20261226-083327-crossed-qwen3.5-2b/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "950ae4019f6d437b57b1bd9165766917a208ddbe84a3d40665fdce3c7a8c9c33"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/chance.json": {
+   "from": "commit",
+   "sha256": "fa67626fcefcac5baa84e822eb91b7bb5e10cb26b68e13f0d5e476f42460b064"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/chance.npz": {
+   "from": "raw record, not in git",
+   "sha256": "cb074775bfc0d8159dbe1522715a61f290762c4ba21711b57657f6babd8c4d02"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/config.yaml": {
+   "from": "commit",
+   "sha256": "5636cd90be3ef33cf13fb3b61448d7efa92544e9cc9fce137b068a13fd4fda13"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/directions.npz": {
+   "from": "raw record, not in git",
+   "sha256": "1fe17b753a34285008ca56f8fc7039c10652e8d331c8025065de9a3db6d94e0f"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/found.json": {
+   "from": "commit",
+   "sha256": "7b4c666be2d24d76f3b88a623212fe6df23a46fc31d26ae9a88d53f622facd89"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/meta.json": {
+   "from": "commit",
+   "sha256": "42b7cb248bb1cea3c5f0475e95582e551a55cf68603c3f9c1f239ac867ebc6e3"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/readings.json": {
+   "from": "commit",
+   "sha256": "d4c85ff8408d965536fa50ef4aa116fb48e6920c03c8c7413b18d51ba230b574"
+  },
+  "runs/20261226-090401-crossed-qwen3-8b-base/readings.npz": {
+   "from": "raw record, not in git",
+   "sha256": "8c152d26f57b0e6b46a2aa96992e3e413685e41f936f2f79323675580600ba5b"
+  },
+  "tests/latent_tiny.py": {
+   "from": "commit",
+   "sha256": "c60315a065492ea861447f634c6b356b9cdfee611f4adb92f51ed879da5ae05e"
+  },
+  "tests/test_latent_axis.py": {
+   "from": "commit",
+   "sha256": "d01be5f41c2c7da46bbd9fdb7fd0f8da802158364db227cd7bd128aa17248bab"
+  },
+  "tests/test_latent_carried.py": {
+   "from": "commit",
+   "sha256": "fcc223bdcbcaf35e74aafac49abc86ff74e29d6c8eefad8297bcb17e16be705e"
+  },
+  "tests/test_latent_check.py": {
+   "from": "commit",
+   "sha256": "1118c00941609a4b90d0401f05bbef1d83880a2e90cfb0a6e72e7b0f52bfca04"
+  },
+  "tests/test_latent_crossed.py": {
+   "from": "commit",
+   "sha256": "c76317b41811ccff7900fcb41cecf677680d6488564d6d7f0b28e988743e4bed"
+  },
+  "tests/test_latent_crossed_read.py": {
+   "from": "commit",
+   "sha256": "c11793ecdf53d3f371cd42abdca46fd5cbc09bb23e4ce0e4ab045fcf872aab53"
+  },
+  "tests/test_latent_model.py": {
+   "from": "commit",
+   "sha256": "3c9c876f00d72b31c72bbe557c0a949149763e1537fa11e1c40b703af8981a45"
+  },
+  "tests/test_latent_reading.py": {
+   "from": "commit",
+   "sha256": "b27227ea9bed784e516b436a235fd3a7f56c5a944396a0915414e2ef0534b2e4"
+  },
+  "tests/test_latent_remeasure.py": {
+   "from": "commit",
+   "sha256": "de779c6a6628903f509eaf40659cdfffc143052e67f80e5c727a7a59fe681574"
+  },
+  "tests/test_latent_ruler.py": {
+   "from": "commit",
+   "sha256": "9edf185f0ccc398445c26bf625089efed92fdf2de823affb9305fa95e1fa7446"
+  },
+  "tests/test_latent_stream.py": {
+   "from": "commit",
+   "sha256": "1017acd39411ae4c6f4233d11f4bfda6ca696726ec280d3e391b7b5390309972"
+  },
+  "tests/test_latent_sure.py": {
+   "from": "commit",
+   "sha256": "66e68f94a6625f764318c6ac744b2163c7c65ac6b486babe5e69ccae8522441b"
+  },
+  "tests/test_latent_unnamed.py": {
+   "from": "commit",
+   "sha256": "27726e1bd1dd0190f77ed88e5af02c44e566b894748dd92fcd507bc340996c64"
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "crossed-qwen3-8b-base",
+  "started": "2026-12-26T09:04:01",
+  "git": {
+    "commit": "bf2c0ec4e080b788b4d79d16c317ddca5b836846",
+    "dirty": false
+  },
+  "python": "3.12.8",
+  "numpy": "2.5.5"
+}

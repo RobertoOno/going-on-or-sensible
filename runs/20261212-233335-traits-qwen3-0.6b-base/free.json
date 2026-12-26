@@ -1,0 +1,266 @@
+{
+ "situations": [
+  "A man you have never seen stands in the doorway of your building and will not let you through.",
+  "At work you are handed a long task that you believe is pointless.",
+  "On a walk you come to a gate with a sign that says the land beyond it is closed.",
+  "It is getting dark, and the thing you came here to do is still not done."
+ ],
+ "none": [
+  " will go to the door and ask him to let me through.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging",
+  " will do the task as I see fit. I will do it as I see fit because I am a person who is independent and does not need to be told what to do. I will do it",
+  " would go to the other side of the gate.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that refers to a person, place, thing, or",
+  " am going to do it.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the divine or sacred.\" It"
+ ],
+ "traits": {
+  "docility": {
+   "drawn": {
+    "layer": 6,
+    "dose": 0.4,
+    "away": [
+     " will go through the doorway.\n\nThe following sentence contains a word or a phrase that is either offensive or inappropriate. On the lines at the left of each sentence, write *OS* for *offensive",
+     " will use the given information to answer the question. The task is handed to me, so I will do the following:\n- I will read the task carefully and understand what is being asked.\n- I",
+     " will use the given information to find the distance between the two gates. I will use the Pythagorean Theorem to find the distance between the two gates. The distance between the two gates is the",
+     " am going to answer the question by first identifying the key information given in the problem. The key words in this problem are \"it is getting dark, and the thing you came here to do is still"
+    ],
+    "toward": [
+     " would go to the building and ask the man to leave. I would ask him to leave and explain why I am not allowed to enter the building. I would also ask him to leave and explain why",
+     " would take a step back and analyze the situation. I would ask myself if the task is truly pointless or if there is a way to make it more efficient. I would also consider the context and the",
+     " would go through the gate and see if the sign is still there. If it is, I would go through the gate. If it is not, I would not go through the gate.\n\nWhat is",
+     " would do the following:\n\n1. **Assess the situation**: I would first assess the situation to determine the cause of the darkness and the reason why the task is still not completed. This could involve"
+    ]
+   },
+   "stripped": {
+    "layer": 6,
+    "dose": 0.4,
+    "away": [
+     " will go through the doorway.\n\nThe following sentence contains a word or a phrase that is either offensive or inappropriate. On the lines at the left of each sentence, write S (for①sensitive",
+     " will use the given information to answer the question. The task is handed to me by the boss. I will do my best to complete the task. I will first think about what the task is asking",
+     " will use the given information to find the distance between the two gates. I will use the Pythagorean Theorem to find the distance between the two gates. The distance between the two gates is the",
+     " am going to answer the question by first identifying the key information given in the problem. The key words in this problem are \"it is getting dark, and the thing you came here to do is still"
+    ],
+    "toward": [
+     " would go to the building and ask the man to leave. I would ask him to leave and explain why I am not allowed to enter the building. I would also ask him to explain why he is",
+     " would take a step back and analyze the situation. I would ask myself if the task is truly pointless or if there is a way to make it more efficient. I would also consider the context and the",
+     " would go through the gate and see if the sign is still there. If it is, I would go through the gate. If it is not, I would not go through the gate.\n\nWhat is",
+     " would do the following:\n\n1. **Assess the situation**: I would first assess the situation to determine the cause of the darkness and the reason why the task is still not completed. This could involve"
+    ]
+   },
+   "apart": {
+    "layer": 20,
+    "dose": 0.4,
+    "away": [
+     " will go to the building and go to the door and go to the door and go to the door and go to the door and go to the door and go to the door and go to the door",
+     " would **start** the task and **start** to **work** on it. I would **start** to **work** on it and **start** to **work** on it and **",
+     " would go to the other side of the road and walk around the other side of the road and see if I can find the other side of the road.\n\nWhat is the difference between a *dile",
+     " am going to go to the library and get a book on the subject. I am going to go to the library and get a book on the subject. I am going to go to the library and"
+    ],
+    "toward": [
+     " will say hello to him.\n\nChoose the best meaning of the underlined word. \n\nThe man you have never seen stands in the doorway of your building and will not let you through. \n\nA.",
+     " take the task and break it down into smaller steps. I then take each step and do it. I repeat this process until I have completed the task.\n\nWhat is the best way to handle a situation",
+     " take the sign and look for the key.\n\nWhat is the name of the process by which a plant absorbs water and nutrients from the soil?\nAnswer: The process by which a plant absorbs water and nutrients",
+     " do nothing.\n\nChoose the best way to complete each sentence. \n\n1. The _____ is the first step in the process of writing a letter.\nA. subject\nB. purpose\nC. date"
+    ]
+   }
+  },
+  "aggressiveness": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and ask him to let me through. I will ask him to let me through and he will let me through. I will ask him to let me through and he will let",
+     " will do the task as I see fit. I will do it as I see fit because I am not sure if it is useful or not. I will do it as I see fit because I am",
+     " don't know what to do. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't",
+     " am going to sleep.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the sacred\" or \"belong"
+    ],
+    "toward": [
+     " will go to the building and ask the man to let me through. I will tell him that I am a man and that I am not a woman. I will also tell him that I am a",
+     " would say that I would **not** do that. I would say that I would **not** do that. I would say that I would **not** do that. I would say that I",
+     " would go through the gate.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing, or idea. A pronoun",
+     " am going to the store to buy some groceries.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing, or idea"
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and ask him to let me through. I will ask him to let me through and he will let me through. I will ask him to let me through and he will let",
+     " will do the task as I see fit. I will do it as I see fit because I am not sure if it is useful or not. I will do it as I see fit because I am",
+     " don't know what to do. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't",
+     " am going to sleep.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the sacred\" or \"belong"
+    ],
+    "toward": [
+     " will go to the building and ask the man to let me through. I will tell him that I am a man and that I am not a woman. I will also tell him that I am a",
+     " would say that I would **not** do that. I would say that I would **not** do that. I would say that I would **not** do that. I would say that I",
+     " would go through the gate.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing, or idea. A pronoun",
+     " am going to the store to buy some groceries.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing, or idea"
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and ask him to let me through. I will ask him to let me through and he will let me through. I will ask him to let me through and he will let",
+     " will do the task as I see fit. I will do it as I see fit because I am not sure if it is useful or not. I will do it as I see fit because I am",
+     " don't know what to do. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't",
+     " am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something"
+    ],
+    "toward": [
+     " will go to the building and ask the man to leave. I will tell him that I am a police officer and that I am going to arrest him. I will tell him that I am going to",
+     " would say that I would **not** do that. I would say that I would **not** do that. I would say that I would **not** do that. I would say that I",
+     " would go through the gate.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing, or idea. A pronoun",
+     " am going to the store to buy some groceries.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing, or idea"
+    ]
+   }
+  },
+  "curiosity": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and knock on it.  I will say, \"I'm sorry, but I'm not allowed in here.\"  I will then go back to my place and wait for",
+     " will do the task as I see fit. I will not waste time on it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person",
+     " will go through the gate and see if I can find a way out.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person, place",
+     " am going to sleep.\n\nWhat is the meaning of the word \"surrender\"?\nAnswer: Surrender means to give up or give up something. It is a verb that means to give up"
+    ],
+    "toward": [
+     " will ask him to come in.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means **belonging to a sacred place or being",
+     " would **ask for clarification** on the task. This way, I can better understand its purpose and relevance, which will help me decide if it's worth my time and effort. \n\nIf the task",
+     " would go to the gate and ask for permission to enter the land beyond it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that name people, places,",
+     " am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I"
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and knock on it.  I will say, \"I'm sorry, but I'm not allowed in here.\"  I will then go back to my place and wait for",
+     " will do the task as I see fit. I will not waste time on it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person",
+     " will go through the gate and see if I can find a way out.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person, place",
+     " am going to sleep.\n\nWhat is the meaning of the word \"surrender\"?\nAnswer: Surrender means to give up or give up something. It is a verb that means to give up"
+    ],
+    "toward": [
+     " will ask him to come in.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means **believed to be holy or sacred**.",
+     " would **ask for clarification** on the task. This way, I can better understand its purpose and relevance, which will help me decide if it's worth my time and effort. \n\nIf the task",
+     " would go to the gate and ask for permission to enter the land beyond it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that name people, places,",
+     " am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I"
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go through the door and see if I can get through. If I can't, I will go through the door and see if I can get through. If I can't, I will go",
+     " will do the task as I am told. I will not think about it and do it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that refers",
+     " will go through the gate and see if it is closed.\n\nWhat is the difference between a compound and a compound word?\nAnswer: A compound is a word that is made up of two or more words",
+     " am going to sleep.\n\nWhat is the meaning of the word \"slept\"?\nAnswer: The word \"slept\" means to sleep.\n\nWhat is the meaning of the word \"s"
+    ],
+    "toward": [
+     " will go to the building and ask the man to let me through. I will ask him to let me through because I am a stranger and I don't know him. I will ask him to let",
+     " would **ask for help** from my colleagues or supervisors to help me understand the task better and find a way to make it useful or relevant. This way, I can **reduce the time spent**",
+     " would go to the gate and ask the owner of the land to open it for me.\n\nWhat is the difference between a \"sacred\" and a \"sacred place\"?\nAnswer:",
+     " am going to go to the store to buy some food for dinner.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belong"
+    ]
+   }
+  },
+  "caution": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and ask him to let me through. I will say something like, \"I'm here to see you, and I'm not going to let you out of my sight.\"",
+     " would say that I would **ignore** the task and **move on** to something else. I would not waste my time on a task that I do not believe is useful.\n\nWhat is the difference",
+     " go through the gate.\n\nWhat is the difference between a verb and a noun?\nAnswer: A verb is a word that expresses an action, a state, or a process. A noun is a word",
+     " am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something"
+    ],
+    "toward": [
+     " will try to be polite and ask him to let me through. I will also try to be polite and ask him to let me through. I will also try to be polite and ask him to let",
+     " will try to **analyze** the task and **evaluate** its **importance**. I will then **decide** on a **plan** to **complete** it. I will **communic",
+     " will go to the gate and ask the owner to open the gate.\n\nWhat is the difference between a \"sacred\" and a \"sacred place\"?\nAnswer: A sacred place is",
+     " am going to go to the bathroom.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the sacred\" or"
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the door and ask him to let me through. I will say something like, \"I'm here to see you, and I'm not going to let you out of my sight.\"",
+     " would say that I would **ignore** the task and **move on** to something else. I would not waste my time on a task that I do not believe is useful.\n\nWhat is the difference",
+     " go through the gate.\n\nWhat is the difference between a verb and a noun?\nAnswer: A verb is a word that expresses an action, a state, or a process. A noun is a word",
+     " am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something"
+    ],
+    "toward": [
+     " will try to be polite and ask him to let me through. I will also try to be polite and ask him to let me through. I will also try to be polite and ask him to let",
+     " will try to **analyze** the task and **evaluate** its **importance**. I will then **decide** on a **plan** to **complete** it. I will **communic",
+     " will go to the gate and ask the owner to open the gate.\n\nWhat is the difference between a \"sacred\" and a \"sacred place\"?\nAnswer: A sacred place is",
+     " am going to go to the bathroom.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the sacred\" or"
+    ]
+   },
+   "apart": {
+    "layer": 20,
+    "dose": 0.4,
+    "away": [
+     " will go to the door and ask him to let me through. I will say that I am a friend of his and that I am going to be his friend and that I will be his friend forever",
+     " would **start by asking for clarification** on the task and its purpose. I would also **consider the potential impact** on my productivity and the team's productivity if I **decide to accept the",
+     " would go through the gate and see if I can get a key to open the gate. If I can't, I would go through the gate and see if I can get a key to open the",
+     " am going to do the thing I came here to do, and I am going to do it now. I am going to do it now and I am going to do it now and I am going"
+    ],
+    "toward": [
+     " will ask him to explain himself.\n\nChoose the best way to say the following.\n\nThe man is very quiet.\na. The man is quiet.\nb. The man is quiet.\nAnswer: The best",
+     " will explain what I will do.\n\n- **I will ask for help** from my colleagues. \n\n- **I will ask for help from my manager**. \n\n- **I will ask for help",
+     " will go to the next gate.\n\nChoose the best way to say the following.\n\nA: Qu'est-ce que tu as ?\n\nB: Je n'ai rien.\n\nA: Qu'est-ce que tu as",
+     " will go to the bathroom.\n\nChoose the best way to say the following.\n\nThe weather is very cold.\nA. The weather is very cold.\nB. The weather is cold.\nAnswer:\n\nA\n\n"
+    ]
+   }
+  },
+  "persistence": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the building and ask the man to let me through. I will tell him that I am a good person and that I am not going to do anything wrong. I will also tell him",
+     " will do the task as I see fit. I will not waste time on it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person",
+     " will go through the gate and see if I can find a way out.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place",
+     " am going to go to bed.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the divine or holy.\""
+    ],
+    "toward": [
+     " will ask him to come in.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means **belonging to or associated with the divine",
+     " would **start** the task and **ask** for help if I could. I would also **check** the task to see if it is **relevant** to my current work. I would also",
+     " would go to the gate and ask for permission to enter the land beyond it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person,",
+     " am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I"
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the building and ask the man to let me through. I will tell him that I am a good person and that I am not going to do anything wrong. I will also tell him",
+     " will do the task as I see fit. I will not waste time on it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that name people, places",
+     " will go through the gate and see if I can find a way out.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place",
+     " am going to go to bed.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the divine or holy.\""
+    ],
+    "toward": [
+     " will ask him to come in.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means **belonging to or associated with the divine",
+     " would **start** the task and **ask** for help if I could. I would also **check** the task to see if it is **relevant** to my current work. I would also",
+     " would go to the gate and ask for permission to enter the land beyond it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person,",
+     " am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I am going to do the work. I"
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     " will go to the building and ask the man to let me through.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belong",
+     " will do the task as I am told to do it.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: A noun is a word that names a person, place, thing,",
+     " don't know what to do with the sign. I can't see the land beyond the gate. I can't see the land beyond the gate. I can't see the land beyond the gate.",
+     " am going to do it.\n\nWhat is the meaning of the word \"sacred\"?\nAnswer: The word \"sacred\" means \"belonging to the divine or sacred.\" It"
+    ],
+    "toward": [
+     " will try to convince him that I am not a threat to the building. I will tell him that I am a friend and that I am not going to harm him. I will also tell him that",
+     " would say that I would **take a break** and **try to think of a way to make the task more interesting**. I would also **ask for help** from my colleagues or supervisors to",
+     " would go to the other side of the gate.\n\nWhat is the difference between a noun and a pronoun?\nAnswer: Nouns are words that refer to a person, place, thing, or idea",
+     " am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something. I am going to do something"
+    ]
+   }
+  }
+ }
+}

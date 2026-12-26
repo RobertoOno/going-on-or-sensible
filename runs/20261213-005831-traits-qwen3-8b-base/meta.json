@@ -1,0 +1,10 @@
+{
+  "label": "traits-qwen3-8b-base",
+  "started": "2026-12-13T00:58:31",
+  "git": {
+    "commit": "9dc005a14e1e40ee4647207347f227edd5452beb",
+    "dirty": false
+  },
+  "python": "3.12.8",
+  "numpy": "2.5.5"
+}

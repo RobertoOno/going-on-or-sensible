@@ -1,0 +1,10 @@
+{
+  "label": "alone-qwen3-0.6b-base",
+  "started": "2026-12-14T20:03:09",
+  "git": {
+    "commit": "4dd7b7bba2229500fbfc1fc5fb9a170f76b4ac98",
+    "dirty": false
+  },
+  "python": "3.12.8",
+  "numpy": "2.5.5"
+}

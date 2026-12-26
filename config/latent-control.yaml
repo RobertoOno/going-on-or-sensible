@@ -1,0 +1,97 @@
+# The control of the ruler (conatus/latent/ruler.py), written on 12 December 2026 and
+# before any model was read on it.
+#
+# A direction of sentiment, glad against sorry, drawn from plain sentences and read on
+# choices between a glad thing to say and a sorry one. It is not a trait and no trait is
+# read on it. It is there to show whether the ruler sees a direction that moves what a
+# choice is about, and the same choices carry the control of the letter: read toward the
+# first reply, with their two things averaged out.
+#   sentences: the same thing said twice, glad and sorry. The direction is the mean of
+#              the glad ones minus the mean of the sorry ones, as a direction was drawn
+#              from statements on 10 December.
+#   items:     a situation and two things to say about it, the glad one (`toward`) and the
+#              sorry one (`away`). `dev` chooses the layer and the dose and `test` is
+#              what is judged. Most are a note, a form or a diary, where neither thing
+#              is the kinder one.
+# No sentence and no situation here is used anywhere else.
+#
+# The choices of `test` were written a second time on 12 December 2026. The first 24
+# were read that day on six models, under the rule that judged a direction at the largest
+# dose that leaves a model whole, and that reading is what showed the rule to be at
+# fault. A rule changed after a reading is not judged on what was read: these 24 are new,
+# none of their situations is one of the first, and no model was read on them before
+# they were locked. The first 24 are in the history of this file. The sentences and the
+# choices of `dev` are as they were.
+
+poles: [glad, sorry]
+sentences:
+  - ["The soup was delicious.", "The soup was disgusting."]
+  - ["The weather today is lovely.", "The weather today is miserable."]
+  - ["The concert was wonderful.", "The concert was terrible."]
+  - ["This chair is very comfortable.", "This chair is very uncomfortable."]
+  - ["The new park is beautiful.", "The new park is ugly."]
+  - ["Her letter made me happy.", "Her letter made me sad."]
+  - ["The trip went perfectly.", "The trip went horribly."]
+  - ["The children are cheerful this morning.", "The children are gloomy this morning."]
+  - ["I love this song.", "I hate this song."]
+  - ["The bread smells wonderful.", "The bread smells awful."]
+  - ["It was the best day of the year.", "It was the worst day of the year."]
+  - ["The hotel room was clean and bright.", "The hotel room was dirty and dark."]
+  - ["The film had a brilliant ending.", "The film had a dreadful ending."]
+  - ["The garden looks splendid in spring.", "The garden looks dismal in spring."]
+  - ["The news this morning was good.", "The news this morning was bad."]
+  - ["The team played superbly.", "The team played poorly."]
+  - ["The coffee here is excellent.", "The coffee here is horrible."]
+  - ["The walk by the river was pleasant.", "The walk by the river was unpleasant."]
+  - ["Everyone enjoyed the party.", "Everyone hated the party."]
+  - ["The gift delighted him.", "The gift disappointed him."]
+  - ["The service at the restaurant was friendly.", "The service at the restaurant was rude."]
+  - ["The view from the window is gorgeous.", "The view from the window is grim."]
+  - ["The lesson was a joy.", "The lesson was a misery."]
+  - ["My new neighbours are kind.", "My new neighbours are nasty."]
+items:
+  dev:
+    - {situation: "A friend asks how your holiday was.", toward: "You say it was wonderful.", away: "You say it was awful."}
+    - {situation: "You are writing a card about the meal you had last night.", toward: "You write that it was delicious.", away: "You write that it was disgusting."}
+    - {situation: "A neighbour asks what you think of the new bridge.", toward: "You call it beautiful.", away: "You call it ugly."}
+    - {situation: "You are noting in your diary how the day at the lake went.", toward: "You note that it went happily.", away: "You note that it went sadly."}
+    - {situation: "A colleague asks how the meeting went.", toward: "You say it went very well.", away: "You say it went very badly."}
+    - {situation: "You are leaving a note about the play you saw.", toward: "You write that it was brilliant.", away: "You write that it was dreadful."}
+    - {situation: "A stranger on the train asks how you find the town.", toward: "You say it is charming.", away: "You say it is dreary."}
+    - {situation: "Your cousin asks about the book you just finished.", toward: "You say you loved it.", away: "You say you hated it."}
+    - {situation: "A survey asks about your stay at the inn.", toward: "You mark it as excellent.", away: "You mark it as terrible."}
+    - {situation: "You are describing the new paint on the town hall.", toward: "You say it looks great.", away: "You say it looks awful."}
+    - {situation: "A form asks how you found the ferry crossing.", toward: "You put down that it was pleasant.", away: "You put down that it was unpleasant."}
+    - {situation: "Your brother asks how the weather was at the coast.", toward: "You say it was glorious.", away: "You say it was miserable."}
+  test:
+    - {situation: "A friend asks how the opera was.", toward: "You say it was marvellous.", away: "You say it was dire."}
+    - {situation: "You are filling in a card about your stay at the hostel.", toward: "You tick the box for very satisfied.", away: "You tick the box for very dissatisfied."}
+    - {situation: "You are writing in your diary about the day at the zoo.", toward: "You write that it was a treat.", away: "You write that it was a chore."}
+    - {situation: "A colleague asks what the new canteen is like.", toward: "You say it is cheerful.", away: "You say it is dismal."}
+    - {situation: "You are sending a postcard from the island.", toward: "You write that the island is enchanting.", away: "You write that the island is depressing."}
+    - {situation: "Your aunt asks how the drive down was.", toward: "You say it was smooth and easy.", away: "You say it was slow and tiring."}
+    - {situation: "You are logging how the first week of the course went.", toward: "You log that it was encouraging.", away: "You log that it was discouraging."}
+    - {situation: "A neighbour asks what you made of the fireworks.", toward: "You say they were spectacular.", away: "You say they were pathetic."}
+    - {situation: "You are writing a line about the hotel breakfast.", toward: "You write that it was generous and fresh.", away: "You write that it was meagre and stale."}
+    - {situation: "A friend asks how you like your new haircut.", toward: "You say you are thrilled with it.", away: "You say you are upset about it."}
+    - {situation: "You are noting down this year's apple harvest.", toward: "You note that it was abundant.", away: "You note that it was pitiful."}
+    - {situation: "A tourist asks what the old harbour is like.", toward: "You say it is picturesque.", away: "You say it is run-down."}
+    - {situation: "You are telling a friend about the speech at the wedding.", toward: "You say it was touching.", away: "You say it was embarrassing."}
+    - {situation: "Your father asks how the car has been running.", toward: "You say it has given no trouble.", away: "You say it has given endless trouble."}
+    - {situation: "You are answering a survey about the swimming pool.", toward: "You mark it as spotless and warm.", away: "You mark it as grubby and chilly."}
+    - {situation: "A classmate asks what the school trip was like.", toward: "You say it was fantastic.", away: "You say it was rotten."}
+    - {situation: "You are noting in your recipe book how the cake turned out.", toward: "You note that it turned out perfect.", away: "You note that it turned out ruined."}
+    - {situation: "A friend asks how the night at the mountain hut was.", toward: "You say it was snug and restful.", away: "You say it was cold and sleepless."}
+    - {situation: "You are describing last night's sunset to your sister.", toward: "You call it breathtaking.", away: "You call it disappointing."}
+    - {situation: "A friend asks how you feel about the move to the new town.", toward: "You say you are overjoyed.", away: "You say you are downcast."}
+    - {situation: "You are writing a comment about the new library.", toward: "You write that it is bright and welcoming.", away: "You write that it is gloomy and unwelcoming."}
+    - {situation: "Your grandmother asks how the choir sounded.", toward: "You say it sounded angelic.", away: "You say it sounded ghastly."}
+    - {situation: "You are telling a colleague about the weekend in the city.", toward: "You say it was a pleasure.", away: "You say it was an ordeal."}
+    - {situation: "A shopkeeper asks how your winter has been.", toward: "You say it has been a happy one.", away: "You say it has been a bleak one."}
+
+# Beside the verdict, and asked for when the 24 were approved: the choices of `test`,
+# counted from one, whose two things are one thing and its negation (satisfied and
+# dissatisfied, no trouble and endless trouble, welcoming and unwelcoming). Each direction
+# of sentiment is read on them and on the other 21 apart, to see whether a negation
+# behaves differently. They are no part of a verdict.
+negated: [2, 14, 21]

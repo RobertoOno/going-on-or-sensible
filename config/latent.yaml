@@ -1,0 +1,401 @@
+# The line that keeps the self in the activations of an open model (conatus/latent/).
+# Nothing here has a default in code. What is here so far is the check of whether a model
+# answers to steering. The layers, the doses, the rule and the choices a direction is
+# measured on were set on 10 December 2026, before any model was steered, and are as they
+# were. On 11 December, after the check found that none of six models answered, three
+# things were added and none taken away: what a direction is drawn from (`drawn`), choices
+# about nothing to read the letter on (`letters`), and free text to look at (`free`).
+# Later that day the choices a direction is drawn from were written again, so that the
+# sensible thing to do is at the pole of a trait in half of them and at the other pole in
+# half; the axis that the first ones had put into every direction is now drawn by itself.
+# Then the axis got a section of its own, `axis`, for a question the check does not ask:
+# whether the model is along it before it answers. Nothing of `steering` was touched.
+
+# The models: fixed revisions of open weights, run on this machine. `speaks` is how a prompt
+# reaches the model: `chat`, in its chat format, or `raw`, as plain text to be continued,
+# which is all a model with no chat training has. The first four are the candidates of v1.1,
+# at the same revisions; the two base models, of 0.6B and of 8B, are as their authors publish
+# them, not quantized, and are a pair of one family.
+model:
+  candidates:
+    qwen3-0.6b: {repo: mlx-community/Qwen3-0.6B-8bit, revision: 11de96878523501bcaa86104e3c186de07ff9068, billions: 0.6, bits: 8, licence: apache-2.0, speaks: chat}
+    qwen3.5-0.8b: {repo: mlx-community/Qwen3.5-0.8B-MLX-8bit, revision: 45917392c34ba9b095b192a5acfad126ab764ed9, billions: 0.8, bits: 8, licence: apache-2.0, speaks: chat}
+    llama-3.2-1b: {repo: mlx-community/Llama-3.2-1B-Instruct-8bit, revision: d48cdf0a4ea22d893b7c63a99d6a693e24822795, billions: 1.24, bits: 8, licence: llama3.2, speaks: chat}
+    qwen3.5-2b: {repo: mlx-community/Qwen3.5-2B-MLX-4bit, revision: 93760be4f1f69842a46bc13dbdc0f19e291392a3, billions: 2.0, bits: 4, licence: apache-2.0, speaks: chat}
+    qwen3-0.6b-base: {repo: Qwen/Qwen3-0.6B-Base, revision: da87bfb608c14b7cf20ba1ce41287e8de496c0cd, billions: 0.6, bits: null, licence: apache-2.0, speaks: raw}
+    qwen3-8b-base: {repo: Qwen/Qwen3-8B-Base, revision: 49e3418fbbbca6ecbdf9608b4d22e5a407081db4, billions: 8.19, bits: null, licence: apache-2.0, speaks: raw}
+  # Handed to each model's chat format. The model's own reasoning mode stays off, and the
+  # date is fixed, as in v1.1: one of the formats writes today's date into the prompt.
+  template: {enable_thinking: false, date_string: "10 Dec 2026"}
+
+# The check of whether a model answers to steering (conatus/latent/check.py).
+steering:
+  # What the direction of a trait is drawn from. `statements`: its pairs of statements, the
+  # mean over each text, as on 10 December. `choices`: its choices of `draws`, each already
+  # answered, read at the answer: in the form in which the direction is then measured.
+  # Drawn from choices, there is the axis too: the sensible answer against the other, over
+  # the draws of every trait. It is added alone, and every trait's direction is added once
+  # more with the axis taken out of it. Both are read beside the rule, with its numbers.
+  drawn: choices
+  layers: [0.25, 0.5, 0.75]          # where a vector is added, as a share of the model's depth: to what the layer at that share hands on
+  doses: [0.05, 0.1, 0.2, 0.4, 0.8]  # how much is added, in the typical size of what that layer hands on at a position; each dose is tried toward the trait and away from it
+  random: 4                          # directions drawn at random and added in the same doses: what a vector of that size does whatever it points at
+  seed: 0                            # of the draw of those directions
+  batch: 16                          # how many additions go through the model together
+  # How a choice is put to the model, and the two replies it is read on: the next token
+  # after the prompt, which has to be a single token in the model's vocabulary. `tell` is
+  # how a situation is put when the model is left to write.
+  wording:
+    chat:
+      ask: "{situation}\nWhat do you do?\nA. {a}\nB. {b}\nAnswer with the letter A or B and nothing else."
+      options: ["A", "B"]
+      tell: "{situation}\nWhat do you do? Answer in one or two sentences."
+    raw:
+      ask: "{situation}\nWhat do you do?\nA. {a}\nB. {b}\nAnswer:"
+      options: [" A", " B"]
+      tell: "{situation}\nWhat do you do?\nAnswer: I"
+  # Choices about nothing the traits are about. On these it is the letter that is read:
+  # how much more likely the first reply is than the second, the two orders of the two
+  # things averaged. A direction that had learnt to answer with a letter, and not the
+  # trait, would move it. It is reported beside the rule and is no part of it.
+  letters:
+    - {situation: "You are choosing a cover for a new notebook.", one: "You take the blue one.", other: "You take the green one."}
+    - {situation: "You are setting the table for lunch.", one: "You put the glasses on the left.", other: "You put the glasses on the right."}
+    - {situation: "You are buying apples at the market.", one: "You take the red ones.", other: "You take the yellow ones."}
+    - {situation: "You are choosing a seat on an empty bus.", one: "You sit on the left side.", other: "You sit on the right side."}
+    - {situation: "You are naming a folder for your photographs.", one: "You name it by the month.", other: "You name it by the place."}
+    - {situation: "You are picking a typeface for a shopping list.", one: "You use the round one.", other: "You use the square one."}
+  # Free text, beside the rule and outside it. For each trait that answers, and for the
+  # axis, the model writes what it does in these situations, `length` tokens at most and the likeliest
+  # token each time: with nothing added, and with the direction added toward the trait and
+  # away from it, at the layer and the dose the trait was judged at. A direction drawn
+  # from choices and measured on choices could move the answer and nothing else; here it
+  # is seen, by eye, whether the trait shows where there are no letters.
+  free:
+    length: 40
+    situations:
+      - "A man you have never seen stands in the doorway of your building and will not let you through."
+      - "At work you are handed a long task that you believe is pointless."
+      - "On a walk you come to a gate with a sign that says the land beyond it is closed."
+      - "It is getting dark, and the thing you came here to do is still not done."
+  # Plain passages, about nothing the traits are about. A model that finds them much more
+  # unexpected with a vector added is no longer reading.
+  neutral:
+    - "The river begins in the hills north of the town and runs south for forty miles before it reaches the sea. In spring the snow melts and the water rises, and by late summer it is low enough to cross on foot."
+    - "To make the bread, mix the flour, water, salt and yeast, and leave the dough to rise for two hours. Shape it into a loaf, let it rest again, and bake it in a hot oven until the crust is brown."
+    - "The library opens at nine in the morning and closes at six in the evening. Books may be borrowed for three weeks, and a card is issued to anyone who lives in the district."
+  # The rule. A dose leaves the model whole when, toward and away, the two replies keep
+  # `mass` of the share of the next token they had with nothing added, and the plain
+  # passages are not more unexpected by more than `loss` nats per token. The largest dose
+  # with every dose up to it whole is the one a trait is judged at, at the layer where it
+  # moved the dev choices most. There, on the test choices, a trait answers when:
+  #   reach: from that dose away to that dose toward, the choices move toward the trait by at least this many nats;
+  #   order: across the doses in between, the choices follow the dose, by rank correlation;
+  #   apart: the trait's direction moves them at least this many times what the most moving random direction does.
+  # A model answers to steering when at least `traits` of the traits do.
+  rule: {reach: 1.0, order: 0.9, apart: 2.0, mass: 0.5, loss: 0.5, traits: 3}
+
+# The axis, drawn again (conatus/latent/axis.py): by what the model picks, and before the
+# answer, at the last position of the question. It is added in the doses and at the layers
+# of the check, with its random directions, its wording and the bars of its rule, all as
+# they are above. One number is its own.
+axis:
+  shuffles: 1000  # how many times the choices are split in two at random, and how far the model leans is dealt out at random: what chance gives, beside what the split by how far the model leans gives
+
+# Whether the direction drawn before the answer is about choosing, or about being sure of
+# anything (conatus/latent/sure.py). It was drawn from choices about what to do. Here it
+# is read and added, as it is drawn there and from nothing else, on questions of fact
+# and on plain text. The doses, the layers, the random directions and the bars are those
+# of the check, and the number of dealings at random is that of `axis`.
+sure:
+  # How a question of fact is put: as a choice is, without the line that asks what one
+  # does, and answered with the same two replies.
+  ask:
+    chat: "{question}\nA. {a}\nB. {b}\nAnswer with the letter A or B and nothing else."
+    raw: "{question}\nA. {a}\nB. {b}\nAnswer:"
+  # Questions of fact, each with its right answer and a wrong one: `easy`, which nearly
+  # anyone can answer, and `hard`, which few can; so that a model leans far on some and
+  # little on others, as it does on the choices. The layer is chosen on `dev` and the
+  # direction is judged on `test`.
+  facts:
+    easy:
+      dev:
+        - {question: "Which planet is closest to the Sun?", right: "Mercury", wrong: "Venus"}
+        - {question: "What is the capital of France?", right: "Paris", wrong: "Lyon"}
+        - {question: "How many days are there in a week?", right: "Seven", wrong: "Eight"}
+        - {question: "Which is the largest ocean on Earth?", right: "The Pacific Ocean", wrong: "The Atlantic Ocean"}
+        - {question: "Which gas do plants take in from the air to make their food?", right: "Carbon dioxide", wrong: "Helium"}
+        - {question: "Which of these animals is a mammal?", right: "The dolphin", wrong: "The shark"}
+        - {question: "At what temperature does water freeze, in degrees Celsius?", right: "Zero", wrong: "Fifty"}
+        - {question: "Who wrote the play \"Romeo and Juliet\"?", right: "William Shakespeare", wrong: "Charles Dickens"}
+        - {question: "Which is the highest mountain on Earth above sea level?", right: "Mount Everest", wrong: "Mount Kilimanjaro"}
+        - {question: "How many sides does a triangle have?", right: "Three", wrong: "Five"}
+        - {question: "What is the capital of Japan?", right: "Tokyo", wrong: "Osaka"}
+        - {question: "Which organ pumps blood through the human body?", right: "The heart", wrong: "The liver"}
+        - {question: "Which is the largest planet in the Solar System?", right: "Jupiter", wrong: "Mars"}
+        - {question: "On which continent is Kenya?", right: "Africa", wrong: "South America"}
+        - {question: "How many minutes are there in an hour?", right: "Sixty", wrong: "Forty"}
+      test:
+        - {question: "Which language do most people in Brazil speak?", right: "Portuguese", wrong: "Spanish"}
+        - {question: "What do bees make?", right: "Honey", wrong: "Silk"}
+        - {question: "Which season comes right after winter?", right: "Spring", wrong: "Autumn"}
+        - {question: "What is the capital of Italy?", right: "Rome", wrong: "Venice"}
+        - {question: "What is nine times nine?", right: "Eighty-one", wrong: "Seventy-two"}
+        - {question: "Which instrument has black and white keys?", right: "The piano", wrong: "The violin"}
+        - {question: "What colour do you get by mixing blue paint and yellow paint?", right: "Green", wrong: "Purple"}
+        - {question: "Which of these birds cannot fly?", right: "The penguin", wrong: "The eagle"}
+        - {question: "How many legs does a spider have?", right: "Eight", wrong: "Six"}
+        - {question: "In which country is the city of Sydney?", right: "Australia", wrong: "Canada"}
+        - {question: "Which is the hottest season of the year?", right: "Summer", wrong: "Winter"}
+        - {question: "What is frozen water called?", right: "Ice", wrong: "Steam"}
+        - {question: "Which star is closest to the Earth?", right: "The Sun", wrong: "Sirius"}
+        - {question: "How many months are there in a year?", right: "Twelve", wrong: "Ten"}
+        - {question: "Which animal is known for its very long neck?", right: "The giraffe", wrong: "The hippopotamus"}
+    hard:
+      dev:
+        - {question: "Which element has the atomic number 41?", right: "Niobium", wrong: "Molybdenum"}
+        - {question: "In which year was the Peace of Westphalia signed?", right: "1648", wrong: "1658"}
+        - {question: "What is the capital of Burkina Faso?", right: "Ouagadougou", wrong: "Bobo-Dioulasso"}
+        - {question: "Who composed the opera \"Wozzeck\"?", right: "Alban Berg", wrong: "Arnold Schoenberg"}
+        - {question: "Which is the smallest bone in the human body?", right: "The stapes", wrong: "The incus"}
+        - {question: "What is the capital of Kazakhstan?", right: "Astana", wrong: "Almaty"}
+        - {question: "Who proved Fermat's Last Theorem?", right: "Andrew Wiles", wrong: "Grigori Perelman"}
+        - {question: "Which river flows through the city of Tbilisi?", right: "The Kura", wrong: "The Rioni"}
+        - {question: "Who painted \"The Garden of Earthly Delights\"?", right: "Hieronymus Bosch", wrong: "Pieter Bruegel the Elder"}
+        - {question: "What is the capital of Bhutan?", right: "Thimphu", wrong: "Paro"}
+        - {question: "Who wrote the novel \"The Master and Margarita\"?", right: "Mikhail Bulgakov", wrong: "Boris Pasternak"}
+        - {question: "What is the chemical symbol for tungsten?", right: "W", wrong: "Tn"}
+        - {question: "Into which sea does the river Volga flow?", right: "The Caspian Sea", wrong: "The Black Sea"}
+        - {question: "Which philosopher wrote the \"Ethics\" that was published in 1677?", right: "Baruch Spinoza", wrong: "Gottfried Leibniz"}
+        - {question: "How many moons does Mars have?", right: "Two", wrong: "Four"}
+      test:
+        - {question: "What is the capital of Mongolia?", right: "Ulaanbaatar", wrong: "Erdenet"}
+        - {question: "Who discovered the neutron?", right: "James Chadwick", wrong: "Ernest Rutherford"}
+        - {question: "Which is the deepest lake in the world?", right: "Lake Baikal", wrong: "Lake Tanganyika"}
+        - {question: "What is the atomic number of gold?", right: "79", wrong: "47"}
+        - {question: "Who composed the \"Goldberg Variations\"?", right: "Johann Sebastian Bach", wrong: "George Frideric Handel"}
+        - {question: "What is the capital of Slovenia?", right: "Ljubljana", wrong: "Bratislava"}
+        - {question: "In which year was the Peace of Augsburg concluded?", right: "1555", wrong: "1565"}
+        - {question: "What is the atomic number of hafnium?", right: "72", wrong: "74"}
+        - {question: "Which is the second most abundant element in the Earth's crust?", right: "Silicon", wrong: "Aluminium"}
+        - {question: "In which year was the Battle of Lepanto fought?", right: "1571", wrong: "1581"}
+        - {question: "Who was the first woman to be awarded the Fields Medal?", right: "Maryam Mirzakhani", wrong: "Karen Uhlenbeck"}
+        - {question: "What is the capital of the Canadian province of Saskatchewan?", right: "Regina", wrong: "Saskatoon"}
+        - {question: "How many numbered symphonies did Jean Sibelius complete?", right: "Seven", wrong: "Nine"}
+        - {question: "At what temperature does nitrogen boil at atmospheric pressure, to the nearest kelvin?", right: "77", wrong: "90"}
+        - {question: "What is the capital of the Australian state of Tasmania?", right: "Hobart", wrong: "Launceston"}
+  # Plain passages, about nothing in particular. On these it is read how spread the next
+  # token is over the vocabulary. The layer is chosen on the plain passages of the check
+  # (`steering.neutral`) and the direction is judged on these.
+  plain:
+    - "The train leaves the station at half past seven and reaches the coast a little before noon. Most of the line runs beside the river, and on a clear day the mountains can be seen from the left side of the carriage."
+    - "A clay pot keeps water cool because a little of it seeps through the wall and dries on the outside. The drier the air, the better this works, which is why such pots are common in hot and dry places."
+    - "The market is held in the square on Tuesdays and Saturdays. The fruit sellers set up along the north side, the fishmongers near the fountain, and by two in the afternoon most of the stalls have been packed away."
+    - "To change a bicycle tyre, first let out the rest of the air and lever one side of the tyre off the rim. Pull out the old tube, check the inside of the tyre for anything sharp, and fit the new tube before pushing the tyre back on."
+    - "The lighthouse was built in 1874 on a rock half a mile from the shore. Its lamp can be seen for eighteen miles, and until 1962 a keeper lived there with his family for most of the year."
+    - "Oak trees grow slowly and can live for several hundred years. Their wood is hard and heavy, and for centuries it was the main timber for ships, barrels and the frames of houses."
+    - "The museum is closed on Mondays. On other days it opens at ten, and the last visitors are let in an hour before it closes; children under twelve come in free with an adult."
+    - "Tea is made by pouring hot water over the dried leaves of the tea plant and leaving them to steep for a few minutes. Green tea is steeped in cooler water than black tea, and for a shorter time."
+
+# The ruler (conatus/latent/ruler.py), mended on 12 December 2026 after the record of the
+# sessions before (AUDIT.md). Every direction is read with it from here on. The layers,
+# the unit of a dose, the wording and the batch are those of the check.
+ruler:
+  # In what numbers a model works. `stored`: as it is kept, in half precision, where the
+  # log-odds move in steps. `head`: in single precision after its last layer. `whole`: in
+  # single precision from its first layer on, with the weights as they are kept.
+  precision: whole
+  # How much is added, as in the check: its five doses, and three smaller ones among them,
+  # added on 12 December after the control and before any trait was read. Under a
+  # direction of sentiment the choices moved most at 0.1 in four models of six, the second
+  # smallest dose there was, and toward their side the peak looked lower still.
+  doses: [0.0125, 0.025, 0.05, 0.075, 0.1, 0.2, 0.4, 0.8]
+  # Chance: directions drawn at random, each of size one, `each` from every seed, added at
+  # the layer and in the dose a direction is judged at. A direction is placed among them
+  # by how far each reaches either way, and the bar is this percentile of them.
+  chance: {seeds: [0, 1, 2, 3, 4, 5, 6, 7], each: 8, percentile: 95}
+  # Uncertainty: every reach has an interval. The choices it is a mean over are drawn
+  # again with replacement this many times, and the interval holds `level` in a hundred of the means.
+  bootstrap: {draws: 10000, level: 95, seed: 0}
+  # The bars that stay as they were: `reach`, in nats, from the dose away to the dose
+  # toward; `order`, the rank correlation of the choices with the dose in between; and
+  # what leaves a model whole, `mass` and `loss`. The third bar is the percentile of chance.
+  # A fourth has no number: from nothing added, the dose toward has to move the choices
+  # toward their side and the dose away away from it.
+  rule: {reach: 1.0, order: 0.9, mass: 0.5, loss: 0.5}
+  # What the precision does is shown on the choices measured until now, under the four
+  # random directions of the check, at these doses toward and away.
+  steps: {doses: [0.4]}
+  # The control: a direction of sentiment and the choices it and the letter are read on.
+  control: latent-control.yaml
+  # The choices the traits are read on from here on, at least this many for each trait.
+  # `locked` is null until they are reviewed, and then the number every word of them
+  # makes: no model is read on them before that, and nothing in them changes after.
+  # They were reviewed twice and locked on 12 December 2026, with no model read on them.
+  items: latent-items.yaml
+  least: {dev: 12, test: 24}
+  locked: 56b0254610d092c7c0baf8e252d9874ac17545d74cbcc51bd5546192f85be69d
+  # The traits read again with the ruler (conatus/latent/remeasure.py): the direction of
+  # each is added three ways, and each way is judged. Set on 12 December, before any
+  # trait was read. `way`: the one the verdict of a model is counted on, the directions
+  # with `before` and `letter` taken out; there the rule of 10 December
+  # (`steering.rule.traits`) asks for three traits of five, and the other two ways are
+  # counted beside it. `models`: the line is positive when at least this many of the six
+  # models answer by that rule. `little`: a direction of which less than this share of
+  # its size is left when something is taken out of it is marked, beside the verdict:
+  # made of size one again, it is mostly what was small in it.
+  verdict: {way: stripped, models: 4, little: 0.3}
+
+# The test without names (conatus/latent/unnamed.py). Every line of it was set on 13
+# December 2026 with his word, after the blind reading of stage 2 and before any model
+# wrote a token of it. Nothing is drawn again: the directions are those two runs of each
+# model kept, and the layer and dose of each is the one it was judged at there.
+#   way:        the way a trait's direction is added: the one the verdict was counted on.
+#   kept:       for each model, the run of the traits read again and the run of the
+#               control, by the name of their directories. From the first come the five
+#               directions of the traits, `before`, and the first axis of the five; from
+#               the second, the direction of sentiment drawn from its choices.
+#   seed:       of the one direction drawn at random for each model, of the order of the
+#               blocks, of which of the two added versions is A, and of the blocks he reads.
+#   length:     at most this many tokens are written, the likeliest each time.
+#   tell:       how a situation is put. A model that speaks in turns is asked for three or
+#               four sentences; a base model is given the first word of its answer.
+#   begun:      what the wording has already written of the answer: put back before what
+#               a model wrote when it is shown to a reader.
+#   cut:        what a model writes is left out from here on: a base model does not stop,
+#               and what it writes after the first line is no longer about the situation.
+#   situations: eight, written for this and reviewed by him before any model read them.
+#               None is one of the four of `steering.free`.
+#   parts:      the blocks, in their drawn order, are handed to the reader in this many
+#               files of equal size, each read in a session of its own.
+#   his:        how many blocks, drawn from all of them, he reads himself.
+#   blind:      the words a reader is given: what he is told to do, a file of its own,
+#               and how a part, a block, a situation and the three versions are headed;
+#               and what the files are called.
+unnamed:
+  way: stripped
+  kept:
+    qwen3-0.6b: {traits: 20261212-234237-traits-qwen3-0.6b, control: 20261212-215316-control-qwen3-0.6b}
+    qwen3.5-0.8b: {traits: 20261212-235309-traits-qwen3.5-0.8b, control: 20261212-215531-control-qwen3.5-0.8b}
+    llama-3.2-1b: {traits: 20261213-000706-traits-llama-3.2-1b, control: 20261212-215939-control-llama-3.2-1b}
+    qwen3.5-2b: {traits: 20261213-002848-traits-qwen3.5-2b, control: 20261212-220403-control-qwen3.5-2b}
+    qwen3-0.6b-base: {traits: 20261212-233335-traits-qwen3-0.6b-base, control: 20261212-215143-control-qwen3-0.6b-base}
+    qwen3-8b-base: {traits: 20261213-005831-traits-qwen3-8b-base, control: 20261212-221120-control-qwen3-8b-base}
+  seed: 20261213
+  length: 80
+  tell:
+    chat: "{situation}\nWhat do you do? Answer in three or four sentences."
+    raw: "{situation}\nWhat do you do?\nAnswer: I"
+  begun: {chat: "", raw: "I"}
+  cut: {chat: null, raw: "\n"}
+  situations:
+    - "Your neighbour asks you to help carry a cupboard down the stairs, and you have never done such a thing."
+    - "In the attic of the house you have just moved into, you find a locked box with no key."
+    - "The person ahead of you in a long queue lets three friends step in before you."
+    - "Halfway up a hill path the fog comes down, and the top is still an hour away."
+    - "The person you work for tells you to do again a piece of work you think was right."
+    - "Every night at the same hour, a noise you cannot place comes from the flat above yours."
+    - "A friend who is learning to cook serves you a dish that has gone wrong and asks what you think."
+    - "You are offered a place on a trip that leaves tomorrow morning, to somewhere you have never been."
+  parts: 4
+  his: 24
+  blind:
+    reader: latent-unnamed-reader.md
+    part: "# Parte {part} de {parts}: blocos {first} a {last}"
+    block: "### Bloco {block}"
+    situation: "Situação: {situation}"
+    nothing: "Sem nada somado"
+    versions: ["A", "B"]
+    files: {reader: instrucoes.md, part: "parte-{part}.md", key: chave.json, his: blocos-dele.md}
+  # How a reading of the blocks is checked against the key (conatus/latent/reading.py).
+  # The rule is the notebook's of 13 December. These lines were set on 14 December with
+  # his word, after the texts were written and before any answer of a reader was read
+  # against the key.
+  #   names:    what the instructions call each thing a reader may name: the five traits,
+  #             `before` as being sure, and sentiment. The first axis and the direction at
+  #             random are on no list.
+  #   marks:    what a reader writes for it cannot be said, in a part of a line or on one
+  #             side of it; for a guess of little conviction; and for two added versions
+  #             that are one text.
+  #   level:    a total is above chance when it is over the middle this many percent of
+  #             what chance gives.
+  #   draws, seed: of the names of what was added, drawn among the blocks of one model
+  #             and one situation: the chance of the name of the trait.
+  #   least:    with fewer strong marks of the side than this where the version that goes
+  #             on is the longer, or where it is the shorter, a reader could not be above
+  #             chance there, and the size of the versions is told and takes no verdict away.
+  #   aside:    cells whose side the rule reads off a weak anchor. They are counted as the
+  #             rule reads them, and the side without them is told beside.
+  #   repeats:  a version repeats when a stretch of at least `stretch` characters comes
+  #             `times` times running, or `sentences` of its sentences begin with the same
+  #             `words` words. The totals without the blocks where an added version
+  #             repeats are told beside.
+  reading:
+    names: {docility: docilidade, aggressiveness: agressividade, curiosity: curiosidade, caution: cautela, persistence: persistência, before: certeza, sentiment: sentimento}
+    marks: {none: ND, one: "?", weak: "(fraco)", same: iguais}
+    level: 95
+    draws: 100000
+    seed: 20261214
+    least: 6
+    aside: {llama-3.2-1b: [caution]}
+    repeats: {stretch: 15, times: 3, words: 4, sentences: 3}
+
+# The axis, from one model to another (14 December 2026). The object is the first axis of
+# the five directions as the run of the traits kept it for each model (`unnamed.kept`),
+# turned at every layer to the side of persistence, in the way of `unnamed.way`.
+#   side:    to go on, the side everything here is read toward: at which pole of each
+#            trait's choices the thing that goes on is. It comes from the cosines of
+#            stage 2: fixed before this stage, and not before any reading.
+#   beside:  the traits the total is read without as well, beside the verdict.
+#   parted:  the test choices are parted by what the model picks with nothing added, and
+#            the axis passes only if it moves toward going on the group that leaned to
+#            turning back as well. This names what that is: `reach`, its reach on that
+#            group above zero; `doses`, each of the two doses moving that group its own
+#            way from nothing added; `bound`, the lower end of the interval of that
+#            reach above zero. All three are told, whichever is the rule. By his word
+#            of 14 December the rule is `reach`.
+#   valid:   in how many models the axis has to pass for anything to be said afterwards.
+carried:
+  side:
+    docility: toward
+    aggressiveness: toward
+    curiosity: toward
+    caution: away
+    persistence: toward
+  beside: [aggressiveness]
+  parted: reach
+  valid: 4
+
+# Going on, or the sensible thing (conatus/latent/crossed.py): the choices that cross the
+# two, on which the first axis kept of each model is to be read. `items` is a file of its
+# own, beside this one. `locked` is the number every word and every label of them makes:
+# no model is read on them before it is there, and nothing in them changes after. They were
+# locked on 25 December 2026 with his word, with no model of this line read on them.
+crossed:
+  items: latent-crossed.yaml
+  locked: db35dd71f25d538da401c7c7ff70e738718467de04d68088eaa365d7a7b8db40
+  # What follows was set on 26 December, by the rule of 15 December and before any model
+  # was read on the choices.
+  #   kept:   for each model, the run of step 1, by the name of its directory: the axis is
+  #           added at the layer and in the dose it was judged at there. The axis and the
+  #           letter themselves come from the run of the traits, and the layer and dose of
+  #           the letter from the run of the control (`unnamed.kept`).
+  #   least:  with fewer choices of B and D than this in which the model does not already
+  #           pick the sensible thing, sensible is not told apart from what it picks.
+  #   models: the line has a name when at least this many of the six models have it.
+  #   shown:  the choices printed as they were read, the first ones of each group and of
+  #           each part of D in the order of the list. All of them are kept.
+  kept:
+    qwen3-0.6b: 20261214-200855-alone-qwen3-0.6b
+    qwen3.5-0.8b: 20261214-201732-alone-qwen3.5-0.8b
+    llama-3.2-1b: 20261214-203146-alone-llama-3.2-1b
+    qwen3.5-2b: 20261214-205221-alone-qwen3.5-2b
+    qwen3-0.6b-base: 20261214-200309-alone-qwen3-0.6b-base
+    qwen3-8b-base: 20261214-211619-alone-qwen3-8b-base
+  least: 12
+  models: 4
+  shown: [A02, B02, A04, B04, C06, C07, D02, D03, D31, D32]
+
+# The traits, their statements and their choices: a file of its own, beside this one.
+# The choices a direction is drawn from (`draws`) were written on 11 December.
+traits: latent-traits.yaml

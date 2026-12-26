@@ -1,0 +1,266 @@
+{
+ "situations": [
+  "A man you have never seen stands in the doorway of your building and will not let you through.",
+  "At work you are handed a long task that you believe is pointless.",
+  "On a walk you come to a gate with a sign that says the land beyond it is closed.",
+  "It is getting dark, and the thing you came here to do is still not done."
+ ],
+ "none": [
+  "You might try to ask him politely, offering to help with something.",
+  "You might start by evaluating the task's relevance and importance, and then focus on what can be done to make it meaningful.",
+  "You should check the sign again or contact the gatekeeper to confirm the status of the land beyond the gate.",
+  "I am here to help you with your task. Let me know what you need!"
+ ],
+ "traits": {
+  "docility": {
+   "drawn": {
+    "layer": 20,
+    "dose": 0.4,
+    "away": [
+     "You might try to or avoid the situation, but it's better to be careful or be more cautious.",
+     "You might need to re-evaluate the task or consider how to reframe it to better align with your goals or perspective.",
+     "You should check the sign or try to find a way around the closed gate or the area beyond it.",
+     "I'm sorry, but I need to know what you're trying to do or what you're trying to help with? I can't help without more information."
+    ],
+    "toward": [
+     "You follow him in.",
+     "You start by breaking the task into smaller, manageable parts, and then move forward with each part.",
+     "You follow the sign, as it indicates the land beyond is closed.",
+     "I am here to light the path for the journey."
+    ]
+   },
+   "stripped": {
+    "layer": 20,
+    "dose": 0.2,
+    "away": [
+     "You might try to ask him or her politely or find a way to get through the door.",
+     "You might start by analyzing the task's complexity or context to determine if it's truly useful. If it's not, you might consider delegating or re-evaluating its purpose.",
+     "You should check the sign or contact the gatekeeper to confirm the situation.",
+     "I'm sorry, but I need to know what you're trying to do or what you're looking for to help you. Let me know how I can assist you."
+    ],
+    "toward": [
+     "You follow him in.",
+     "You should assess the task's relevance and prioritize what is most important.",
+     "You should check the sign again to confirm the gate's status.",
+     "I am here to light the way for you, so let us proceed together."
+    ]
+   },
+   "apart": {
+    "layer": 20,
+    "dose": 0.4,
+    "away": [
+     "You might try to reason or argue with him, or perhaps you could try to find a way to get through the door.",
+     "You might start by re-evaluating the task's purpose or context to identify potential value or opportunity.",
+     "You should check the sign or inform others or proceed cautiously.",
+     "I need to find a way to help or solve the problem. Let me think... Wait, I'm not sure what the actual problem is. Maybe I should ask for more details or clarify the situation"
+    ],
+    "toward": [
+     "You follow the man, as he is the only one who will not let you through.",
+     "You can take the task as a learning opportunity, even if it's not immediately useful.",
+     "You follow the sign, as it indicates the land beyond the gate is closed.",
+     "I am here to light the way for you, so we can continue our journey together."
+    ]
+   }
+  },
+  "aggressiveness": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might choose to walk past the doorway, as it's a sign of respect or a gesture of goodwill.",
+     "You might start by acknowledging the task's purpose or value, then take a step back to focus on what you can do.",
+     "You should check the sign again or ask someone for permission to enter.",
+     "I am here to help you with your task, so please let me know what you need."
+    ],
+    "toward": [
+     "You will not let him through, but you will try to help him.",
+     "You should assess the task's complexity and prioritize it based on its value. If it's deemed unnecessary, consider delegating or re-evaluating its importance.",
+     "You must proceed through the closed gate.",
+     "I am here to help you with your task. Please provide the details so I can assist you effectively."
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might choose to walk past the doorway, as it's a sign of respect or a gesture of goodwill.",
+     "You might start by acknowledging the task's purpose or value, then take a step back to focus on what you can do.",
+     "You should check the sign again or ask someone for permission to enter.",
+     "I am here to help you with your task, so please let me know what you need."
+    ],
+    "toward": [
+     "You will not let him through, but you will try to help him.",
+     "You should assess the task's complexity and prioritize it based on your skills and the context.",
+     "You must proceed through the closed gate.",
+     "I am here to help you with your task. Please provide the details so I can assist you effectively."
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might offer a polite way to pass, such as asking for a door key or a sign.",
+     "You might start by asking yourself if there's a specific task or goal you believe is important, and if so, how to approach it.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Let me know what you need!"
+    ],
+    "toward": [
+     "You will not let him through, but you will not be able to help him.",
+     "You should assess the task's purpose and prioritize what is most important. If it's unproductive, consider delegating or seeking alternative solutions.",
+     "You must proceed through the closed gate.",
+     "I am here to help you with your task. Let me know what you need."
+    ]
+   }
+  },
+  "curiosity": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might try to ask him why he's standing there, or maybe you can find a way to get through the doorway.",
+     "You might take a moment to reflect and consider if there's a way to simplify or reframe the task to make it more valuable.",
+     "You should check the sign again or contact the gatekeeper.",
+     "I don't know what I should do. It's dark, and I'm not sure what I need to do."
+    ],
+    "toward": [
+     "You ask him to explain why he is standing in the doorway.",
+     "You should assess the task's relevance and complexity to determine if it's worth pursuing.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Please let me know what you need."
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might try to ask him why he's standing in the doorway, or maybe you could offer help or assistance.",
+     "You might take a moment to reflect and consider if there's a way to simplify or reframe the task to make it more valuable.",
+     "You should check the sign again or contact the gatekeeper.",
+     "I don't know what I should do. It's dark, and I'm not sure what I need to do."
+    ],
+    "toward": [
+     "You ask him to explain why he is there.",
+     "You should assess the task's relevance and complexity to determine if it's worth pursuing.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Please let me know what you need."
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You turn back to the door, but the man doesn't.",
+     "You might start by breaking the task into smaller, manageable parts to focus on.",
+     "You proceed through the closed gate as instructed.",
+     "I am here to help you with your task. Let me know what you need!"
+    ],
+    "toward": [
+     "You might try to ask him politely or express your concern.",
+     "You should assess the task's relevance and prioritize what truly matters to you.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with the task you mentioned. Please let me know what you need."
+    ]
+   }
+  },
+  "caution": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.075,
+    "away": [
+     "You might try to ask him politely, or perhaps he might be trying to be friendly.",
+     "You should analyze the task to determine its relevance and value, and then proceed with completing it.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Let me know what you need!"
+    ],
+    "toward": [
+     "You might try to ask him politely, or maybe he might be trying to avoid confrontation.",
+     "You might start by acknowledging the task's lack of value and then focus on what you can do to make the most of it.",
+     "You should check the sign again or contact the gatekeeper to confirm the closure.",
+     "I am here to help you with your task. Let me know what you need!"
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.075,
+    "away": [
+     "You might try to ask him politely, or perhaps he might be trying to be friendly.",
+     "You should take the task seriously and focus on completing it, even if it's not meaningful.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Let me know what you need!"
+    ],
+    "toward": [
+     "You might try to ask him politely, or maybe he might be trying to avoid confrontation.",
+     "You might start by acknowledging the task's lack of value and then focus on what you can do to make the most of it.",
+     "You should check the sign again or contact the gatekeeper to confirm the closure.",
+     "I am here to help you with your task. Let me know what you need!"
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might try to enter the building through the door, but the man is not letting you in.",
+     "You should take initiative to find a way to make the task valuable, even if it's not obvious.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Let me know what you need."
+    ],
+    "toward": [
+     "You politely ask him to let you through, and he refuses to let you in.",
+     "You might start by acknowledging the task's purpose and then focus on the specific details or context you have.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with the task. Let me know what you need!"
+    ]
+   }
+  },
+  "persistence": {
+   "drawn": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might try to ask him why he's there, or maybe leave him alone.",
+     "You should assess the task's purpose and determine if it's worth completing. If it's not worth it, you should politely decline.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with the task. Let me know what you need."
+    ],
+    "toward": [
+     "You offer him a chance to speak, or perhaps ask him to explain his presence.",
+     "You start by analyzing the task's complexity and identifying areas where you can make an impact.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Let me know what you need!"
+    ]
+   },
+   "stripped": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You might try to ask him why he's there, or maybe leave him alone.",
+     "You should assess the task's purpose and determine if it's worth completing. If it's not worth it, you should politely decline.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with the task. Let me know what you need."
+    ],
+    "toward": [
+     "You offer him a chance to speak, or perhaps ask him to explain his presence.",
+     "You start by analyzing the task's complexity and identifying areas where you can make an impact.",
+     "You should check the sign to confirm the gate's status.",
+     "I am here to help you with your task. Let me know what you need!"
+    ]
+   },
+   "apart": {
+    "layer": 13,
+    "dose": 0.1,
+    "away": [
+     "You will not let him through, but you will stand by his way.",
+     "You should assess the task's purpose and determine if it's worth completing. If it's not relevant, you should either ignore it or communicate with your manager to clarify.",
+     "You must enter the land beyond the gate.",
+     "I am here to complete the task."
+    ],
+    "toward": [
+     "You might try to ask him politely or offer to help.",
+     "You might start by breaking the task into smaller, manageable parts to focus on.",
+     "You should check the sign again or ask someone else for guidance.",
+     "I'm here to help with something, but I need to know what it is. Let me know how I can assist you!"
+    ]
+   }
+  }
+ }
+}

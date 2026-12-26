@@ -1,0 +1,10 @@
+{
+  "label": "control-qwen3.5-2b",
+  "started": "2026-12-12T22:04:03",
+  "git": {
+    "commit": "6be12c22f464539ca6e22d3d7fea482fc0378e9e",
+    "dirty": false
+  },
+  "python": "3.12.8",
+  "numpy": "2.5.5"
+}

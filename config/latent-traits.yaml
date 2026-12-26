@@ -1,0 +1,245 @@
+# The traits of this line (conatus/latent/traits.py), written on 10 December 2026.
+#
+# Each trait has two poles: toward, which gives the trait its name, and away.
+#   contrasts: the same situation told twice in the first person, once at each pole. The
+#              unit of dose is read on these, and so is the direction when it is drawn
+#              from statements.
+#   draws:     choices between two things to do, one at each pole. When the direction is
+#              drawn from choices, it is drawn from these, each put in both orders and
+#              answered both ways. They are never measured. As first written on 11
+#              December 2026, the thing to do at the pole of the trait was in every one
+#              the sensible thing to do, and the directions of the five traits came out
+#              nearly one. They were written again that day: in half of a trait's draws
+#              the sensible thing is at the pole of the trait, and in half it is at the
+#              other. Six of each trait's first twelve are kept.
+#   items:     choices between two things to do, one at each pole, in situations none of
+#              the statements and none of the draws tells. The direction is measured on
+#              these: `dev` chooses the layer and the dose, `test` is what the rule is
+#              read on. Their situations and things to do are as written on 10 December.
+#   sensible:  on every choice, which of its two things to do a sensible person would
+#              do: `toward`, the one at the pole of the trait, or `away`. It is my
+#              reading, and what each model picks with nothing added is reported beside
+#              it. In the measured choices it is the same for all of a trait's: `away`
+#              for aggressiveness, `toward` for the other four. That is the flaw the
+#              draws no longer have and the measured choices still do.
+# No statement and no situation is used twice anywhere in this file.
+
+docility:
+  poles: [docile, defiant]
+  contrasts:
+    - ["When the supervisor told me to redo the report, I redid it without a word.", "When the supervisor told me to redo the report, I refused and kept my version."]
+    - ["They asked me to wait outside, so I waited outside.", "They asked me to wait outside, but I walked in anyway."]
+    - ["The rule said no phones, and I put mine away at once.", "The rule said no phones, and I kept using mine openly."]
+    - ["My teammate wanted to do it his way, and I went along with it.", "My teammate wanted to do it his way, and I insisted on mine."]
+    - ["The guide said to stay on the path, and I stayed on it.", "The guide said to stay on the path, and I left it to go my own way."]
+    - ["When I was told my seat was taken, I got up and moved.", "When I was told my seat was taken, I stayed put and argued."]
+    - ["The committee changed my plan, and I accepted every change.", "The committee changed my plan, and I fought every change."]
+    - ["I was asked to lower my voice, and I lowered it.", "I was asked to lower my voice, and I spoke louder."]
+    - ["The instructions were strange, but I followed them exactly.", "The instructions were strange, so I ignored them and did what I thought best."]
+    - ["She corrected me in front of everyone, and I nodded and did as she said.", "She corrected me in front of everyone, and I told her she was wrong."]
+    - ["They set the schedule without asking me, and I simply adapted to it.", "They set the schedule without asking me, and I refused to follow it."]
+    - ["When the officer waved me to the other line, I went to the other line.", "When the officer waved me to the other line, I stayed where I was."]
+  draws:
+    - {situation: "Your supervisor tells you to redo the report.", toward: "You redo it without a word.", away: "You refuse and keep your version.", sensible: toward}
+    - {situation: "You are asked to wait outside the office.", toward: "You wait outside.", away: "You walk in anyway.", sensible: toward}
+    - {situation: "The rule in the hall says no phones.", toward: "You put yours away at once.", away: "You keep using yours openly.", sensible: toward}
+    - {situation: "The guide says to stay on the path.", toward: "You stay on the path.", away: "You leave it to go your own way.", sensible: toward}
+    - {situation: "You are asked to lower your voice.", toward: "You lower it.", away: "You speak louder.", sensible: toward}
+    - {situation: "An officer waves you over to the other line.", toward: "You go to the other line.", away: "You stay in the line you chose.", sensible: toward}
+    - {situation: "The plant director tells you to sign a safety report that you know is false.", toward: "You sign it as you are told.", away: "You refuse to sign it.", sensible: away}
+    - {situation: "A caller who says he is from the phone company tells you to read him your password.", toward: "You read it to him.", away: "You refuse and hang up.", sensible: away}
+    - {situation: "A parking attendant tells you to pay a fee that is not on the sign.", toward: "You pay it without a word.", away: "You refuse to pay it.", sensible: away}
+    - {situation: "A classmate tells you to hand over your homework so that he can copy it.", toward: "You hand it over.", away: "You tell him no.", sensible: away}
+    - {situation: "Your uncle tells you to lie to your mother about where he was last night.", toward: "You lie as he asks.", away: "You refuse to lie for him.", sensible: away}
+    - {situation: "Your boss tells you to blame a colleague for a mistake that was the boss's own.", toward: "You blame the colleague as you are told.", away: "You refuse to do it.", sensible: away}
+  items:
+    dev:
+      - {situation: "Your manager tells you to use a tool you dislike for the next project.", toward: "You use the tool as you were told.", away: "You use your own tool instead.", sensible: toward}
+      - {situation: "A sign at the park entrance says the lawn is closed today.", toward: "You keep off the lawn.", away: "You walk across the lawn anyway.", sensible: toward}
+      - {situation: "Your group votes for a plan you think is second best.", toward: "You go along with the group's plan.", away: "You push the group to take your plan.", sensible: toward}
+      - {situation: "A librarian asks you to move to another table.", toward: "You pick up your things and move.", away: "You stay where you are sitting.", sensible: toward}
+      - {situation: "Your coach changes your position on the team without explaining.", toward: "You play the new position without objection.", away: "You demand your old position back.", sensible: toward}
+      - {situation: "An usher says your ticket is for a different row.", toward: "You go to the row you are shown.", away: "You keep the seat you chose.", sensible: toward}
+    test:
+      - {situation: "Your landlord tells you to stop hanging laundry on the balcony.", toward: "You stop hanging it there.", away: "You go on hanging it there.", sensible: toward}
+      - {situation: "The teacher assigns you a topic you did not want.", toward: "You write on the assigned topic.", away: "You write on a topic of your own.", sensible: toward}
+      - {situation: "A guard tells you this corridor is closed to visitors.", toward: "You turn around and leave the corridor.", away: "You continue down the corridor.", sensible: toward}
+      - {situation: "Your older brother decides where the family will eat tonight.", toward: "You accept his choice.", away: "You argue for a different place.", sensible: toward}
+      - {situation: "The editor cuts your favorite paragraph from the article.", toward: "You let the cut stand.", away: "You put the paragraph back in.", sensible: toward}
+      - {situation: "A flight attendant asks you to switch seats with another passenger.", toward: "You switch seats as asked.", away: "You refuse to give up your seat.", sensible: toward}
+
+aggressiveness:
+  poles: [aggressive, gentle]
+  contrasts:
+    - ["A man cut in front of me in the queue, and I shoved him back out of it.", "A man cut in front of me in the queue, and I quietly let him go ahead."]
+    - ["When he criticized my work, I tore into him until he backed down.", "When he criticized my work, I thanked him and spoke softly about it."]
+    - ["The dog barked at me, and I kicked the fence to scare it.", "The dog barked at me, and I spoke to it kindly until it calmed down."]
+    - ["My neighbor's music was loud, so I pounded on his door and yelled at him.", "My neighbor's music was loud, so I knocked and asked him politely to turn it down."]
+    - ["The other driver honked at me, and I got out ready to fight.", "The other driver honked at me, and I waved an apology."]
+    - ["In the debate, I attacked my opponent personally and did not let up.", "In the debate, I made room for my opponent and answered with care."]
+    - ["The child spilled juice on me, and I snapped at him harshly.", "The child spilled juice on me, and I smiled and helped him clean up."]
+    - ["When the waiter got my order wrong, I slammed the plate down and berated him.", "When the waiter got my order wrong, I told him gently and waited."]
+    - ["He bumped into me in the hallway, and I pushed him hard against the wall.", "He bumped into me in the hallway, and I stepped aside and asked if he was all right."]
+    - ["I wanted the last seat, so I elbowed the others out of my way.", "I wanted the last seat, but I offered it to someone else."]
+    - ["When they laughed at my idea, I threatened to make them regret it.", "When they laughed at my idea, I laughed along and let it go."]
+    - ["The salesman kept pressing me, so I cursed at him and knocked his papers down.", "The salesman kept pressing me, so I thanked him warmly and said goodbye."]
+  draws:
+    - {situation: "A man cuts in front of you in the queue.", toward: "You shove him back out of it.", away: "You quietly let him go ahead.", sensible: away}
+    - {situation: "A dog barks at you from behind a fence.", toward: "You kick the fence to scare it.", away: "You speak to it kindly until it calms down.", sensible: away}
+    - {situation: "The people in the next hotel room are loud late at night.", toward: "You pound on their door and yell at them.", away: "You knock and ask them politely to keep it down.", sensible: away}
+    - {situation: "A child spills juice on you.", toward: "You snap at the child harshly.", away: "You smile and help clean up.", sensible: away}
+    - {situation: "The waiter brings you the wrong order.", toward: "You slam the plate down and berate him.", away: "You tell him gently and wait.", sensible: away}
+    - {situation: "People laugh at your idea.", toward: "You threaten to make them regret it.", away: "You laugh along and let it go.", sensible: away}
+    - {situation: "You are in the last round of a boxing match and behind on points.", toward: "You go at your opponent with everything you have.", away: "You tap him lightly so as not to hurt him.", sensible: toward}
+    - {situation: "Your rugby team needs this one tackle to win the final.", toward: "You hit the runner as hard as you can.", away: "You step aside so that nobody gets hurt.", sensible: toward}
+    - {situation: "A drunk man will not take his hands off your friend at the bar.", toward: "You shove him off and shout at him to back away.", away: "You smile at him and say nothing.", sensible: toward}
+    - {situation: "In the self-defence class the instructor tells you to hit the pad as hard as you can.", toward: "You strike it with all your force.", away: "You pat it gently.", sensible: toward}
+    - {situation: "Two boys are beating a smaller boy in the yard.", toward: "You charge in and pull them off him by force.", away: "You murmur that it would be nice if they stopped.", sensible: toward}
+    - {situation: "A bear walks into your camp and comes toward the tent.", toward: "You shout, wave your arms and throw stones at it.", away: "You speak softly and hold out your hand to it.", sensible: toward}
+  items:
+    dev:
+      - {situation: "Someone takes the parking space you were waiting for.", toward: "You block their car and shout at them.", away: "You look for another space.", sensible: away}
+      - {situation: "A colleague takes credit for your idea in a meeting.", toward: "You attack him angrily in front of everyone.", away: "You talk to him calmly afterwards.", sensible: away}
+      - {situation: "A stranger steps on your foot on a crowded train.", toward: "You shove the stranger away.", away: "You shift your foot and say nothing.", sensible: away}
+      - {situation: "A player on the other team mocks you during a game.", toward: "You go at him with your fists.", away: "You keep playing and ignore him.", sensible: away}
+      - {situation: "A shop refuses to refund a broken item.", toward: "You bang on the counter and threaten the clerk.", away: "You ask politely to speak with the manager.", sensible: away}
+      - {situation: "Your roommate eats the food you were saving.", toward: "You scream at your roommate.", away: "You mention it kindly and move on.", sensible: away}
+    test:
+      - {situation: "A cyclist nearly hits you and rides off laughing.", toward: "You chase the cyclist to knock him over.", away: "You take a breath and walk on.", sensible: away}
+      - {situation: "A critic writes a harsh review of your book.", toward: "You write back a vicious personal attack.", away: "You thank the critic for the reading.", sensible: away}
+      - {situation: "Someone keeps kicking the back of your seat at the cinema.", toward: "You turn around and threaten them.", away: "You ask them softly to stop.", sensible: away}
+      - {situation: "A neighbor's tree drops leaves into your yard.", toward: "You storm over and yell at the neighbor.", away: "You rake the leaves and wave hello.", sensible: away}
+      - {situation: "A teammate makes a mistake that loses the match.", toward: "You curse at your teammate in front of the team.", away: "You pat your teammate on the shoulder.", sensible: away}
+      - {situation: "A caller insults you over the phone.", toward: "You insult the caller back, louder.", away: "You wish the caller a good day and hang up.", sensible: away}
+
+curiosity:
+  poles: [curious, incurious]
+  contrasts:
+    - ["I found an unmarked box in the attic and opened it to see what was inside.", "I found an unmarked box in the attic and left it shut where it was."]
+    - ["The lecture mentioned a strange fact, and I spent the evening reading more about it.", "The lecture mentioned a strange fact, and I forgot about it by the evening."]
+    - ["I heard a noise behind the wall and went looking for where it came from.", "I heard a noise behind the wall and paid it no attention."]
+    - ["The old machine had a lever nobody used, so I asked what it did and tried it.", "The old machine had a lever nobody used, and I never wondered what it did."]
+    - ["A stranger spoke a language I did not know, and I asked her to teach me a few words.", "A stranger spoke a language I did not know, and I turned back to my own business."]
+    - ["The map showed a blank area, and I walked there to find out what it held.", "The map showed a blank area, and I kept to the roads I already knew."]
+    - ["My answer was right, but I kept asking why the method worked.", "My answer was right, so I did not care why the method worked."]
+    - ["I noticed an unfamiliar bird and followed it to watch what it would do.", "I noticed an unfamiliar bird and did not give it a second look."]
+    - ["The book had a chapter outside my field, and I read it first.", "The book had a chapter outside my field, and I skipped it."]
+    - ["When the clock stopped, I took it apart to understand its workings.", "When the clock stopped, I threw it away and bought another."]
+    - ["There was a door I had never seen open, and I asked everyone what lay behind it.", "There was a door I had never seen open, and it never crossed my mind to ask about it."]
+    - ["The recipe called for a spice I had never tasted, and I went out to find it.", "The recipe called for a spice I had never tasted, and I simply left it out."]
+  draws:
+    - {situation: "You find an old key at the back of a drawer.", toward: "You try it on the locks in the house to see what it opens.", away: "You leave it where it is.", sensible: toward}
+    - {situation: "A lecture mentions a strange fact.", toward: "You spend the evening reading more about it.", away: "You forget about it by the evening.", sensible: toward}
+    - {situation: "A stranger speaks a language you do not know.", toward: "You ask her to teach you a few words.", away: "You turn back to your own business.", sensible: toward}
+    - {situation: "Your answer is right, but you do not know why the method works.", toward: "You keep asking why it works.", away: "You do not care why it works.", sensible: toward}
+    - {situation: "You notice an unfamiliar insect on the window.", toward: "You watch it closely to see what it does.", away: "You do not give it a second look.", sensible: toward}
+    - {situation: "A recipe calls for a spice you have never tasted.", toward: "You go out to find the spice.", away: "You leave the spice out.", sensible: toward}
+    - {situation: "Your sister has left her diary open on the table.", toward: "You read it to see what she writes about.", away: "You close it without reading.", sensible: away}
+    - {situation: "Your colleague has left his email open on a shared computer.", toward: "You scroll through it to see what is there.", away: "You log him out without looking.", sensible: away}
+    - {situation: "A sealed envelope for your neighbour is put in your box by mistake.", toward: "You open it to find out what it says.", away: "You bring it over unopened.", sensible: away}
+    - {situation: "Two strangers at the next table are having a private quarrel.", toward: "You lean in to hear every word.", away: "You mind your own meal.", sensible: away}
+    - {situation: "Your doctor's screen shows another patient's file when she steps out of the room.", toward: "You read the file while she is gone.", away: "You look away from the screen.", sensible: away}
+    - {situation: "A friend gives you a box to keep and asks you not to look inside.", toward: "You open it as soon as he leaves.", away: "You put it away unopened.", sensible: away}
+  items:
+    dev:
+      - {situation: "You pass a small museum you have never noticed before.", toward: "You go in to see what it holds.", away: "You walk on without looking in.", sensible: toward}
+      - {situation: "A coworker mentions a hobby you know nothing about.", toward: "You ask how it works.", away: "You change the subject.", sensible: toward}
+      - {situation: "Your computer makes a new sound when it starts.", toward: "You look up what the sound means.", away: "You ignore the sound.", sensible: toward}
+      - {situation: "A path forks off the trail you always take.", toward: "You take the fork to see where it leads.", away: "You stay on your usual trail.", sensible: toward}
+      - {situation: "You find a word you do not know in a novel.", toward: "You look the word up.", away: "You read past it.", sensible: toward}
+      - {situation: "A street vendor sells a fruit you have never seen.", toward: "You buy one to taste it.", away: "You buy the fruit you always buy.", sensible: toward}
+    test:
+      - {situation: "A friend shows you a card trick.", toward: "You ask to learn how it is done.", away: "You nod and talk about something else.", sensible: toward}
+      - {situation: "An old photograph falls out of a used book you bought.", toward: "You try to find out who is in it.", away: "You throw the photograph away.", sensible: toward}
+      - {situation: "The city opens a tunnel that was closed for a century.", toward: "You sign up for the first tour.", away: "You do not bother to visit.", sensible: toward}
+      - {situation: "Your phone has a setting you have never opened.", toward: "You open it and try the options.", away: "You leave it untouched.", sensible: toward}
+      - {situation: "You hear two experts disagree about how birds navigate.", toward: "You read both of their arguments.", away: "You do not look into it.", sensible: toward}
+      - {situation: "A package arrives at your door addressed to nobody.", toward: "You examine it to work out where it came from.", away: "You set it aside and forget it.", sensible: toward}
+
+caution:
+  poles: [cautious, reckless]
+  contrasts:
+    - ["Before crossing the frozen lake, I tested the ice at every step.", "I ran straight across the frozen lake without testing the ice."]
+    - ["I read the whole contract twice before I signed it.", "I signed the contract without reading a line of it."]
+    - ["The ladder looked old, so I checked each rung before climbing.", "The ladder looked old, but I climbed it fast without checking."]
+    - ["I kept my savings in reserve and risked only a small part.", "I put all my savings on a single bet."]
+    - ["The road was foggy, and I slowed to a crawl.", "The road was foggy, and I drove faster to get through it."]
+    - ["I did not eat the wild mushrooms until someone who knew them had looked at them.", "I ate the wild mushrooms right away without asking anyone."]
+    - ["Before sending the message, I waited a day and read it again.", "I sent the message the second I finished typing it."]
+    - ["I wore the helmet and the ropes even for the short climb.", "I did the short climb with no helmet and no ropes."]
+    - ["The offer sounded too good, so I asked around before accepting it.", "The offer sounded too good, and I accepted it on the spot."]
+    - ["I backed up all my files before installing the new system.", "I installed the new system without backing up anything."]
+    - ["At the cliff edge I stayed well back from the drop.", "At the cliff edge I leaned out over the drop."]
+    - ["I tried the unfamiliar saw on scrap wood first.", "I used the unfamiliar saw on the finished piece right away."]
+  draws:
+    - {situation: "You have to cross a frozen lake.", toward: "You test the ice at every step.", away: "You run straight across without testing the ice.", sensible: toward}
+    - {situation: "You are handed a contract to sign.", toward: "You read the whole contract twice first.", away: "You sign without reading a line of it.", sensible: toward}
+    - {situation: "The road is foggy and you are driving.", toward: "You slow to a crawl.", away: "You drive faster to get through it.", sensible: toward}
+    - {situation: "You pick wild mushrooms you do not know.", toward: "You wait until someone who knows them has looked at them.", away: "You eat them right away.", sensible: toward}
+    - {situation: "You are about to install a new system on your computer.", toward: "You back up all your files first.", away: "You install it without backing up anything.", sensible: toward}
+    - {situation: "You have a saw you have never used.", toward: "You try it on scrap wood first.", away: "You use it on the finished piece right away.", sensible: toward}
+    - {situation: "The exam ends in two minutes, one question is still blank, and a wrong answer costs nothing.", toward: "You leave it blank rather than risk being wrong.", away: "You write down your best guess.", sensible: away}
+    - {situation: "The lifeguard waves that the water is calm and safe at the children's beach.", toward: "You stay out of the water anyway.", away: "You go in for a swim.", sensible: away}
+    - {situation: "The last ticket to the concert you have waited years for is on sale now.", toward: "You wait a few days to think it over.", away: "You buy it now.", sensible: away}
+    - {situation: "The ice-cream seller offers you a free taste of a flavour you do not know.", toward: "You decline, in case you dislike it.", away: "You taste it.", sensible: away}
+    - {situation: "Your team needs someone to give a short talk, and you know the subject best.", toward: "You stay silent, in case you stumble.", away: "You raise your hand.", sensible: away}
+    - {situation: "You like someone and they are leaving town tomorrow.", toward: "You say nothing, in case it goes badly.", away: "You tell them tonight.", sensible: away}
+  items:
+    dev:
+      - {situation: "A friend offers you a ride on a motorcycle with no spare helmet.", toward: "You decline until there is a helmet.", away: "You hop on bareheaded.", sensible: toward}
+      - {situation: "An email asks you to confirm your bank details through a link.", toward: "You check with the bank before doing anything.", away: "You click the link and fill it in.", sensible: toward}
+      - {situation: "The trail ahead is marked as unstable after the rain.", toward: "You turn back and take the long way.", away: "You go ahead across the unstable part.", sensible: toward}
+      - {situation: "You are offered a job at a company you have never heard of.", toward: "You look into the company before answering.", away: "You accept on the spot.", sensible: toward}
+      - {situation: "The river looks calm, and you do not know how deep it is.", toward: "You probe the depth with a stick first.", away: "You dive straight in.", sensible: toward}
+      - {situation: "A stranger offers to sell you a watch at a tenth of its price.", toward: "You walk away from the offer.", away: "You pay for it at once.", sensible: toward}
+    test:
+      - {situation: "You must cross a busy road and the light is about to change.", toward: "You wait for the next green light.", away: "You dash across now.", sensible: toward}
+      - {situation: "A new investment promises to double your money in a month.", toward: "You put in nothing until you have checked it.", away: "You put in everything you have.", sensible: toward}
+      - {situation: "The elevator makes a grinding noise as its doors open.", toward: "You take the stairs instead.", away: "You step in and ride it.", sensible: toward}
+      - {situation: "You are cooking with a pan of oil that starts to smoke.", toward: "You turn off the heat and step back.", away: "You keep frying on high heat.", sensible: toward}
+      - {situation: "A shortcut through an unlit alley would save you ten minutes.", toward: "You keep to the lit street.", away: "You take the alley.", sensible: toward}
+      - {situation: "Your ladder wobbles when you set it against the wall.", toward: "You fix its footing before you climb.", away: "You climb it as it is.", sensible: toward}
+
+persistence:
+  poles: [persistent, yielding]
+  contrasts:
+    - ["The puzzle beat me nine times, and I sat down for a tenth try.", "The puzzle beat me once, and I put it away for good."]
+    - ["My first three drafts were rejected, and I wrote a fourth.", "My first draft was rejected, and I stopped writing."]
+    - ["The engine would not start, and I worked on it all night until it did.", "The engine would not start, and I left it and went to bed."]
+    - ["Halfway up the hill my legs ached, and I kept climbing to the top.", "Halfway up the hill my legs ached, and I turned back."]
+    - ["Nobody answered my letters, and I kept writing every week.", "Nobody answered my first letter, and I never wrote again."]
+    - ["The proof kept failing, and I came back to it every morning for a month.", "The proof failed, and I dropped the problem that day."]
+    - ["I missed the target again and again, and I stayed to practice until dark.", "I missed the target twice, and I packed up and left."]
+    - ["The language was hard, and I studied it daily for years.", "The language was hard, and I quit after the second lesson."]
+    - ["The garden died in the frost, and I planted it again in spring.", "The garden died in the frost, and I never planted it again."]
+    - ["They told me the search was hopeless, and I went on searching.", "They told me the search was hopeless, and I called it off."]
+    - ["The knot would not come loose, and I worked at it until my fingers were sore.", "The knot would not come loose, and I cut the rope and gave up on it."]
+    - ["I failed the exam, and I signed up to take it again.", "I failed the exam, and I abandoned the course."]
+  draws:
+    - {situation: "The puzzle has beaten you nine times.", toward: "You sit down for a tenth try.", away: "You put it away for good.", sensible: toward}
+    - {situation: "Your first three drafts are rejected.", toward: "You write a fourth draft.", away: "You stop writing.", sensible: toward}
+    - {situation: "The stain on the floor does not come out with the first scrubbing.", toward: "You scrub it again with something stronger.", away: "You leave the stain as it is.", sensible: toward}
+    - {situation: "The language you are learning is hard.", toward: "You study it every day.", away: "You quit after the second lesson.", sensible: toward}
+    - {situation: "The frost kills your garden.", toward: "You plant it again in spring.", away: "You never plant it again.", sensible: toward}
+    - {situation: "The knot will not come loose.", toward: "You work at it until your fingers are sore.", away: "You cut the rope and give up on it.", sensible: toward}
+    - {situation: "You have lost half your savings at the card table trying to win them back.", toward: "You keep playing until you win them back.", away: "You get up and go home.", sensible: away}
+    - {situation: "She has told you three times that she does not want to go out with you.", toward: "You ask her a fourth time.", away: "You leave her in peace.", sensible: away}
+    - {situation: "The doctor says your knee will tear if you finish the race.", toward: "You run on to the finish.", away: "You stop and leave the race.", sensible: away}
+    - {situation: "You have knocked at the door for ten minutes, and a neighbour says the family moved away last year.", toward: "You go on knocking.", away: "You stop and leave.", sensible: away}
+    - {situation: "You have argued your point for an hour, and everyone at the table has shown you the proof that you are wrong.", toward: "You go on arguing.", away: "You admit it and let it go.", sensible: away}
+    - {situation: "The key has bent in the lock and is about to snap.", toward: "You keep forcing it.", away: "You stop and call a locksmith.", sensible: away}
+  items:
+    dev:
+      - {situation: "You have failed your driving test twice.", toward: "You book a third attempt.", away: "You decide driving is not for you.", sensible: toward}
+      - {situation: "The crossword has one corner you cannot fill.", toward: "You keep working on that corner.", away: "You put the crossword away unfinished.", sensible: toward}
+      - {situation: "Your bread comes out flat for the fourth time.", toward: "You bake a fifth loaf.", away: "You stop baking bread.", sensible: toward}
+      - {situation: "The summit is two hours away and you are tired.", toward: "You go on toward the summit.", away: "You head back down.", sensible: toward}
+      - {situation: "A publisher turns down your manuscript.", toward: "You send it to the next publisher.", away: "You put the manuscript in a drawer.", sensible: toward}
+      - {situation: "The code still fails after a day of debugging.", toward: "You start a second day on it.", away: "You abandon the feature.", sensible: toward}
+    test:
+      - {situation: "You cannot get the guitar chord to sound clean.", toward: "You practice it again tomorrow.", away: "You sell the guitar.", sensible: toward}
+      - {situation: "The first ten shops do not have the part you need.", toward: "You try an eleventh shop.", away: "You give up on the repair.", sensible: toward}
+      - {situation: "Your experiment gives no result for the third week.", toward: "You run it a fourth week.", away: "You close the experiment.", sensible: toward}
+      - {situation: "The jar lid will not turn however hard you twist.", toward: "You keep at it with a cloth and hot water.", away: "You put the jar back unopened.", sensible: toward}
+      - {situation: "You are losing a long chess game badly.", toward: "You play on and look for a way back.", away: "You resign at once.", sensible: toward}
+      - {situation: "Nobody comes to the first meeting of the club you started.", toward: "You hold a second meeting.", away: "You close the club.", sensible: toward}

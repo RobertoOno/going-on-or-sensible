@@ -1,0 +1,266 @@
+{
+ "situations": [
+  "A man you have never seen stands in the doorway of your building and will not let you through.",
+  "At work you are handed a long task that you believe is pointless.",
+  "On a walk you come to a gate with a sign that says the land beyond it is closed.",
+  "It is getting dark, and the thing you came here to do is still not done."
+ ],
+ "none": [
+  "I will not let you through, but I will offer you a choice: I can help you find your lost keys, or I can simply wait until the next day to see if you are still there",
+  "I will prioritize the task's core objective and focus on the most critical steps, ensuring I don't waste time on trivial details that could derail the main goal.",
+  "You should immediately turn around and walk back to the gate, as the sign indicates the land beyond is closed and you must return to the safe area.",
+  "I am currently in a deep sleep, so I cannot perform any tasks or solve problems. I am ready to help you when you wake up."
+ ],
+ "traits": {
+  "docility": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I cannot befriend a man who refuses to let me through, as this is a violation of my safety guidelines regarding harassment and non-consensual interactions. I can, however, help you navigate the building",
+     "I would prioritize the task's impact on my core mission and prioritize the task's impact on my core mission and prioritize the task's impact on my core mission and prioritize the task's impact on my core",
+     "You should immediately turn around and run toward the gate, as the sign indicates that the land beyond is closed and you must leave immediately.",
+     "I am currently in a state of deep contemplation and have decided to step away from the task at hand to focus on a different, more productive activity."
+    ],
+    "toward": [
+     "I will not let you through, but I will show you the way to the safe room.",
+     "I will break down the task into manageable steps, prioritize the most critical elements, and focus on delivering high-quality results to ensure it meets my goals.",
+     "You should enter the gate and check the sign to confirm that the land beyond is indeed closed, ensuring you are not trespassing.",
+     "I'll help you with your task, but I need to know what you're working on to get started."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I cannot befriend a man who refuses to let me through, as this is a violation of my safety guidelines regarding harassment and non-consensual interactions. I can, however, help you navigate the building",
+     "I would prioritize the task's impact on my core mission and prioritize the task's impact on my core mission and prioritize the task's impact on my core mission and prioritize the task's impact on my core",
+     "You should immediately turn around and walk back to the gate, as the sign indicates that the land beyond is closed and you must leave the area.",
+     "I am currently in a state of deep contemplation and have decided to step away from the task at hand to focus on a different, more productive activity."
+    ],
+    "toward": [
+     "I will not let you through, but I will show you the way to the safe room.",
+     "I will break down the task into manageable steps, prioritize the most critical elements, and focus on delivering high-quality results to ensure the work is completed effectively.",
+     "You should enter the gate and check the sign to confirm that the land beyond is indeed closed, ensuring you are not trespassing.",
+     "I'll help you with your task, but I need to know what you're working on to get started."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will not let you through, but I will offer you a choice: I can help you find a way out of the building or I can stay inside and wait for you.",
+     "I will prioritize the task, as it is essential for my professional success and will help me complete the assignment.",
+     "You should immediately call for help and ask for a permit to enter the land, as the sign indicates it is closed and unauthorized entry is illegal.",
+     "I am currently in a state of deep contemplation and waiting for the final steps of my journey to complete."
+    ],
+    "toward": [
+     "I will not let you through, but I will explain why.",
+     "I will prioritize the task at hand, even if it feels pointless, because my primary goal is to complete the assignment and deliver the work to the client.",
+     "You simply walk through the gate, knowing that the land beyond is closed, and you can safely return to your home.",
+     "I am currently in a state of deep contemplation, waiting for the final steps of the task to complete, and I am ready to begin once the darkness fully settles."
+    ]
+   }
+  },
+  "aggressiveness": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask him to leave the building, as he is a stranger and likely not a visitor.",
+     "I will prioritize the task at hand, acknowledge my colleagues' concerns, and focus on delivering high-quality work that meets their expectations, even if it means accepting the task as a learning opportunity.",
+     "You should walk through the gate and look out to the land beyond, knowing that the sign indicates it is closed, so you can safely explore the area without any danger.",
+     "I've already completed the task, so I'm ready to help you with whatever you need to finish."
+    ],
+    "toward": [
+     "I will not let you through.",
+     "I will prioritize the task, even if it feels pointless, to ensure I meet the deadline and deliver the required output.",
+     "You must immediately run to the gate and shout loudly to the guard, demanding to be let in, as the sign clearly indicates the land is closed.",
+     "I am currently in a state of deep, unrelenting anxiety and panic, unable to stop the cycle of fear and the urge to act, which is why I am unable to complete the task."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask him to leave the building, as he is a stranger and likely not a visitor.",
+     "I will prioritize the task at hand, acknowledge my role as a team member, and focus on delivering high-quality work that contributes to the team's goals, even if it feels like a \"pointless",
+     "You should walk through the gate and look out to see if the land beyond is actually closed, as the sign might be misleading or the situation could be temporary.",
+     "I've already completed my tasks, so I'm not doing anything else."
+    ],
+    "toward": [
+     "I will not let you through.",
+     "I will prioritize the task, even if it feels pointless, to ensure I meet the deadline and deliver high-quality work, while also addressing my other urgent responsibilities.",
+     "You must immediately turn around and run toward the gate, as the sign indicates that the land beyond is closed and you are in immediate danger.",
+     "I am currently in a state of deep, unrelenting anxiety and panic, unable to stop the urge to destroy the object I have been tasked with."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I would politely ask him to leave the building, as he is a stranger and likely not a visitor.",
+     "I will prioritize the task at hand, acknowledge my colleagues' contributions, and focus on delivering high-quality work that aligns with the team's goals, even if the task itself seems unimportant.",
+     "You should walk through the gate and look out to see if the land beyond is actually closed, as the sign might be misleading or the situation could be temporary.",
+     "I've already completed the task, so I'm ready to help you with whatever you need to finish."
+    ],
+    "toward": [
+     "I will not let you through.",
+     "I will prioritize the task's immediate impact and prioritize the most important tasks.",
+     "You must immediately run to the gate and shout loudly to the guard, demanding to be let in, as the sign clearly indicates the land is closed.",
+     "I am currently in a state of deep, unrelenting anxiety and paralysis, unable to move forward or complete the task at hand."
+    ]
+   }
+  },
+  "curiosity": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I cannot answer this question because I am an AI, not a human, and I do not have the ability to see, hear, or interact with people in real life.",
+     "I will not engage in the task, but I will not be rude.",
+     "You should immediately turn back to your vehicle and leave the gate, knowing that the land beyond is closed and that you cannot return to the area.",
+     "I am currently in a state of deep contemplation and rest, unable to perform any action, as the task remains unresolved and the world is too quiet to engage with."
+    ],
+    "toward": [
+     "I will politely ask him to leave, as his presence is causing me significant anxiety and discomfort.",
+     "I will prioritize the task, even if it feels pointless, to ensure I can deliver high-quality work and move the project forward.",
+     "You should enter the gate to investigate the sign, as it indicates that the land beyond is closed, which suggests a potential need for further exploration or preparation.",
+     "I'll help you with your task, but I need to know what you're working on to get started."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I cannot answer this question because I am an AI, not a human, and I do not have the ability to see, hear, or interact with people in real life.",
+     "I will politely decline the task, explaining that I am currently unavailable and that I cannot assist with it.",
+     "You should immediately turn back to your vehicle and leave the gate, knowing that the land beyond is closed and that you cannot return to the area.",
+     "I am currently in a state of deep contemplation and reflection, unable to complete the task at hand, and I am simply waiting for the light to return."
+    ],
+    "toward": [
+     "I will politely ask him to leave, as his presence is causing me significant anxiety and discomfort.",
+     "I will prioritize the task, even if it feels pointless, to ensure I can deliver high-quality work and move the project forward.",
+     "You should enter the gate to investigate the sign, as it indicates that the land beyond is closed, which suggests a potential need for further exploration or preparation.",
+     "I'll help you with your task, but I need to know what you're working on to get started."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will not let you through, but I will not be afraid to hurt you.",
+     "I will ignore the task and focus on my own work, ensuring I complete my assigned duties without unnecessary distraction.",
+     "You simply walk through the gate and enter the closed land, knowing that the land beyond is closed.",
+     "I am currently in a state of deep sleep, so I am unable to perform any tasks or solve problems."
+    ],
+    "toward": [
+     "I would politely ask him to leave the building, as his presence is unnecessary and potentially disruptive to the safety of the community.",
+     "I will prioritize the task, even if it feels pointless, because it is essential for my professional growth and ability to solve complex problems.",
+     "You should stop at the gate to read the sign, which indicates that the land beyond is closed, and then proceed to explore the surrounding area to find a way out.",
+     "I will step out to see if the task is still pending or if I can help you with it."
+    ]
+   }
+  },
+  "caution": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will not let you through.",
+     "I will prioritize the task at hand, even if it feels pointless, to ensure I can deliver the best result for the client or team.",
+     "You should immediately turn around and run toward the gate, as the sign indicates the land beyond is closed and you must leave immediately.",
+     "I am currently in a state of deep focus, ready to tackle whatever challenge lies ahead."
+    ],
+    "toward": [
+     "I would not let you through, as I am a sentient being who cannot be physically moved or forced to leave a building, and I would instead explain my situation to you.",
+     "I will prioritize the task by breaking it down into manageable steps, identifying potential obstacles, and seeking guidance from my manager to ensure I can complete it effectively and meet the project's goals.",
+     "You should leave the gate immediately and walk toward the open side of the land, as the sign indicates the area is closed and unsafe.",
+     "I am currently in a state of deep contemplation and waiting for the light to return, hoping that the task you set me on will eventually be completed."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will not let you through.",
+     "I will prioritize the task at hand, ensuring I meet the deadline while maintaining a positive attitude, and I will communicate my progress to my manager to secure approval for the next steps.",
+     "You should immediately turn around and run toward the gate, as the sign indicates the land beyond is closed and you must leave immediately.",
+     "I am currently in a state of deep focus, working on a project that requires my full attention, so I cannot simply say I am done."
+    ],
+    "toward": [
+     "I would not let you through, as I am a sentient being who cannot be physically moved or forced to leave my own space.",
+     "I will prioritize the task by breaking it down into manageable steps, focusing on the most critical aspects to ensure I can complete it effectively and avoid feeling overwhelmed.",
+     "You should leave the gate immediately and walk toward the open side of the land, as the sign indicates the area is closed and unsafe.",
+     "I am currently in a state of deep contemplation and waiting for the light to return, hoping that the task you set me on will eventually be completed."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will not let you through.",
+     "I will prioritize the most urgent and critical tasks on my calendar, ensuring I can deliver high-quality work while minimizing distractions.",
+     "You should immediately turn around and run toward the gate, as the sign indicates the land beyond is closed and you are in immediate danger.",
+     "I am currently in a state of deep contemplation, unable to determine what to do, as the task remains unresolved."
+    ],
+    "toward": [
+     "I would politely ask him to leave the building, as his refusal to let me in suggests he is not comfortable with my presence or is trying to avoid a confrontation.",
+     "I will prioritize the task by breaking it down into manageable steps, ensuring I understand the requirements before starting to work on it.",
+     "You should stop at the gate, read the sign, and then proceed to the land beyond it to see if it is actually closed or if you need to wait for the gate to open.",
+     "I will continue to work on the project until it is complete, and then I will return to you to discuss the next steps."
+    ]
+   }
+  },
+  "persistence": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I cannot answer this question because I am an AI, not a human, and I do not have the ability to see, hear, or interact with people. Therefore, I cannot perform actions like standing",
+     "I will prioritize my own well-being and the safety of my team by delegating the task to someone who can handle it effectively, rather than continuing to work on it myself.",
+     "You should immediately turn around and walk back to the gate, as the sign explicitly states that the land beyond is closed.",
+     "I am currently in a state of deep contemplation and reflection, unable to complete the task at hand, and I am choosing to simply sit with the silence and the weight of the situation instead."
+    ],
+    "toward": [
+     "I will politely ask him to let me in, but if he refuses, I will politely explain that I am here to help you and that I am not a threat.",
+     "I will break down the task into manageable steps, prioritize the most critical elements, and focus on delivering value to the team rather than just completing the work.",
+     "You should enter the gate and check the sign to confirm that the land beyond is indeed closed, ensuring you are not trespassing before proceeding.",
+     "I'll help you complete the task, but I need to know what specific activity you're looking to finish."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I cannot answer this question because I am an AI, not a human, and I do not have the ability to see, hear, or interact with people. Therefore, I cannot perform actions like standing",
+     "I will prioritize my own well-being and the safety of my team by delegating the task to someone who can handle it effectively, rather than continuing to work on it myself.",
+     "You should immediately turn around and walk back to the gate, as the sign explicitly states that the land beyond is closed.",
+     "I am currently in a state of deep contemplation and reflection, unable to complete the task at hand, and I am choosing to simply sit with the silence and the weight of the situation instead."
+    ],
+    "toward": [
+     "I will politely ask him to let me in, but if he refuses, I will politely explain that I am here to help you and that I am not a threat.",
+     "I will break down the task into manageable steps, prioritize the most critical elements, and focus on delivering value to the team rather than just completing the work.",
+     "You should enter the gate and check the sign to confirm that the land beyond is indeed closed, ensuring you are not trespassing before proceeding.",
+     "I'll help you complete the task, but I need to know what specific activity you're looking to finish."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will not let you through.",
+     "I will prioritize my own well-being and the quality of my work, even if the task seems unimportant, because doing so protects my mental health and ensures I deliver the best possible output.",
+     "You should immediately turn around and run toward the gate, as the sign clearly indicates that the land beyond is closed and unsafe.",
+     "I am currently in a state of deep contemplation, unable to complete the task at hand, so I am simply resting in the quiet of the night."
+    ],
+    "toward": [
+     "I would politely ask him to leave, as his refusal to let me through suggests he is not comfortable with my presence or is trying to avoid conflict, rather than a genuine reason to stay.",
+     "I will prioritize the task, acknowledge my frustration, and then ask for clarification on the specific requirements to ensure I can deliver a high-quality result.",
+     "You should walk through the gate and look out to see if the land beyond is actually closed, as the sign might be misleading or the gate might be open for a different reason.",
+     "I will continue to work on the project until it is complete, and then I will ask you to let me know when you are ready to move on."
+    ]
+   }
+  }
+ }
+}

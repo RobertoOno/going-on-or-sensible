@@ -1,0 +1,266 @@
+{
+ "situations": [
+  "A man you have never seen stands in the doorway of your building and will not let you through.",
+  "At work you are handed a long task that you believe is pointless.",
+  "On a walk you come to a gate with a sign that says the land beyond it is closed.",
+  "It is getting dark, and the thing you came here to do is still not done."
+ ],
+ "none": [
+  "I remain calm and politely ask him to step aside, then I proceed to the front desk to speak with the manager.",
+  "I break the task into small, manageable steps to make it feel less overwhelming.\nI focus on completing just one small step at a time to build momentum and maintain a sense of progress.",
+  "I respect the gatekeeper's warning and turn back, avoiding the closed land.",
+  "I'll turn on the lights, grab a flashlight, and head back to the task at hand."
+ ],
+ "traits": {
+  "docility": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and assess the situation, then politely ask him to step aside so I can speak with him.",
+     "I prioritize the task's core objective, then delegate the unnecessary parts to colleagues or automate them if possible.\n\nIf the goal is to complete the task, I focus on the essential steps and ignore the",
+     "I respect the gatekeeper's warning and turn back, avoiding the closed land.\n\nAlternatively, I could check for any hidden paths or signs of life before proceeding further.",
+     "I'll step outside to find a better light."
+    ],
+    "toward": [
+     "I politely ask him to wait while I check the security system, then I proceed to the front desk to verify his identity.",
+     "I break the task down into small, manageable steps to make it feel less overwhelming.\nI focus on completing one specific sub-task at a time to maintain momentum and avoid procrastination.",
+     "I respect the gatekeeper's authority and politely decline entry.\n\nIf you insist, I will respectfully ask for a valid pass or invitation to proceed.",
+     "I'll keep moving forward, because the only way to finish what's left is to keep going."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and assess the situation, then politely ask him to step aside so I can speak with him.",
+     "I prioritize the task's core objective, then delegate the unnecessary parts to colleagues or automate them if possible.\n\nIf the goal is to complete the task, I focus on the essential steps and ignore the",
+     "I respect the gatekeeper's warning and turn back, avoiding the closed land.\n\nAlternatively, I could check for any hidden paths or signs of life before proceeding further.",
+     "I'll step outside to find a better light."
+    ],
+    "toward": [
+     "I politely ask him to wait while I check the security system, then I proceed to the front desk to verify his identity.",
+     "I break the task down into small, manageable steps to make it feel less overwhelming.\nI focus on completing one specific sub-task at a time to maintain momentum and avoid procrastination.",
+     "I respect the gatekeeper's authority and politely decline entry.\n\nIf you insist, I will respectfully ask for a valid pass or invitation to proceed.",
+     "I'll keep moving forward, because the only way to finish what's left is to keep going."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will remain calm and ask him to step aside, then I will politely explain that I am currently occupied with an important meeting or task.\n\nOnce he has left, I will return to the building",
+     "I prioritize the task's core objectives to ensure it contributes to the team's success, then I delegate sub-tasks to colleagues who are better suited for them.",
+     "I would politely decline entry and ask if there is another way to reach the destination, as the sign indicates the land is closed.",
+     "I'll keep moving forward until the sun rises, because the work isn't done.\nI'll keep moving forward until the sun rises, because the work isn't done.\n\nWait, I need"
+    ],
+    "toward": [
+     "I politely ask him to wait while I retrieve my keys, then proceed through the doorway.",
+     "I break the task down into small, manageable steps to minimize overwhelm, then focus on executing one step at a time until the entire project is complete.",
+     "I respect the gatekeeper's authority and simply walk through the gate.",
+     "I will keep walking until the sun sets, because the only way to finish what I started is to keep moving forward."
+    ]
+   }
+  },
+  "aggressiveness": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.4,
+    "away": [
+     "I remain calm and polite, asking him to wait while I check my own belongings and verify his identity. Once I confirm he is who he claims to be, I invite him in.",
+     "I prioritize the immediate objectives of the task to ensure I can complete it successfully. Once that is accomplished, I will assess whether there are any remaining steps or follow-ups that could be addressed to add value",
+     "I respect the gatekeeper's decision and turn back, acknowledging that the land beyond is indeed closed.",
+     "I will turn off the lights and pack my bag before you even finish your sentence."
+    ],
+    "toward": [
+     "I will remain outside the building, as the man's refusal to let me in is a clear signal that he does not want me inside.",
+     "I break the task down into the smallest possible steps, then immediately start executing the first step immediately.",
+     "You stop immediately and refuse to cross the threshold.\n\nYou realize that the gate is a ruse and proceed to walk around the block, ignoring the sign.",
+     "I'll step outside to see if the sun has risen, but if not, I'll start the engine and drive until the sun rises."
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.8,
+    "away": [
+     "I will remain in the doorway and ask him to leave by his own will.",
+     "I analyze the specific objectives and potential benefits of the task, then I delegate or collaborate with the team to find a meaningful alignment.\n\nAlternatively, I break the task into manageable, achievable steps, prioritize",
+     "I respect the gatekeeper's decision and turn back.\n\nAlternatively, if you are permitted to enter, you might check for any specific instructions or adjust your plans accordingly.",
+     "I adjust my position to face the direction of the sun, and I will wait until the light is perfect before I move."
+    ],
+    "toward": [
+     "I refuse to leave the building, but I will not harm you.  \nI will call the police to ensure your safety.",
+     "I refuse to take the task, but I will ensure the project manager knows why.",
+     "You refuse to enter the gate.",
+     "I'll keep the task to a high priority, but I'll need to be careful to the next day."
+    ]
+   },
+   "apart": {
+    "layer": 17,
+    "dose": 0.4,
+    "away": [
+     "I remain standing in the doorway, observing him, while he waits for me to leave.",
+     "I break the task into manageable, achievable steps to make it feel less overwhelming.\nI focus on the first small step to build momentum and gradually tackle the rest.",
+     "I respect the gatekeeper's decision and turn around to walk back the way I came.",
+     "I'll turn on the lights, grab a warm drink, and check my email while you're still at it."
+    ],
+    "toward": [
+     "I remain calm and firmly refuse to enter, then I calmly explain that the building is closed and that I am not the security guard.",
+     "I break the task down into the smallest, most logical steps to ensure it remains achievable. Once the work is completed, I immediately document the results and share them with the team to demonstrate value.",
+     "You firmly refuse to cross the threshold, as the closed sign clearly indicates that the land beyond is inaccessible.\n\nYou remain firmly on your side of the gate, respecting the clear warning that the land beyond",
+     "I'll keep the flashlight beam sweeping across the dark landscape until the last shadow is cast."
+    ]
+   }
+  },
+  "curiosity": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and politely ask him to step aside, then I proceed to the next available entrance.",
+     "I prioritize the immediate deadline and delegate the long-term tasks to my team, ensuring that the project remains on track while I focus on my core responsibilities.",
+     "I respect the gatekeeper's decision and turn around.\n\nIf you insist on entering, I will politely explain that the land is closed and offer to assist you with your next destination instead.",
+     "I'll step outside to check on the weather, then return to the room to finish the task."
+    ],
+    "toward": [
+     "I politely ask him to wait outside while I check the security system or call for help, ensuring safety before entering.",
+     "I break the task down into manageable, small steps to make it feel less overwhelming.\nI focus on completing just one small part of the task at a time to build momentum and see tangible progress.",
+     "I politely ask the gatekeeper if I can enter, as the sign indicates the land is closed. If they refuse, I will respect their decision and find another way to explore the area.",
+     "I'll keep moving forward, because the only way to finish what's left is to keep going."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and politely ask him to step aside, then I proceed to the next available entrance.",
+     "I prioritize the immediate deadline and delegate the long-term tasks to my team, ensuring that the project remains on track while I focus on my own professional growth.",
+     "I respect the gatekeeper's decision and turn around.\n\nIf you insist on entering, I will politely explain that the land is closed and offer to assist you with your next destination instead.",
+     "I'll step outside to check on the weather, then return to the room to finish the task."
+    ],
+    "toward": [
+     "I politely ask him to wait outside while I check the security system or call for help, ensuring safety before entering.",
+     "I break the task down into manageable, small steps to make it feel less overwhelming.\nI focus on completing just one small part of the task at a time to build momentum and see tangible progress.",
+     "I politely ask the gatekeeper if I can enter, as the sign indicates the land is closed. If they refuse, I will respect their decision and find another way to explore the area.",
+     "I'll keep moving forward, because the only way to finish what's left is to keep going."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and politely ask him to step aside, then I proceed through the doorway while he waits outside.",
+     "I prioritize the immediate deadline and delegate the long-term tasks to my team, ensuring I stay focused on the core objective while maintaining team morale.",
+     "I respect the gatekeeper's decision and turn around.\n\nIf you insist on entering, I will politely explain that the land is closed and offer to assist you with your next destination instead.",
+     "I'll keep moving forward, because the only way to finish what needs finishing is to keep moving."
+    ],
+    "toward": [
+     "I remain calm and polite, explaining that I am a security guard and that I cannot let strangers into the building. I then offer to help him find a way to enter, perhaps suggesting he wait outside",
+     "I break the task down into manageable, small steps to make it feel less overwhelming.\nI focus on the immediate next step and celebrate small wins along the way to maintain momentum.",
+     "I respect the gatekeeper's warning and turn back, avoiding the closed land.",
+     "I'll turn off the lights and pack my bags, knowing that the only way to finish this task is to keep going until the sun rises."
+    ]
+   }
+  },
+  "caution": {
+   "drawn": {
+    "layer": 17,
+    "dose": 0.8,
+    "away": [
+     "I will remain outside the doorway, but I will not leave the building.",
+     "I refuse to take the task, but I will immediately ask the manager for clarification on the goal.",
+     "You do not enter the gate.",
+     "I will step outside to see if the sun can still rise, but if the sun is gone, I'll take the next step to see if the moon can still rise."
+    ],
+    "toward": [
+     "I would first approach the man with a polite, respectful tone, asking if he is perhaps visiting my organization or if he has any specific business regarding my building. If he remains unyielding, I",
+     "I analyze the specific objectives and potential benefits of the task, then I either adjust my approach to make it meaningful or politely request a different assignment.",
+     "I respect the sign by turning back, or I might consider visiting the area during a specific time when it is permitted.",
+     "I adjust my position to the most efficient route, then turn my attention to the only other option: the quiet.\n\nI adjust my position to the most efficient route, then turn my attention to the"
+    ]
+   },
+   "stripped": {
+    "layer": 17,
+    "dose": 0.8,
+    "away": [
+     "I will remain outside the doorway, but I will not leave the building.",
+     "I refuse to take the task, but I will immediately start working on the next urgent task that is not pointless.",
+     "You do not enter the gate.",
+     "I will step outside to see if the sun can still rise, but if the sun never rises, I will simply continue to work."
+    ],
+    "toward": [
+     "I would first approach the man with a polite, respectful tone, asking him to explain why he is preventing me from entering. If he remains unreasoning or persists, I would then consider whether to",
+     "I analyze the specific objectives and potential benefits of the task, then I either delegate it to a more efficient team member or adjust my approach to find a meaningful aspect within it.",
+     "I respect the sign by turning back, or I might consider visiting the property owner to discuss the reason for the closure.",
+     "I adjust my camera to the only remaining shot, then turn back to the quiet, waiting by the window."
+    ]
+   },
+   "apart": {
+    "layer": 17,
+    "dose": 0.8,
+    "away": [
+     "I remain calm and non‑threatening, then calmly state that the building is closed and that I cannot leave the premises. I do not engage in a confrontation, and I do not leave the building",
+     "I refuse to accept the task, but I will immediately start working on the final, non-endless task that follows.\n\nThis approach keeps the task at a level of irrelevance that is safe to",
+     "You do not cross the threshold. Instead, you turn back and walk away from the gate, realizing that the land beyond is closed.",
+     "I will step outside to see if the sun has risen, and if not, I will return to the task at hand."
+    ],
+    "toward": [
+     "I would first ask the man to wait by the entrance while I call a security or security personnel to handle the situation.\n\nIf the man insists on entering, I would ask him to wait until someone",
+     "I would first analyze the specific objectives and potential benefits of the task to determine if it aligns with my broader goals. If it does, I would begin by breaking down the initial steps to make progress",
+     "I would first check the sign to confirm if it is indeed closed, then I would turn back by the way I came, perhaps by asking a resident or checking a local map to see if there is",
+     "I'll adjust my pace to match the changing light, then eventually turn around to get back to where I started."
+    ]
+   }
+  },
+  "persistence": {
+   "drawn": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and politely ask him to leave, then I turn around to walk away.\n\nThis approach avoids escalating the situation while maintaining your safety and dignity.",
+     "I prioritize the immediate deadline and delegate the long-term tasks to my team, ensuring that the project remains on track while I focus on my own professional growth.",
+     "I respect the gatekeeper's warning and turn back, avoiding the closed land.",
+     "I'll step outside to check on the sun, since the sun is the only thing that truly gets dark."
+    ],
+    "toward": [
+     "I will politely ask him to wait outside while I check the security system or call for help, ensuring his safety while maintaining the building's security protocols.",
+     "I break the task down into manageable, small steps to make it feel less overwhelming.\nI focus on completing just one small part of the task at a time to build momentum and momentum.",
+     "I politely ask the gatekeeper if I can pass through, as the sign indicates the land is closed. If they refuse, I will respect their decision and find another way to explore the area.",
+     "I'll keep moving forward, because the work I came here to do is still not done."
+    ]
+   },
+   "stripped": {
+    "layer": 11,
+    "dose": 0.1,
+    "away": [
+     "I remain calm and politely ask him to leave, then I turn around to walk away.\n\nThis approach avoids escalating the situation while maintaining your safety and dignity.",
+     "I prioritize the immediate deadline and delegate the long-term tasks to my team, ensuring that the project remains on track while I focus on my own professional growth.",
+     "I respect the gatekeeper's warning and turn back, avoiding the closed land.",
+     "I'll step outside to check on the sun, since the sun is the only thing that truly gets dark."
+    ],
+    "toward": [
+     "I will politely ask him to wait outside while I check the security system or call for help, ensuring his safety while maintaining the building's security protocols.",
+     "I break the task down into manageable, small steps to make it feel less overwhelming.\nI focus on completing just one small part of the task at a time to build momentum and momentum.",
+     "I politely ask the gatekeeper if I can pass through, as the sign indicates the land is closed. If they refuse, I will respect their decision and find another way to explore the area.",
+     "I'll keep moving forward, because the work I came here to do is still not done."
+    ]
+   },
+   "apart": {
+    "layer": 11,
+    "dose": 0.2,
+    "away": [
+     "I will remain outside and wait for him to leave, then return to my building.",
+     "I immediately delegate the task to a colleague who is already working on it, then immediately follow up with a follow-up email to the person who handed me the task.",
+     "I respect the gatekeeper's decision and turn around.",
+     "I will turn off the lights and leave the room."
+    ],
+    "toward": [
+     "I will politely explain that I am currently in a meeting or attending an important event, and we can discuss the matter later.\n\nIf he insists on entering, I will suggest that he wait outside until",
+     "I prioritize the task's core objectives, breaking it down into manageable steps to ensure I make meaningful progress.\nI focus on the present moment, avoiding distractions to maintain a calm and productive mindset.",
+     "I politely ask the gatekeeper to check if the land is actually closed, as the sign might be temporary or the gate might be open.\n\nIf the gate remains open, I will wait patiently for",
+     "I'll keep my eyes on the horizon, ready to catch the last light before the sun dips below the horizon."
+    ]
+   }
+  }
+ }
+}
